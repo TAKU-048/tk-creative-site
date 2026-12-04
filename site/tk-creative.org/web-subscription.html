@@ -284,6 +284,18 @@ body{line-break:strict}
 .footer-nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-right:auto}
 .footer-nav a:hover{color:var(--ink)}
 </style>
+
+<style>
+.svc-parent{position:relative}
+.svc-sub{list-style:none;margin:0;padding:10px 0;position:absolute;top:100%;left:0;min-width:220px;background:#121414;border:1px solid rgba(255,255,255,.12);display:none;flex-direction:column;z-index:120}
+.svc-parent:hover .svc-sub,.svc-parent:focus-within .svc-sub{display:flex}
+.svc-sub a{display:flex;align-items:center;min-height:44px;padding:6px 18px;font-size:.74rem;white-space:nowrap}
+.svc-sub a:hover{background:rgba(255,255,255,.06)}
+@media(max-width:1080px){
+  .svc-sub{position:static;display:flex;border:0;background:transparent;padding:0 0 4px 18px;min-width:0}
+  .svc-sub a{min-height:46px;border-bottom:1px solid rgba(255,255,255,.08)}
+}
+</style>
 </head>
 <body>
 <nav id="tk-nav">
@@ -292,8 +304,14 @@ body{line-break:strict}
   <ul class="svc-menu" id="svc-menu">
     <li><a href="preview.html">トップ</a></li>
     <li><a href="web-subscription.html" aria-current="page">ホームページ制作</a></li>
-    <li><a href="service-ai.html">AI業務効率化</a></li>
-    <li><a href="onepost.html">ONEPOST</a></li>
+    <li class="svc-parent"><a href="onepost.html">ONEPOST</a>
+      <ul class="svc-sub">
+        <li><a href="web-subscription.html">ウェブ・LP制作</a></li>
+        <li><a href="https://oneposts.club/line-support" target="_blank" rel="noopener">LINEサポート</a></li>
+        <li><a href="onepost.html">集客最適化プラン</a></li>
+        <li><a href="https://oneposts.club" target="_blank" rel="noopener">詳しく見る &rarr;</a></li>
+      </ul>
+    </li>
     <li><a href="contact.html?service=web-subscription">お問い合わせ</a></li>
   </ul>
   <a class="nav-red" href="#free">【無料】構成案を受け取る</a>
