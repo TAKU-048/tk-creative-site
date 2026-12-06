@@ -7,323 +7,150 @@
 <meta name="description" content="TK-creative の料金一覧。ドローン空撮・サーフィン撮影などの映像制作の料金をご案内します。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
 <style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-html{scroll-behavior:smooth;font-size:18px;}
-body{font-family:'Inter',system-ui,sans-serif;background:#0c0c0c;color:#fff;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
-a{color:inherit;text-decoration:none;}
-
-.preview-badge{position:fixed;bottom:20px;right:20px;z-index:9999;background:#fff;color:#000;font-size:.67rem;letter-spacing:.2em;text-transform:uppercase;padding:6px 14px;}
-
-/* NAV */
-#tk-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:28px 48px;transition:padding .3s,background .3s;}
-#tk-nav.scrolled{padding:16px 48px;background:rgba(12,12,12,.96);}
-.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:.95rem;letter-spacing:.12em;text-transform:uppercase;color:#fff;}
-.nav-logo span{color:rgba(255,255,255,.56);}
-.nav-back{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.59);transition:color .2s;}
-.nav-back:hover{color:#fff;}
-.nav-cta{font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.2);padding:8px 18px;transition:color .2s,border-color .2s;}
-.nav-cta:hover{color:#fff;border-color:#fff;}
-
-/* HERO */
-#pricing-hero{min-height:70vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 48px 80px;padding-top:200px;border-bottom:1px solid rgba(255,255,255,.07);position:relative;background-image:url('images/hero-drone.jpg');background-size:cover;background-position:center;}
-#pricing-hero::before{content:'';position:absolute;inset:0;background:rgba(12,12,12,.78);z-index:0;}
-#pricing-hero>*{position:relative;z-index:1;}
-.pricing-eyebrow{font-size:.67rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.53);margin-bottom:24px;}
-.pricing-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(4rem,10vw,11rem);letter-spacing:-.04em;line-height:1.05;text-transform:uppercase;color:#fff;margin-bottom:48px;}
-.pricing-h .outline{-webkit-text-stroke:0;color:rgba(255,255,255,.62);}
-.pricing-overview{display:flex;gap:64px;border-top:1px solid rgba(255,255,255,.07);padding-top:32px;}
-.pricing-ov-item{display:flex;flex-direction:column;gap:6px;}
-.pricing-ov-tag{font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.53);}
-.pricing-ov-name{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:#fff;}
-.pricing-ov-price{font-family:'Syne',sans-serif;font-weight:800;font-size:2rem;color:#fff;letter-spacing:-.03em;}
-.pricing-ov-note{font-size:.62rem;color:rgba(255,255,255,.53);letter-spacing:.08em;}
-
-/* SECTION COMMON */
-.section-wrap{padding:100px 48px;}
-.section-label{font-size:.65rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.53);margin-bottom:16px;}
-.section-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2rem,4vw,4rem);letter-spacing:-.04em;text-transform:uppercase;color:#fff;margin-bottom:56px;}
-
-/* JUIDA */
-.juida-bar{display:flex;align-items:center;gap:20px;padding:18px 48px;border-bottom:1px solid rgba(255,255,255,.06);}
-.juida-badge{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(255,255,255,.15);padding:6px 14px;}
-.juida-badge svg{width:13px;height:13px;stroke:#fff;fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;opacity:.6;}
-.juida-badge-text{font-size:.58rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.71);}
-.juida-desc{font-size:.75rem;color:rgba(255,255,255,.71);line-height:1.6;}
-
-/* PLANS */
-#plans{border-bottom:1px solid rgba(255,255,255,.07);}
-.plans-grid{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:rgba(255,255,255,.06);}
-.plan-card{background:#0c0c0c;padding:64px 48px;display:flex;flex-direction:column;}
-.plan-num{font-size:.65rem;letter-spacing:.25em;text-transform:uppercase;color:rgba(255,255,255,.51);margin-bottom:12px;}
-.plan-name{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.8rem,3vw,3rem);letter-spacing:-.03em;color:#fff;margin-bottom:6px;}
-.plan-sub{font-size:.78rem;color:rgba(255,255,255,.73);margin-bottom:36px;}
-.plan-price{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2.5rem,5vw,4.5rem);letter-spacing:-.04em;color:#fff;line-height:1;margin-bottom:6px;}
-.plan-note{font-size:.62rem;letter-spacing:.1em;color:rgba(255,255,255,.53);margin-bottom:40px;}
-.plan-list{list-style:none;display:flex;flex-direction:column;gap:10px;margin-bottom:auto;padding-bottom:40px;}
-.plan-list li{font-size:.82rem;color:rgba(255,255,255,.85);display:flex;align-items:baseline;gap:10px;}
-.plan-list li::before{content:'—';color:rgba(255,255,255,.50);flex-shrink:0;}
-.plan-badge{display:inline-flex;align-items:center;gap:6px;border:1px solid rgba(255,255,255,.2);padding:4px 12px;font-size:.65rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.68);margin-bottom:20px;width:fit-content;}
-.plan-btn{display:inline-flex;align-items:center;gap:12px;font-size:.6rem;letter-spacing:.2em;text-transform:uppercase;color:#fff;border:1px solid rgba(255,255,255,.25);padding:14px 28px;transition:border-color .2s,background .2s;margin-top:auto;}
-.plan-btn:hover{border-color:#fff;background:rgba(255,255,255,.04);}
-
-/* TRAVEL */
-#travel{background:#0e0e0e;border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);}
-.travel-zones{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:0;}
-.travel-zone{padding:32px 32px 32px 0;border-right:1px solid rgba(255,255,255,.06);}
-.travel-zone:last-child{border-right:none;padding-right:0;}
-.travel-zone-label{font-size:.65rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.53);margin-bottom:12px;}
-.travel-zone-price{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.2rem,2.5vw,2rem);color:#fff;letter-spacing:-.03em;margin-bottom:8px;}
-.travel-zone-desc{font-size:.75rem;color:rgba(255,255,255,.75);line-height:1.65;}
-
-/* REAL ESTATE */
-#realestate{border-bottom:1px solid rgba(255,255,255,.07);}
-.re-plans{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.07);}
-.re-plan{display:flex;align-items:center;justify-content:space-between;gap:48px;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.06);transition:opacity .2s;}
-.re-plan:hover{opacity:.7;}
-.re-plan-left{}
-.re-plan-num{font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.51);margin-bottom:8px;}
-.re-plan-name{font-family:'Syne',sans-serif;font-weight:700;font-size:1.2rem;color:#fff;margin-bottom:6px;}
-.re-plan-desc{font-size:.8rem;color:rgba(255,255,255,.79);line-height:1.75;max-width:500px;}
-.re-plan-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
-.re-plan-tag{font-size:.65rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.56);border:1px solid rgba(255,255,255,.1);padding:3px 10px;}
-.re-plan-right{text-align:right;flex-shrink:0;}
-.re-plan-price{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.6rem,2.5vw,2.2rem);color:#fff;white-space:nowrap;letter-spacing:-.03em;}
-.re-plan-price-note{font-size:.58rem;color:rgba(255,255,255,.53);letter-spacing:.1em;margin-top:4px;}
-
-/* FAQ */
-#faq{border-bottom:1px solid rgba(255,255,255,.07);}
-.faq-list{border-top:1px solid rgba(255,255,255,.07);}
-.faq-item{border-bottom:1px solid rgba(255,255,255,.06);}
-.faq-q{display:flex;justify-content:space-between;align-items:center;padding:22px 0;cursor:pointer;gap:24px;}
-.faq-q-text{font-size:.88rem;color:rgba(255,255,255,.92);font-weight:400;}
-.faq-icon{width:28px;height:28px;border:1px solid rgba(255,255,255,.15);display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:.9rem;color:rgba(255,255,255,.62);transition:transform .3s,background .2s;}
-.faq-item.open .faq-icon{transform:rotate(45deg);background:rgba(255,255,255,.08);}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease;}
-.faq-a-inner{font-size:.82rem;color:rgba(255,255,255,.79);line-height:1.9;padding-bottom:22px;}
-
-/* FLOW */
-#flow{background:#0e0e0e;border-top:1px solid rgba(255,255,255,.07);border-bottom:1px solid rgba(255,255,255,.07);}
-.flow-list{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.07);}
-.flow-step{display:flex;align-items:flex-start;gap:48px;padding:36px 0;border-bottom:1px solid rgba(255,255,255,.06);}
-.flow-step-num{font-family:'Syne',sans-serif;font-weight:800;font-size:3rem;color:rgba(255,255,255,.06);line-height:1;min-width:80px;letter-spacing:-.04em;}
-.flow-step-icon{width:44px;height:44px;border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:4px;}
-.flow-step-icon svg{width:18px;height:18px;stroke:#fff;fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;opacity:.5;}
-.flow-step-body{}
-.flow-step-title{font-family:'Syne',sans-serif;font-weight:700;font-size:1rem;color:#fff;margin-bottom:8px;}
-.flow-step-desc{font-size:.82rem;color:rgba(255,255,255,.79);line-height:1.8;}
-
-/* CTA */
-#cta{padding:120px 48px;text-align:center;border-top:1px solid rgba(255,255,255,.07);}
-.cta-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2rem,6vw,6rem);letter-spacing:-.04em;text-transform:uppercase;line-height:.9;margin-bottom:56px;}
-.cta-h .outline{-webkit-text-stroke:0;color:rgba(255,255,255,.62);}
-.cta-btn{display:inline-flex;align-items:center;gap:14px;font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:#fff;border:1px solid rgba(255,255,255,.3);padding:16px 40px;transition:border-color .2s,background .2s;}
-.cta-btn:hover{border-color:#fff;background:rgba(255,255,255,.04);}
-.cta-email{display:block;margin-top:18px;font-size:.6rem;letter-spacing:.1em;color:rgba(255,255,255,.50);}
-
-/* FOOTER */
-#tk-footer{padding:32px 48px;display:flex;align-items:center;justify-content:space-between;border-top:1px solid rgba(255,255,255,.06);}
-.footer-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:.85rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.50);}
-.footer-copy{font-size:.67rem;letter-spacing:.08em;color:rgba(255,255,255,.47);}
-
-/* REVEAL */
-.reveal{opacity:0;transform:translateY(28px);transition:opacity .8s cubic-bezier(.22,.8,.3,1),transform .8s cubic-bezier(.22,.8,.3,1);}
-.reveal.revealed{opacity:1;transform:none;}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
-.reveal-d1{transition-delay:.1s;}
-.reveal-d2{transition-delay:.2s;}
-
-/* MOBILE */
-@media(max-width:768px){
-  #tk-nav{padding:20px 24px;}
-  #tk-nav.scrolled{padding:14px 24px;}
-  #pricing-hero{padding:120px 24px 60px;}
-  .pricing-overview{flex-direction:column;gap:28px;}
-  .section-wrap{padding:64px 24px;}
-  .juida-bar{padding:14px 24px;flex-wrap:wrap;gap:10px;}
-  .plans-grid{grid-template-columns:1fr;}
-  .plan-card{padding:44px 24px;}
-  .travel-zones{grid-template-columns:repeat(2,1fr);gap:24px;}
-  .travel-zone{border-right:none;border-bottom:1px solid rgba(255,255,255,.06);padding:0 0 24px 0;}
-  .travel-zone:last-child{border-bottom:none;}
-  .re-plan{flex-direction:column;gap:16px;}
-  .re-plan-right{text-align:left;}
-  .flow-step{gap:24px;}
-  .flow-step-num{font-size:2rem;min-width:48px;}
-  #cta{padding:80px 24px;}
-  .cta-h{font-size:clamp(1.8rem,12vw,3rem);}
-  #tk-footer{flex-direction:column;gap:12px;text-align:center;padding:24px;}
+/* 料金ページ：トップページと同じデザイン（白ベース＋Noto＋ターコイズ）。
+   構成はそのまま（ヒーロー写真・料金行・流れ・FAQ・CTAの順序と内容を維持）。 */
+:root{
+  --teal:#1E8A82; --teal-lt:#58b9b5; --teal-pale:#73cbc7;
+  --grad:linear-gradient(100deg,#1E8A82 0%,#58b9b5 100%);
+  --deep:#07201E; --deep2:#0B2E2B;
+  --ink:#1E1E1E; --ink-2:#5B5B5B; --gray:#F5F4F2; --line:#E6E3DF;
 }
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;font-size:16px;overflow-x:clip}
+body{font-family:'Noto Sans JP',"Hiragino Sans","Yu Gothic",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.85;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+img{max-width:100%;height:auto;display:block}
+:focus-visible{outline:3px solid var(--teal-lt);outline-offset:3px}
 
-/* ===== 料金ハブ用の追加スタイル ===== */
-/* サービス切り替えタブ（スクロール追従） */
-#svc-tabs{position:sticky;top:0;z-index:90;display:flex;gap:2px;background:rgba(12,12,12,.94);backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1);padding:0 48px;}
-.svc-tab{flex:1;text-align:center;padding:20px 12px;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.55);border-bottom:2px solid transparent;transition:color .2s,border-color .2s;cursor:pointer;}
-.svc-tab:hover{color:rgba(255,255,255,.85);}
-.svc-tab.active{color:#fff;border-bottom-color:#fff;}
-.svc-tab-jp{display:block;font-size:.6rem;letter-spacing:.1em;text-transform:none;color:rgba(255,255,255,.5);margin-top:4px;}
-.svc-tab.active .svc-tab-jp{color:rgba(255,255,255,.7);}
+/* ナビ（白） */
+#tk-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;gap:12px;padding:12px 28px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line)}
+#tk-nav.scrolled{box-shadow:0 6px 20px -12px rgba(0,0,0,.25)}
+.nav-logo{display:flex;align-items:center;line-height:0}
+.nav-logo img{display:block;width:80px;filter:brightness(0)}
+.nav-back{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;font-size:.82rem;font-weight:700;color:var(--teal);border:1.5px solid var(--teal)}
+.nav-back:hover{background:#EAF6F5}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;font-size:.82rem;font-weight:700;color:#fff;background:var(--grad);box-shadow:0 6px 14px -8px rgba(30,138,130,.9);margin-left:12px}
+.nav-cta:hover{filter:brightness(1.06)}
 
-/* セクション見出しの帯 */
-.svc-band{padding:88px 48px 0;border-top:1px solid rgba(255,255,255,.08);}
-.svc-band--alt{background:#131417;}
-.svc-band-num{font-family:'Syne',sans-serif;font-weight:800;font-size:.7rem;letter-spacing:.28em;color:rgba(255,255,255,.5);margin-bottom:14px;}
-.svc-band-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(2rem,4.5vw,4rem);letter-spacing:-.04em;text-transform:uppercase;color:#fff;line-height:1.02;margin-bottom:14px;}
-.svc-band-lead{font-size:.85rem;color:rgba(255,255,255,.78);line-height:1.9;max-width:640px;}
+/* ヒーロー：写真のまま */
+#pricing-hero{position:relative;min-height:70vh;display:flex;flex-direction:column;justify-content:flex-end;padding:200px 48px 80px;background-image:url('images/pricing-hero.jpg');background-size:cover;background-position:center}
+#pricing-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,16,15,.45) 0%,rgba(4,16,15,.35) 45%,rgba(4,16,15,.78) 100%)}
+#pricing-hero>*{position:relative;z-index:1}
+.pricing-eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.3em;color:var(--teal-pale);margin-bottom:20px}
+.pricing-h{font-weight:900;font-size:clamp(3.2rem,9vw,6.5rem);line-height:1.05;letter-spacing:-.02em;color:#fff;margin-bottom:40px}
+.pricing-h .outline{color:transparent;-webkit-text-stroke:2px #fff}
+.pricing-overview{display:flex;gap:64px;border-top:1px solid rgba(255,255,255,.25);padding-top:28px}
+.pricing-ov-item{display:flex;flex-direction:column;gap:4px}
+.pricing-ov-tag{font-size:.72rem;font-weight:700;letter-spacing:.2em;color:var(--teal-pale)}
+.pricing-ov-name{font-weight:700;font-size:1rem;color:#fff}
+.pricing-ov-price{font-weight:900;font-size:2rem;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.pricing-ov-note{font-size:.72rem;color:rgba(255,255,255,.7);letter-spacing:.06em}
+.pricing-taxnote{margin-top:28px;font-size:.78rem;letter-spacing:.06em;color:rgba(255,255,255,.7)}
 
+/* セクション共通 */
+.section-wrap{padding:96px 48px}
+.section-label{font-size:.78rem;font-weight:700;letter-spacing:.28em;color:var(--teal);margin-bottom:14px}
+.section-h{font-weight:900;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.3;letter-spacing:.01em;margin-bottom:44px}
+.section-h::after{content:"";display:block;width:56px;height:6px;background:var(--grad);border-radius:3px;margin-top:16px}
 
-/* 料金行（プランが多いサービス向け） */
-.rate-rows{display:flex;flex-direction:column;border-top:1px solid rgba(255,255,255,.08);margin-top:8px;}
-.rate-row{display:flex;align-items:center;justify-content:space-between;gap:48px;padding:32px 0;border-bottom:1px solid rgba(255,255,255,.07);transition:opacity .2s;}
-.rate-row:hover{opacity:.75;}
-.rate-name{font-family:'Syne',sans-serif;font-weight:700;font-size:1.15rem;color:#fff;margin-bottom:6px;}
-.rate-desc{font-size:.8rem;color:rgba(255,255,255,.78);line-height:1.75;max-width:560px;}
-.rate-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px;}
-.rate-tag{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.58);border:1px solid rgba(255,255,255,.12);padding:3px 10px;}
-.rate-right{text-align:right;flex-shrink:0;}
-.rate-price--range{font-size:clamp(1.05rem,1.85vw,1.5rem)!important;}
-.rate-price{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(1.5rem,2.4vw,2.1rem);color:#fff;white-space:nowrap;letter-spacing:-.03em;}
-.rate-note{font-size:.6rem;color:rgba(255,255,255,.55);letter-spacing:.08em;margin-top:5px;}
+/* サービス帯 */
+.svc-band{position:relative;overflow:hidden;padding:96px 48px 0}
+.svc-band-num{font-size:.78rem;font-weight:700;letter-spacing:.28em;color:var(--teal);margin-bottom:14px}
+.svc-band-h{font-weight:900;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:16px}
+.svc-band-h::after{content:"";display:block;width:56px;height:6px;background:var(--grad);border-radius:3px;margin-top:16px}
+.svc-band-lead{font-size:.92rem;color:var(--ink-2);line-height:1.95;max-width:640px}
+.svc-band-lead strong{color:var(--ink)}
+
+/* 料金行 */
+.rate-rows{display:flex;flex-direction:column;border-top:1px solid var(--line);margin-top:8px}
+.rate-row{display:flex;align-items:center;justify-content:space-between;gap:48px;padding:32px 8px;border-bottom:1px solid var(--line);transition:background .2s}
+.rate-row:hover{background:var(--gray)}
+.rate-name{font-weight:900;font-size:1.15rem;margin-bottom:6px}
+.rate-desc{font-size:.86rem;color:var(--ink-2);line-height:1.85;max-width:560px}
+.rate-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.rate-tag{font-size:.76rem;font-weight:700;color:var(--teal);background:#EAF6F5;border-radius:999px;padding:4px 14px}
+.rate-right{text-align:right;flex-shrink:0}
+.rate-price{font-weight:900;font-size:clamp(1.5rem,2.4vw,2.1rem);white-space:nowrap;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.rate-note{font-size:.76rem;color:var(--ink-2);letter-spacing:.06em;margin-top:5px}
 
 /* 補足ボックス */
-.note-box{border:1px solid rgba(255,255,255,.1);padding:26px 30px;margin-top:44px;background:rgba(255,255,255,.02);}
-.note-box-title{font-size:.65rem;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.62);margin-bottom:12px;}
-.note-box-body{font-size:.78rem;color:rgba(255,255,255,.76);line-height:1.9;}
-.surf-school-link{display:flex;align-items:center;justify-content:space-between;gap:32px;margin:0 48px 100px;padding:32px 40px;border:1px solid rgba(255,255,255,.32);background:rgba(255,255,255,.035);transition:background .2s,border-color .2s;}
-.surf-school-link:hover{background:rgba(255,255,255,.09);border-color:#fff;}
-.surf-school-link-kicker{font-size:.6rem;letter-spacing:.24em;text-transform:uppercase;color:rgba(255,255,255,.56);margin-bottom:10px;}
-.surf-school-link-title{font-family:'Syne',sans-serif;font-size:clamp(1.25rem,2.4vw,2rem);font-weight:800;letter-spacing:-.035em;color:#fff;line-height:1.15;}
-.surf-school-link-desc{font-size:.78rem;color:rgba(255,255,255,.7);line-height:1.8;margin-top:9px;max-width:620px;}
-.surf-school-link-arrow{width:48px;height:48px;flex:none;display:grid;place-items:center;border:1px solid #fff;color:#0c0c0c;background:#fff;font-size:1.15rem;}
+.note-box{border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:26px 30px;margin-top:44px;background:#fff}
+.note-box-title{font-size:.78rem;font-weight:700;letter-spacing:.2em;color:var(--teal);margin-bottom:10px}
+.note-box-body{font-size:.86rem;color:var(--ink-2);line-height:1.9}
+
+/* サーフスクールへの導線 */
+.surf-school-link{display:flex;align-items:center;justify-content:space-between;gap:32px;margin:0 48px 96px;padding:32px 36px;border-radius:14px;background:#fff;box-shadow:0 0 0 1px var(--line);transition:box-shadow .2s}
+.surf-school-link:hover{box-shadow:0 0 0 2px var(--teal)}
+.surf-school-link-kicker{font-size:.72rem;font-weight:700;letter-spacing:.2em;color:var(--teal);margin-bottom:8px}
+.surf-school-link-title{font-weight:900;font-size:clamp(1.25rem,2.4vw,1.9rem);line-height:1.3}
+.surf-school-link-desc{font-size:.86rem;color:var(--ink-2);line-height:1.85;margin-top:8px;max-width:620px}
+.surf-school-link-arrow{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:8px;background:var(--grad);color:#fff;font-size:1.15rem}
+
+/* 依頼の流れ */
+#flow{background:var(--gray)}
+.flow-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
+.flow-step{display:flex;align-items:flex-start;gap:48px;padding:36px 0;border-bottom:1px solid var(--line)}
+.flow-step-num{font-weight:900;font-size:3rem;color:rgba(30,138,130,.22);line-height:1;min-width:80px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
+.flow-step-title{font-weight:900;font-size:1.05rem;margin-bottom:8px}
+.flow-step-desc{font-size:.88rem;color:var(--ink-2);line-height:1.9}
+
+/* FAQ */
+#faq{background:#fff}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-q{display:flex;justify-content:space-between;align-items:center;padding:22px 4px;cursor:pointer;gap:24px}
+.faq-q-text{font-size:.95rem;font-weight:700}
+.faq-icon{width:30px;height:30px;border:1.5px solid var(--teal);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1rem;color:var(--teal);transition:transform .3s,background .2s}
+.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--teal);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
+.faq-a-inner{font-size:.88rem;color:var(--ink-2);line-height:1.95;padding-bottom:22px;max-width:760px}
+
+/* CTA：深いターコイズの帯 */
+#cta{padding:110px 48px;text-align:center;background:radial-gradient(120% 140% at 50% 0%,#0E3B36 0%,var(--deep2) 45%,var(--deep) 100%);color:#fff}
+.cta-h{font-weight:900;font-size:clamp(2rem,5vw,3.6rem);line-height:1.25;letter-spacing:-.01em;margin-bottom:40px}
+.cta-h .outline{color:transparent;-webkit-text-stroke:2px #fff}
+.cta-btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 34px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;font-size:1rem;box-shadow:0 10px 22px -10px rgba(30,138,130,.8)}
+.cta-btn:hover{filter:brightness(1.06)}
+.cta-email{display:block;margin-top:20px;font-size:.88rem;color:rgba(255,255,255,.8)}
+
+/* フッター（白） */
+#tk-footer{padding:44px 48px 36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;font-size:.82rem;color:var(--ink-2);background:#fff}
+.footer-logo img{width:74px;filter:brightness(0)}
+.footer-nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-right:auto}
+.footer-nav a:hover{color:var(--ink)}
+
+/* 飾り：透かしの文字・ドローン */
+.deco-word{position:absolute;font-weight:900;font-size:clamp(4rem,11vw,8.5rem);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(30,138,130,.18);pointer-events:none;user-select:none;white-space:nowrap;z-index:0}
+.deco-drone{position:absolute;pointer-events:none;opacity:.07;z-index:0}
+.svc-band>*:not(.deco-word):not(.deco-drone){position:relative;z-index:1}
+
+/* 出現アニメーション */
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.reveal.revealed{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
 @media(max-width:768px){
-  #svc-tabs{padding:0 12px;}
-  .svc-tab{padding:14px 6px;font-size:.58rem;letter-spacing:.1em;}
-  .svc-tab-jp{font-size:.54rem;}
-  .svc-band{padding:56px 20px 0;}
-  .rate-row{flex-direction:column;align-items:flex-start;gap:16px;padding:24px 0;}
-  .rate-right{text-align:left;}
-  .note-box{padding:20px 18px;margin-top:32px;}
-  .surf-school-link{margin:0 24px 64px;padding:24px;}
+  #tk-nav{padding:10px 14px}
+  .nav-logo img{width:66px}
+  .nav-back,.nav-cta{font-size:.74rem;padding:0 10px}
+  #pricing-hero{padding:140px 24px 60px}
+  .pricing-overview{flex-direction:column;gap:24px}
+  .section-wrap{padding:72px 24px}
+  .svc-band{padding:72px 24px 0}
+  .rate-row{flex-direction:column;align-items:flex-start;gap:14px;padding:26px 4px}
+  .rate-right{text-align:left}
+  .note-box{padding:22px 20px}
+  .surf-school-link{margin:0 24px 72px;padding:24px}
+  .flow-step{gap:24px}
+  .flow-step-num{font-size:2rem;min-width:48px}
+  #cta{padding:80px 24px}
+  #tk-footer{padding:36px 24px 28px}
 }
-
-
-/* 折り返し防止 — ボタン・タグ・ナビは1行で表示する */
-.nav-logo,.nav-back,.nav-cta,.nav-pricing,.filter-btn,.plan-btn,.cta-btn,.btn-primary,.btn-ghost,
-.submit-btn,.tool-btn,.work-badge,.rate-tag,.skill,.tool-tag,.re-plan-tag,.plan-badge,.juida-txt,
-.rate-price,.plan-price,.tool-price,.pricing-ov-price{white-space:nowrap;}
-/* タグ類は枠線をつけて要素として認識しやすくする */
-.rate-tag,.skill,.tool-tag,.re-plan-tag,.work-badge{border:1px solid rgba(255,255,255,.22);padding:4px 11px;border-radius:2px;display:inline-flex;align-items:center;}
-/* 長いタグは折り返さず横に流す */
-.rate-tags,.tool-tags,.re-plan-tags,.about-skills{display:flex;flex-wrap:wrap;gap:8px;}
-
-/* 短いラベル・金額は折り返さない */
-.travel-zone-price,.travel-zone-label,.re-plan-price,.rate-price,.plan-price,
-.pricing-ov-price,.pricing-ov-tag,.tool-price,.svc-num,.plan-num,.rate-note,
-.work-year,.filter-count,.juida-badge-text{white-space:nowrap;}
-@media(max-width:768px){
-  /* 英字の大見出しは幅に収める */
-  .svc-band-h{font-size:clamp(1.5rem,7.5vw,2.4rem);}
-  /* 出張費の区分は縦積みにして潰れを防ぐ */
-  .travel-zones{grid-template-columns:1fr!important;}
-  .travel-zone{border-right:none!important;border-bottom:1px solid rgba(255,255,255,.06);padding:22px 0!important;}
-}
-
-/* ボタンは面で塗り、タグ（枠線のみ）と区別する */
-.cta-btn,.plan-btn,.submit-btn,.tool-btn,.btn-primary,.nav-cta{
-  background:#fff!important;color:#0c0c0c!important;border:1px solid #fff!important;
-  transition:background .2s,color .2s,border-color .2s;
-}
-.cta-btn:hover,.plan-btn:hover,.submit-btn:hover,.tool-btn:hover,.btn-primary:hover,.nav-cta:hover{
-  background:transparent!important;color:#fff!important;border-color:#fff!important;
-}
-/* 副次的なボタンは枠線を強めて、タグより主張させる */
-.btn-ghost,.filter-btn{border:1px solid rgba(255,255,255,.4);padding:10px 22px;color:rgba(255,255,255,.85);}
-.btn-ghost:hover,.filter-btn:hover,.filter-btn.active{border-color:#fff;color:#fff;background:rgba(255,255,255,.06);}
-/* タグは塗らない（枠線のみ）ことを明示 */
-.rate-tag,.skill,.tool-tag,.re-plan-tag,.work-badge{background:transparent!important;color:rgba(255,255,255,.7)!important;}
-
-@media(max-width:768px){
-  /* ヘッダーが横に収まらないため要素を整理する */
-  /* 右側のボタン群をひとまとまりに寄せる */
-  #tk-nav{padding:14px 14px;gap:6px;justify-content:flex-start;}
-  /* 戻る以降を右端へ寄せ、ボタン同士は隣接させる */
-  .nav-back{margin-left:0;}
-  #tk-nav.scrolled{padding:12px 16px;}
-  .nav-logo{font-size:.62rem;letter-spacing:.04em;margin-right:auto;flex-shrink:0;}
-  /* 戻るリンクは短縮表示にして収める */
-  .nav-back{font-size:.58rem;letter-spacing:.04em;border:1px solid rgba(255,255,255,.3);padding:9px 12px;color:rgba(255,255,255,.85);flex-shrink:0;}
-  .nav-back .long{display:none;}
-  .nav-cta,.nav-pricing{font-size:.58rem;letter-spacing:.04em;padding:9px 12px;flex-shrink:0;}
-  .nav-links{gap:16px;}
-  .nav-links a{font-size:.52rem;letter-spacing:.08em;}
-}
-@media(max-width:420px){
-  .nav-logo{font-size:.56rem;letter-spacing:.03em;}
-  #tk-nav{padding:12px 10px;gap:6px;}
-  .nav-back{font-size:.56rem;padding:8px 11px;}
-  .nav-cta,.nav-pricing{font-size:.56rem;padding:8px 11px;}
-}
-
-/* フッターの回遊リンク */
-#tk-footer{flex-wrap:wrap;gap:20px;}
-.footer-nav{display:flex;flex-wrap:wrap;gap:8px;order:-1;width:100%;padding-bottom:20px;border-bottom:1px solid rgba(255,255,255,.08);margin-bottom:4px;}
-.footer-nav a{font-size:.62rem;letter-spacing:.12em;color:#0c0c0c;background:#fff;border:1px solid #fff;padding:11px 20px;white-space:nowrap;transition:background .2s,color .2s;}
-.footer-nav a:hover{background:transparent;color:#fff;border-color:#fff;}
-@media(max-width:768px){
-  #tk-footer{align-items:flex-start;text-align:left!important;}
-  .footer-nav{gap:6px;}
-  .footer-nav a{font-size:.55rem;padding:8px 12px;letter-spacing:.08em;}
-}
-
-@media(max-width:768px){
-  /* CTAの大見出しは折り返しすぎるため詰める */
-  .cta-h{font-size:clamp(1.1rem,5.6vw,1.9rem);line-height:1.25;letter-spacing:-.02em;}
-  .cta-h br{display:none;}
-}
-
-/* 金額の数字は読みやすさを優先し、装飾書体をやめる */
-.rate-price,.plan-price,.tool-price,.pricing-ov-price,.re-plan-price,
-.travel-zone-price,.price,.plan-price-main{
-  font-family:'Inter',system-ui,sans-serif!important;
-  font-weight:600!important;
-  font-variant-numeric:tabular-nums;
-  font-feature-settings:'tnum' 1;
-  letter-spacing:-.01em!important;
-}
-
-/* 依頼の流れの番号 — 装飾として薄すぎたため視認できる濃さへ */
-.flow-step-num{color:rgba(255,255,255,.42)!important;font-family:'Inter',system-ui,sans-serif!important;font-weight:700!important;font-variant-numeric:tabular-nums;}
-#tk-nav,#tk-nav.scrolled{background:#121414;border-bottom:1px solid rgba(255,255,255,.08)}
-#tk-footer{background:#080909;border-top:1px solid rgba(255,255,255,.09)}
-.footer-logo{line-height:0}
-.footer-logo img{display:block;width:84px;height:auto;filter:brightness(0) saturate(100%) invert(72%) sepia(37%) saturate(801%) hue-rotate(3deg) brightness(87%) contrast(85%)}
-@media(max-width:768px){.footer-logo img{width:72px}}
-.nav-cta,.nav-pricing,.nav-back,.cta-btn,.plan-btn,.submit-btn,.tool-btn,.btn-primary,.btn-ghost,.filter-btn,.contact-cta,.price-btn,.button-primary,.footer-nav a,.pricing-link,.surf-school-link,.surf-school-link-arrow{border-radius:8px!important}
-.nav-cta,.nav-pricing,.cta-btn,.plan-btn,.submit-btn,.tool-btn,.btn-primary,.contact-cta,.price-btn,.pricing-link,.surf-school-link-arrow{background:#58b9b5!important;color:#071716!important;border-color:#58b9b5!important}
-.nav-cta:hover,.nav-pricing:hover,.cta-btn:hover,.plan-btn:hover,.submit-btn:hover,.tool-btn:hover,.btn-primary:hover,.contact-cta:hover,.price-btn:hover,.pricing-link:hover,.surf-school-link:hover .surf-school-link-arrow{background:#73cbc7!important;color:#071716!important;border-color:#73cbc7!important}
-.nav-back,.btn-ghost,.filter-btn,.footer-nav a,.surf-school-link{background:transparent!important;border:1px solid #58b9b5!important;color:#75d1cd!important}
-.nav-back:hover,.btn-ghost:hover,.filter-btn:hover,.filter-btn.active,.footer-nav a:hover,.surf-school-link:hover{background:rgba(88,185,181,.12)!important;border-color:#75d1cd!important;color:#a7e5e2!important}
-.faq-icon{border-color:#58b9b5!important;color:#75d1cd!important}
-.preview-badge{position:fixed;right:12px;bottom:22px;z-index:9999;display:flex;flex-direction:column;align-items:center;gap:8px;background:transparent!important;color:#58b9b5!important;padding:0!important;border:0!important;box-shadow:none!important;font-size:.52rem;line-height:1;letter-spacing:.16em;text-transform:uppercase;writing-mode:vertical-rl;pointer-events:none;user-select:none}
-.preview-badge::after{content:"";display:block;width:9px;height:38px;background:currentColor;clip-path:polygon(44% 0,56% 0,56% 80%,100% 68%,100% 72%,50% 100%,0 72%,0 68%,44% 80%)}
-@media(max-width:600px){.preview-badge{display:none!important}}
-.nav-logo{display:flex;align-items:center;line-height:0}
-.nav-logo img{display:block;width:96px;height:auto;filter:brightness(0) saturate(100%) invert(72%) sepia(37%) saturate(801%) hue-rotate(3deg) brightness(87%) contrast(85%)}
-.cta-h{line-height:1.15!important}
-@media(max-width:768px){.nav-logo img{width:72px}}
-.nav-back,.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 18px!important}
-@media(min-width:769px){#tk-nav{justify-content:flex-start}.nav-back{margin-left:auto}.nav-cta{margin-left:16px}}
-@media(max-width:768px){.nav-back,.nav-cta{display:inline-flex!important;align-items:center;justify-content:center;min-height:48px!important;padding:10px 14px!important}.nav-cta{margin-left:8px}}
-/* アクセシビリティ修正：番号のコントラスト4.5:1以上、操作領域48px以上 */
-.flow-step-num{color:rgba(255,255,255,.58)!important}
-.footer-nav a{display:inline-flex!important;align-items:center;min-height:48px}
-.note-box-body a{display:inline-block;padding:12px 0;margin:-12px 0}
 </style>
 </head><body>
-<div class="preview-badge">Preview</div>
-
 <nav id="tk-nav">
   <a class="nav-logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></a>
   <a class="nav-back" href="preview.html">← トップ<span class="long">に戻る</span></a>
@@ -342,18 +169,20 @@ a{color:inherit;text-decoration:none;}
       <span class="pricing-ov-note">税抜 / ワンセッション</span>
     </div>
   </div>
-  <p style="margin-top:28px;font-size:.7rem;letter-spacing:.06em;color:rgba(255,255,255,.62);">表示価格はすべて税抜です。別途消費税を申し受けます。</p>
+  <p class="pricing-taxnote">表示価格はすべて税抜です。別途消費税を申し受けます。</p>
 </section>
 
 
 <!-- ============ 01 映像制作 ============ -->
 <section id="svc-film" class="svc-band">
+  <span class="deco-word" aria-hidden="true" style="top:16px;right:-14px">PRICE</span>
   <p class="svc-band-num reveal">Service 01</p>
   <h2 class="svc-band-h reveal">Film</h2>
   <p class="svc-band-lead reveal">ドローン空撮・サーフィン撮影・映像編集。撮影から納品まで一貫して対応します。静岡県を拠点に活動中。バリ島で4年間培った経験をもとに、最良のタイミングを狙います。<br><br><strong>撮影は写真・動画ともにドローンによる空撮に限ります。</strong>地上からの撮影はお受けしておりません。</p>
 </section>
 
-<section class="section-wrap" style="padding-top:48px;">
+<section class="section-wrap" style="padding-top:48px;position:relative;overflow:hidden;">
+  <img class="deco-drone" src="images/drone-cutout.png" alt="" aria-hidden="true" style="width:300px;right:-40px;bottom:-30px;transform:rotate(8deg)">
   <div class="rate-rows reveal">
 
     <div class="rate-row">
