@@ -58,7 +58,7 @@ const nav = (prefix) => `<nav id="tk-nav">
     <li><a href="${prefix}preview.html">トップ</a></li>
     <li><a href="${prefix}web-subscription.html">ホームページ制作</a></li>
     <li><a href="${prefix}service-ai.html">AI業務効率化</a></li>
-    <li><a href="${prefix}onepost.html">ONEPOST</a></li>
+    <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST</a></li>
     <li><a href="${prefix}contact.html?service=web-subscription">お問い合わせ</a></li>
   </ul>
   <a class="nav-red" href="${prefix}web-subscription.html#free">【無料】構成案を受け取る</a>
