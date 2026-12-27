@@ -40,7 +40,7 @@
     s.split('').forEach(function(c,i){if(cols[i]){cols[i].style.transform='translateY(-'+(+c)+'em)';cols[i].parentNode.style.width=DW[c]+'em';}});}
   buildCols(fmt(P[0].n));requestAnimationFrame(function(){setNum(P[0].n);});
   var cur=0,$=function(id){return document.getElementById(id);};
-  function show(i){if(i===cur)return;cur=i;var p=P[i];setNum(p.n);$('pr-n').textContent=fmt(p.n)+'円';$('pr-u').textContent=p.u;$('pr-s').textContent=(i+1)+' / '+P.length;$('pr-t').textContent=p.t;$('pr-d').textContent=p.d;$('pr-m').textContent=p.m;$('pr-a').textContent=p.al;$('pr-a').href=p.a;
+  function show(i){if(i===cur)return;cur=i;var p=P[i];setNum(p.n);$('pr-n').textContent=fmt(p.n)+'円';$('pr-u').textContent=p.u;$('pr-s').textContent=(i+1)+' / '+P.length;$('pr-t').textContent=p.t;$('pr-d').textContent=p.d;$('pr-m').textContent=p.m;$('pr-a').textContent=p.al;$('pr-a').href=p.a;if(window.tkPhrase)['pr-t','pr-d','pr-m'].forEach(function(k){tkPhrase($(k));});
     var box=$('pr-v').parentNode,isImg=/\.webp$/.test(p.v);
     box.innerHTML=isImg?'<img id="pr-v" src="'+p.v+'" alt="ホームページを表示したノートパソコン">':'<video id="pr-v" src="'+p.v+'" poster="'+p.po+'" autoplay muted loop playsinline></video>';
     gsap.fromTo('.price__r h3,.price__r p,.price__r .frame',{y:16,opacity:0},{y:0,opacity:1,duration:.45,stagger:.05,ease:'power2.out'});}
@@ -48,7 +48,8 @@
 
   /* 残像のある文字：一文字ずつ、ピンクと灰色の影を引きずって降りてくる */
   document.querySelectorAll('[data-echo]').forEach(function(el){
-    var html=el.innerHTML.split(/(<br>)/);el.setAttribute('aria-label',el.textContent);el.innerHTML='<span aria-hidden="true">'+html.map(function(part){return part==='<br>'?part:part.split('').map(function(c){return '<span class="ch">'+c+'</span>';}).join('');}).join('')+'</span>';
+    var lines=el.innerHTML.split(/<br>/);el.setAttribute('aria-label',el.textContent);
+    el.innerHTML='<span aria-hidden="true">'+lines.map(function(t){return '<span class="ln">'+t.split('').map(function(c){return '<span class="ch">'+c+'</span>';}).join('')+'</span>';}).join('')+'</span>';
     gsap.fromTo(el.querySelectorAll('.ch'),{yPercent:-60,opacity:0,'--e':1},{yPercent:0,opacity:1,'--e':0,duration:.9,stagger:.04,ease:'power3.out',scrollTrigger:{trigger:el,start:'top 80%'}});
   });
   /* 名前が左右から額縁に寄ってくる */

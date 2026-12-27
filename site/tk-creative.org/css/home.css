@@ -27,9 +27,10 @@
 .sun{position:absolute;left:62%;bottom:38%;width:min(40vw,520px);aspect-ratio:2/1;border-radius:999px 999px 0 0;background:var(--sun);translate:-50% 0;transform-origin:50% 100%}
 .sea{position:absolute;left:0;right:0;bottom:0;height:38%;background:var(--paper);overflow:hidden}
 .sea i{position:absolute;left:0;right:0;background:var(--stripe)}
-.sunset__t,.sunset__p{z-index:4}
-.sunset__t{position:absolute;left:var(--pad);top:clamp(90px,15vh,150px);font:800 clamp(2.4rem,6.4vw,6.4rem)/1.12 var(--jp);max-width:12em}
-.sunset__p{position:absolute;left:var(--pad);top:calc(clamp(90px,15vh,150px) + clamp(7rem,15vw,15rem));max-width:28em;font-size:16px;line-height:1.9;background:var(--paper);padding:10px 14px;border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:12px}
+/* 見出しと説明は上から順に並べる（見出しが何行になっても重ならない） */
+.sunset__c{position:absolute;z-index:4;left:var(--pad);right:var(--pad);top:clamp(90px,15vh,150px)}
+.sunset__t{font:800 clamp(2.4rem,6.4vw,6.4rem)/1.12 var(--jp)}
+.sunset__p{max-width:28em;margin-top:clamp(16px,1.6vw,26px);font-size:16px;line-height:1.9;background:var(--paper);padding:10px 14px;border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:12px}
 .sunset__drone{position:absolute;z-index:3;width:min(22vw,300px);left:0;top:22%;filter:drop-shadow(8px 10px 0 rgba(0,0,0,.85))}
 
 /* 料金の年表（Daddy Yankee の年号の切り替わり） */
@@ -90,10 +91,9 @@
   .name .frame{width:46vw;order:0}
   .sunset{height:200svh}
   .sun{left:68%;width:62vw}
-  .sunset__t{font-size:clamp(2rem,9.6vw,3rem);top:90px}
-  .sunset__p{top:calc(98px + clamp(2rem,9.6vw,3rem)*2.4);right:var(--pad);font-size:14px}
+  .sunset__c{top:90px}.sunset__t{font-size:clamp(2rem,9.6vw,3rem)}
+  .sunset__p{margin-top:14px;font-size:14px}
   .sunset__drone{width:38vw;top:66%;z-index:1}
-  .sunset__t,.sunset__p{z-index:4}
   .price{height:440svh}
   .price__pin{grid-template-columns:minmax(0,1fr);align-content:start;padding-top:120px;gap:8px}
   .price__h{top:78px}

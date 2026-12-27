@@ -20,6 +20,8 @@ ul,ol{list-style:none}
 fieldset{border:0;min-width:0}
 [hidden]{display:none!important}
 h1,h2,h3,p,li,dt,dd,legend,label,summary,button,th,td,figcaption{word-break:auto-phrase;text-wrap:pretty}
+/* 文節での改行（auto-phrase）に対応しない Safari などは、js/site.js が切れ目を入れる */
+.phrased{word-break:keep-all;overflow-wrap:anywhere}
 :focus-visible{outline:3px solid var(--sun);outline-offset:3px}
 .sr,.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
@@ -61,6 +63,7 @@ body.menu-open{overflow:hidden}
 
 /* 影を引きずる文字・額縁・図形 */
 .echo{text-shadow:0 .05em 0 var(--stripe),0 .1em 0 var(--ghost)}
+.echo .ln{display:block;white-space:nowrap}
 .echo .ch{display:inline-block}
 .frame{position:relative;padding:7px;border:2px solid var(--stripe);background:var(--paper)}
 .frame video,.frame img{width:100%;height:100%;object-fit:cover;background:#06131f}

@@ -31,3 +31,6 @@ GSAP 3.15.1＋ScrollTrigger、Lenis 1.3.32。`js/vendor/` に置いた決まっ�
 
 ## 料金を直す場所
 トップの料金は `preview.html` の `.price-list`。回る数字の画面はここを読むので、直すのはこの1か所。最初の表示だけ `.price__pin` にも同じ文がある（1件目）。
+
+## 見た目を確かめるブラウザー（2026-12-27）
+Chrome だけで済ませず、Safari でも見る。Safari は `word-break:auto-phrase` に対応していないため、`js/site.js` が文節の切れ目を入れている。文字ごとに動かす見出し（`data-echo`）は、1行ずつ `.ln`（折り返さない）で囲む。

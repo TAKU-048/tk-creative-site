@@ -1,4 +1,22 @@
 /* 全ページ共通：開くメニュー・よくある質問・近づいたら読み込む動画 */
+/* 日本語を文節で改行する。対応していないブラウザー（Safari など）だけ、切れ目に <wbr> を入れる */
+(function(){
+  if(window.CSS&&CSS.supports('word-break','auto-phrase'))return;
+  /* ひらがな・句読点のあとに漢字・カタカナ・英数字が来るところで切る。「お店」「ご相談」の お・ご のあとでは切らない */
+  var cut=/((?![おご])[\u3041-\u3096、。！？」』）：＆／])(?=[\u4e00-\u9fff々\u30a0-\u30ffA-Za-z0-9「『（¥]|[おご][\u4e00-\u9fff])|(・)(?=.)/g;
+  function phrase(el){
+    if(el.closest('[data-echo],svg,.odo'))return;
+    var w=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),list=[],n;while(n=w.nextNode())if(!n.parentNode.closest('.phrased'))list.push(n);
+    list.forEach(function(t){
+      var parts=t.nodeValue.replace(cut,'$1$2\u0000').split('\u0000');if(parts.length<2)return;
+      var f=document.createDocumentFragment();parts.forEach(function(s,i){if(i)f.appendChild(document.createElement('wbr'));f.appendChild(document.createTextNode(s));});
+      t.parentNode.replaceChild(f,t);
+    });
+    el.classList.add('phrased');
+  }
+  window.tkPhrase=function(el){el.classList.remove('phrased');phrase(el);};
+  document.querySelectorAll('h1,h2,h3,p,li,dt,dd,legend,label,summary,button,th,td,figcaption,.faq-a,.go strong,.go span,.demo-point,.demo-name').forEach(phrase);
+})();
 (function(){
   var btn=document.querySelector('.head__menu'),menu=document.getElementById('site-menu');
   if(btn&&menu){
