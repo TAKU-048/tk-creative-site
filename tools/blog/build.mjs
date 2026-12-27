@@ -6,6 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {nav as siteNav, foot as siteFoot} from '../site/parts.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const srcDir = path.join(root, 'content/blog');
@@ -51,24 +52,10 @@ export function render(body) {
   return { html: out.join('\n'), toc };
 }
 
-const nav = (prefix) => `<nav id="tk-nav">
-  <a class="nav-logo" href="${prefix}preview.html" aria-label="TK-creative トップページ"><img src="${prefix}tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></a>
-  <button class="svc-menu-btn" type="button" aria-expanded="false" aria-controls="svc-menu"><span class="svc-menu-bars" aria-hidden="true"></span>メニュー</button>
-  <ul class="svc-menu" id="svc-menu">
-    <li><a href="${prefix}preview.html">トップ</a></li>
-    <li><a href="${prefix}web-subscription.html">ホームページ制作</a></li>
-    <li><a href="${prefix}service-ai.html">AI業務効率化</a></li>
-    <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST</a></li>
-    <li><a href="${prefix}contact.html?service=web-subscription">お問い合わせ</a></li>
-  </ul>
-  <a class="nav-red" href="${prefix}web-subscription.html#free">【無料】構成案を受け取る</a>
-</nav>`;
-const foot = (prefix) => `<footer id="tk-footer">
-  <div class="footer-logo"><img src="${prefix}tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></div>
-  <nav class="footer-nav"><a href="${prefix}preview.html">トップに戻る</a><a href="${prefix}web-subscription.html">月額ホームページ制作</a><a href="${prefix}blog/">ブログ</a><a href="${prefix}contact.html">お問い合わせ</a></nav>
-  <p class="footer-copy">&copy; 2026 TK-creative. All rights reserved.</p>
-</footer>
-<script>(function(){var b=document.querySelector('.svc-menu-btn'),m=document.getElementById('svc-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',String(o));m.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>`;
+// ヘッダー・メニュー・フッターは全ページ共通（tools/site/parts.mjs）
+const nav = (prefix) => siteNav(prefix, { cta: 'web-subscription.html#free', ctaLabel: '無料の構成案', contact: 'contact.html?service=web-subscription', current: 'blog/' });
+const foot = (prefix) => `${siteFoot(prefix, { contact: 'contact.html?service=web-subscription' })}
+<script src="${prefix}js/site.js"></script>`;
 const head = (title, desc, url, prefix, extra = '') => `<!DOCTYPE html>
 <html lang="ja">
 <head>
@@ -81,10 +68,11 @@ const head = (title, desc, url, prefix, extra = '') => `<!DOCTYPE html>
 <meta property="og:description" content="${esc(desc)}">
 <meta property="og:url" content="${url}">
 <meta property="og:type" content="${extra ? 'article' : 'website'}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="${prefix}css/tk-pages.css">${extra}
+<link rel="preload" href="${prefix}fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="${prefix}fonts/fonts.css">
+<link rel="stylesheet" href="${prefix}css/site.css">
+<link rel="stylesheet" href="${prefix}css/pages.css">
+<link rel="stylesheet" href="${prefix}css/blog.css">${extra}
 </head>
 <body>
 <!-- このページは tools/blog/build.mjs が content/blog の原稿から作る。直接書き換えない -->`;
@@ -98,15 +86,15 @@ export function pageFor(p) {
   return `${head(meta.title + ' | TK-creative. ブログ', meta.description, url, '../', ld)}
 ${nav('../')}
 <main>
-<section class="ph">
+<section class="ph ph--m">
   <div class="wrap">
     <p class="crumbs"><a href="./">ブログ</a> ／ ${esc(meta.category)}</p>
     <h1>${esc(meta.title)}</h1>
-    <p>${esc(meta.description)}</p>
+    <p class="lead">${esc(meta.description)}</p>
     <div class="post-meta"><time datetime="${meta.date}">${jp(meta.date)}</time><span>${esc(meta.category)}</span><span>TK-creative.</span></div>
   </div>
 </section>
-<section class="sec">
+<section class="sec post">
   <div class="wrap">
     <article class="prose">
 ${tocHtml}${html}
@@ -114,7 +102,7 @@ ${tocHtml}${html}
     <aside class="post-cta" data-service-cta>
       <h2>ホームページのこと、まとめて任せませんか？</h2>
       <p>TK-creative.の月額ホームページ制作は、初期制作費0円・月額9,600円（税別）。制作から公開後の更新・管理まで、まとめてお任せいただけます。</p>
-      <a class="btn btn-red" href="${SERVICE}">月額ホームページ制作サービスを見る</a>
+      <a class="btn btn--sun btn--big" href="${SERVICE}">月額ホームページ制作サービスを見る</a>
     </aside>
   </div>
 </section>
@@ -126,18 +114,18 @@ ${foot('../')}
 }
 
 export function indexFor(posts) {
-  const items = posts.map(p => `      <li><a href="${p.meta.slug}.html"><span class="cat">${esc(p.meta.category)}</span><h2>${esc(p.meta.title)}</h2><p>${esc(p.meta.description)}</p><time datetime="${p.meta.date}">${jp(p.meta.date)}</time></a></li>`).join('\n');
+  const items = posts.map(p => { const [y, m, d] = p.meta.date.split('-').map(Number); return `      <li><a href="${p.meta.slug}.html"><time datetime="${p.meta.date}"><b>${m}.${d}</b>${y}年</time><div><h2>${esc(p.meta.title)}</h2><p>${esc(p.meta.description)}</p><span class="cat">${esc(p.meta.category)}</span></div></a></li>`; }).join('\n');
   return `${head('ブログ｜小さなお店のホームページとGoogleマップ集客 | TK-creative.', '小さなお店の経営者向けに、ホームページやGoogleマップ集客の悩みと、その解決のヒントをお届けします。', `${SITE}/blog/`, '../')}
 ${nav('../')}
 <main>
-<section class="ph">
+<section class="ph ph--m">
   <div class="wrap">
-    <span class="tag">ブログ</span>
-    <h1>小さなお店の、<br><em>ホームページとGoogleマップ集客</em>。</h1>
-    <p>小さなお店の経営者のみなさまに向けて、ホームページやGoogleマップ集客のよくある悩みと、その解決のヒントを毎週お届けします。</p>
+    <h1 class="echo">ブログ</h1>
+    <p class="blog-t">小さなお店の、<br>ホームページとGoogleマップ集客。</p>
+    <p class="lead">小さなお店の経営者のみなさまに向けて、ホームページやGoogleマップ集客のよくある悩みと、その解決のヒントを毎週お届けします。</p>
   </div>
 </section>
-<section class="sec sec-gray">
+<section class="sec posts-sec">
   <div class="wrap">
     <ul class="posts">
 ${items || '      <li><p>記事は準備中です。</p></li>'}

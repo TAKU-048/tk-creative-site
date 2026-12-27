@@ -1,0 +1,78 @@
+/* TK-creative 共通（2026-12-27）。決まりは docs/design.md。
+   色：グレー・黒・橙の3つ。見出しは LINE Seed JP、英字と数字は Anton。 */
+:root{
+  --paper:#DFE1E2; --grid:rgba(0,0,0,.07); --ink:#141618; --sub:#4A4F54; --stripe:#A9B0B5; --ghost:#C6CACD;
+  --sun:#FF7417; --white:#fff; --panel:#141618;
+  --jp:'LINE Seed JP',"Hiragino Sans","Yu Gothic",sans-serif; --en:'Anton','LINE Seed JP',sans-serif;
+  --pad:clamp(18px,4vw,60px); --r:12px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{overflow-x:clip;-webkit-text-size-adjust:100%;scroll-padding-top:96px}
+body{font:400 16px/1.9 var(--jp);color:var(--ink);background-color:var(--paper);
+  background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:120px 120px;
+  overflow-x:clip;line-break:strict}
+a{color:inherit;text-decoration:none}
+img,video,iframe{display:block;max-width:100%}
+img{height:auto}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer}
+ul,ol{list-style:none}
+fieldset{border:0;min-width:0}
+[hidden]{display:none!important}
+h1,h2,h3,p,li,dt,dd,legend,label,summary,button,th,td,figcaption{word-break:auto-phrase;text-wrap:pretty}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.sr,.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ボタン：黒い枠と固い影 */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 20px;border:2px solid #000;border-radius:var(--r);background:var(--white);color:#000;font:800 14px/1.3 var(--jp);letter-spacing:.04em;text-align:center;box-shadow:4px 4px 0 #000;transition:transform .15s,box-shadow .15s;cursor:pointer}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 #000}
+.btn:active{transform:translate(4px,4px);box-shadow:none}
+.btn--sun{background:var(--sun)}
+.btn--big{min-height:60px;padding:0 28px;font-size:17px}
+.btn:disabled{background:var(--ghost);color:#5b6166;cursor:not-allowed;transform:none;box-shadow:none}
+
+/* ヘッダー */
+.head{position:fixed;inset:0 0 auto;z-index:60;display:flex;justify-content:space-between;align-items:flex-start;padding:16px var(--pad);pointer-events:none}
+.head>*{pointer-events:auto}
+.head__logo{transition:opacity .25s,transform .25s}
+.head.is-down .head__logo:not(:focus-visible){opacity:0;transform:translateY(-16px);pointer-events:none}
+.head__logo img{height:46px;width:auto;filter:brightness(0);transition:filter .3s}
+.head.on-dark .head__logo img{filter:none}
+.head__r{display:flex;gap:12px}
+
+/* 開くメニュー */
+.menu{position:fixed;inset:0;z-index:80;background:var(--panel);color:var(--white);overflow-y:auto;overscroll-behavior:contain;animation:menu-in .35s cubic-bezier(.7,0,.2,1)}
+@keyframes menu-in{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0)}}
+.menu__close{position:fixed;top:16px;right:var(--pad);z-index:1}
+.menu__in{min-height:100%;display:grid;grid-template-columns:minmax(0,8fr) minmax(0,4fr);gap:40px;align-items:end;padding:96px var(--pad) 48px}
+.menu__main a{display:inline-block;padding:.12em 0;font:800 clamp(1.7rem,min(5.2vw,8.6vh),4.4rem)/1.25 var(--jp);transition:color .2s,transform .2s}
+.menu__main a:hover,.menu__sub a:hover{color:var(--sun)}
+.menu__main a:hover{transform:translateX(12px)}
+.menu a[aria-current]{color:var(--sun)}
+.menu__sub{border-left:2px solid #4a4f54;padding-left:24px}
+.menu__sub a{display:inline-flex;align-items:center;min-height:44px;font-weight:800;font-size:15px}
+body.menu-open{overflow:hidden}
+
+/* フッター */
+.foot{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;margin:0 var(--pad);padding:20px 0 32px;border-top:2px solid var(--ink);font-size:13px}
+.foot__nav,.foot__sns{display:flex;flex-wrap:wrap;gap:2px 20px}
+.foot a{display:inline-flex;align-items:center;min-height:32px}
+.foot a:hover{text-decoration:underline;text-underline-offset:4px}
+
+/* 影を引きずる文字・額縁・図形 */
+.echo{text-shadow:0 .05em 0 var(--stripe),0 .1em 0 var(--ghost)}
+.echo .ch{display:inline-block}
+.frame{position:relative;padding:7px;border:2px solid var(--stripe);background:var(--paper)}
+.frame video,.frame img{width:100%;height:100%;object-fit:cover;background:#06131f}
+.shape{overflow:visible;position:absolute;z-index:2;pointer-events:none;filter:drop-shadow(6px 6px 0 #000)}
+
+@media (max-width:860px){
+  .head{padding:14px var(--pad)}
+  .head__logo img{height:40px}
+  .menu__in{grid-template-columns:minmax(0,1fr);align-content:start;gap:22px;padding-top:84px}
+  .menu__main a{font-size:clamp(1.55rem,min(7.4vw,5.6vh),2.3rem)}
+  .menu__sub{border-left:0;border-top:2px solid #4a4f54;padding:14px 0 0}
+  .foot{flex-direction:column}
+}
+@media (max-width:560px){.head__cta{display:none}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}

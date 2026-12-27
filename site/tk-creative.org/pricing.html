@@ -5,375 +5,81 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>料金 — TK-creative.</title>
 <meta name="description" content="TK-creative の料金一覧。ドローン空撮・サーフィン撮影などの映像制作の料金をご案内します。">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
-<style>
-/* 料金ページ：トップページと同じデザイン（白ベース＋Noto＋ターコイズ）。
-   構成はそのまま（ヒーロー写真・料金行・流れ・FAQ・CTAの順序と内容を維持）。 */
-:root{
-  --teal:#1E8A82; --teal-lt:#58b9b5; --teal-pale:#73cbc7;
-  --grad:linear-gradient(100deg,#1E8A82 0%,#58b9b5 100%);
-  --deep:#07201E; --deep2:#0B2E2B;
-  --ink:#1E1E1E; --ink-2:#5B5B5B; --gray:#F5F4F2; --line:#E6E3DF;
-}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px;overflow-x:clip}
-body{font-family:'Noto Sans JP',"Hiragino Sans","Yu Gothic",system-ui,sans-serif;color:var(--ink);background:#fff;line-height:1.85;overflow-x:clip;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-img{max-width:100%;height:auto;display:block}
-:focus-visible{outline:3px solid var(--teal-lt);outline-offset:3px}
-
-/* ナビ（白） */
-#tk-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;gap:12px;padding:12px 28px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line)}
-#tk-nav.scrolled{box-shadow:0 6px 20px -12px rgba(0,0,0,.25)}
-.nav-logo{display:flex;align-items:center;line-height:0}
-.nav-logo img{display:block;width:80px;filter:brightness(0)}
-.nav-back{margin-left:auto;display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;font-size:.82rem;font-weight:700;color:var(--teal);border:1.5px solid var(--teal)}
-.nav-back:hover{background:#EAF6F5}
-.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 18px;border-radius:8px;font-size:.82rem;font-weight:700;color:#fff;background:var(--grad);box-shadow:0 6px 14px -8px rgba(30,138,130,.9);margin-left:12px}
-.nav-cta:hover{filter:brightness(1.06)}
-
-/* ヒーロー：写真のまま */
-#pricing-hero{position:relative;min-height:70vh;display:flex;flex-direction:column;justify-content:flex-end;padding:200px 48px 80px;background-image:url('images/pricing-hero.jpg');background-size:cover;background-position:center}
-#pricing-hero::before{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(4,16,15,.45) 0%,rgba(4,16,15,.35) 45%,rgba(4,16,15,.78) 100%)}
-#pricing-hero>*{position:relative;z-index:1}
-.pricing-eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.3em;color:var(--teal-pale);margin-bottom:20px}
-.pricing-h{font-weight:900;font-size:clamp(3.2rem,9vw,6.5rem);line-height:1.05;letter-spacing:-.02em;color:#fff;margin-bottom:40px}
-.pricing-h .outline{color:#fff;-webkit-text-stroke:0}
-.pricing-overview{display:flex;gap:64px;border-top:1px solid rgba(255,255,255,.25);padding-top:28px}
-.pricing-ov-item{display:flex;flex-direction:column;gap:4px}
-.pricing-ov-tag{font-size:.72rem;font-weight:700;letter-spacing:.2em;color:var(--teal-pale)}
-.pricing-ov-name{font-weight:700;font-size:1rem;color:#fff}
-.pricing-ov-price{font-weight:900;font-size:2rem;color:#fff;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.pricing-ov-note{font-size:.72rem;color:rgba(255,255,255,.7);letter-spacing:.06em}
-.pricing-taxnote{margin-top:28px;font-size:.78rem;letter-spacing:.06em;color:rgba(255,255,255,.7)}
-
-/* セクション共通 */
-.section-wrap{padding:96px 48px}
-.section-label{font-size:.78rem;font-weight:700;letter-spacing:.28em;color:var(--teal);margin-bottom:14px}
-.section-h{font-weight:900;font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.3;letter-spacing:.01em;margin-bottom:44px}
-.section-h::after{content:"";display:block;width:56px;height:6px;background:var(--grad);border-radius:3px;margin-top:16px}
-
-/* サービス帯 */
-.svc-band{position:relative;overflow:hidden;padding:96px 48px 0}
-.svc-band-num{font-size:.78rem;font-weight:700;letter-spacing:.28em;color:var(--teal);margin-bottom:14px}
-.svc-band-h{font-weight:900;font-size:clamp(2rem,4.5vw,3.4rem);line-height:1.15;letter-spacing:-.01em;margin-bottom:16px}
-.svc-band-h::after{content:"";display:block;width:56px;height:6px;background:var(--grad);border-radius:3px;margin-top:16px}
-.svc-band-lead{font-size:.92rem;color:var(--ink-2);line-height:1.95;max-width:640px}
-.svc-band-lead strong{color:var(--ink)}
-
-/* 料金行 */
-.rate-rows{display:flex;flex-direction:column;border-top:1px solid var(--line);margin-top:8px}
-.rate-row{display:flex;align-items:center;justify-content:space-between;gap:48px;padding:32px 8px;border-bottom:1px solid var(--line);transition:background .2s}
-.rate-row:hover{background:var(--gray)}
-.rate-name{font-weight:900;font-size:1.15rem;margin-bottom:6px}
-.rate-desc{font-size:.86rem;color:var(--ink-2);line-height:1.85;max-width:560px}
-.rate-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
-.rate-tag{font-size:.76rem;font-weight:700;color:var(--teal);background:#EAF6F5;border-radius:999px;padding:4px 14px}
-.rate-right{text-align:right;flex-shrink:0}
-.rate-price{font-weight:900;font-size:clamp(1.5rem,2.4vw,2.1rem);white-space:nowrap;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.rate-note{font-size:.76rem;color:var(--ink-2);letter-spacing:.06em;margin-top:5px}
-
-/* 補足ボックス */
-.note-box{border-radius:14px;box-shadow:0 0 0 1px var(--line);padding:26px 30px;margin-top:44px;background:#fff}
-.note-box-title{font-size:.78rem;font-weight:700;letter-spacing:.2em;color:var(--teal);margin-bottom:10px}
-.note-box-body{font-size:.86rem;color:var(--ink-2);line-height:1.9}
-
-/* サーフスクールへの導線 */
-.surf-school-link{display:flex;align-items:center;justify-content:space-between;gap:32px;margin:0 48px 96px;padding:32px 36px;border-radius:14px;background:#fff;box-shadow:0 0 0 1px var(--line);transition:box-shadow .2s}
-.surf-school-link:hover{box-shadow:0 0 0 2px var(--teal)}
-.surf-school-link-kicker{font-size:.72rem;font-weight:700;letter-spacing:.2em;color:var(--teal);margin-bottom:8px}
-.surf-school-link-title{font-weight:900;font-size:clamp(1.25rem,2.4vw,1.9rem);line-height:1.3}
-.surf-school-link-desc{font-size:.86rem;color:var(--ink-2);line-height:1.85;margin-top:8px;max-width:620px}
-.surf-school-link-arrow{width:48px;height:48px;flex:none;display:grid;place-items:center;border-radius:8px;background:var(--grad);color:#fff;font-size:1.15rem}
-
-/* 依頼の流れ */
-#flow{background:var(--gray)}
-.flow-list{display:flex;flex-direction:column;border-top:1px solid var(--line)}
-.flow-step{display:flex;align-items:flex-start;gap:48px;padding:36px 0;border-bottom:1px solid var(--line)}
-.flow-step-num{font-weight:900;font-size:3rem;color:rgba(30,138,130,.22);line-height:1;min-width:80px;letter-spacing:-.02em;font-variant-numeric:tabular-nums}
-.flow-step-title{font-weight:900;font-size:1.05rem;margin-bottom:8px}
-.flow-step-desc{font-size:.88rem;color:var(--ink-2);line-height:1.9}
-
-/* FAQ */
-#faq{background:#fff}
-.faq-list{border-top:1px solid var(--line)}
-.faq-item{border-bottom:1px solid var(--line)}
-.faq-q{display:flex;justify-content:space-between;align-items:center;padding:22px 4px;cursor:pointer;gap:24px}
-.faq-q-text{font-size:.95rem;font-weight:700}
-.faq-icon{width:30px;height:30px;border:1.5px solid var(--teal);border-radius:50%;display:flex;align-items:center;justify-content:center;flex-shrink:0;font-size:1rem;color:var(--teal);transition:transform .3s,background .2s}
-.faq-item.open .faq-icon{transform:rotate(45deg);background:var(--teal);color:#fff}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .4s ease}
-.faq-a-inner{font-size:.88rem;color:var(--ink-2);line-height:1.95;padding-bottom:22px;max-width:760px}
-
-/* CTA：深いターコイズの帯 */
-#cta{padding:110px 48px;text-align:center;background:radial-gradient(120% 140% at 50% 0%,#0E3B36 0%,var(--deep2) 45%,var(--deep) 100%);color:#fff}
-.cta-h{font-weight:900;font-size:clamp(2rem,5vw,3.6rem);line-height:1.25;letter-spacing:-.01em;margin-bottom:40px}
-.cta-h .outline{color:#fff;-webkit-text-stroke:0}
-.cta-btn{display:inline-flex;align-items:center;gap:12px;min-height:58px;padding:0 34px;border-radius:999px;background:var(--grad);color:#fff;font-weight:700;font-size:1rem;box-shadow:0 10px 22px -10px rgba(30,138,130,.8)}
-.cta-btn:hover{filter:brightness(1.06)}
-.cta-email{display:block;margin-top:20px;font-size:.88rem;color:rgba(255,255,255,.8)}
-
-/* フッター（白） */
-#tk-footer{padding:44px 48px 36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;font-size:.82rem;color:var(--ink-2);background:#fff}
-.footer-logo img{width:74px;filter:brightness(0)}
-.footer-nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-right:auto}
-.footer-nav a:hover{color:var(--ink)}
-
-/* 飾り：透かしの文字・ドローン */
-.deco-word{position:absolute;font-weight:900;font-size:clamp(4rem,11vw,8.5rem);line-height:1;letter-spacing:-.02em;color:transparent;-webkit-text-stroke:1.5px rgba(30,138,130,.18);pointer-events:none;user-select:none;white-space:nowrap;z-index:0}
-.deco-drone{position:absolute;pointer-events:none;opacity:.07;z-index:0}
-.svc-band>*:not(.deco-word):not(.deco-drone){position:relative;z-index:1}
-
-/* 出現アニメーション */
-.reveal{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
-.reveal.revealed{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
-
-@media(max-width:768px){
-  .deco-word{display:none}
-  #tk-nav{padding:10px 14px}
-  .nav-logo img{width:66px}
-  .nav-back,.nav-cta{font-size:.74rem;padding:0 10px}
-  #pricing-hero{padding:140px 24px 60px}
-  .pricing-overview{flex-direction:column;gap:24px}
-  .section-wrap{padding:72px 24px}
-  .svc-band{padding:72px 24px 0}
-  .rate-row{flex-direction:column;align-items:flex-start;gap:14px;padding:26px 4px}
-  .rate-right{text-align:left}
-  .note-box{padding:22px 20px}
-  .surf-school-link{margin:0 24px 72px;padding:24px}
-  .flow-step{gap:24px}
-  .flow-step-num{font-size:2rem;min-width:48px}
-  #cta{padding:80px 24px}
-  #tk-footer{padding:36px 24px 28px}
-}
-</style>
-</head><body>
-<nav id="tk-nav">
-  <a class="nav-logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></a>
-  <a class="nav-back" href="preview.html">← トップ<span class="long">に戻る</span></a>
-  <a class="nav-cta" href="contact.html">相談する</a>
-</nav>
-
-<!-- HERO -->
-<section id="pricing-hero">
-  <p class="pricing-eyebrow reveal">Pricing</p>
-  <h1 class="pricing-h reveal">料<span class="outline">金</span></h1>
-  <div class="pricing-overview reveal reveal-d1">
-    <div class="pricing-ov-item">
-      <span class="pricing-ov-tag">Film</span>
-      <span class="pricing-ov-name">映像制作</span>
-      <span class="pricing-ov-price">¥15,000〜</span>
-      <span class="pricing-ov-note">税抜 / ワンセッション</span>
-    </div>
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+<!-- parts:nav -->
+<header class="head" id="tk-nav">
+  <a class="head__logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-white.png" alt="TK-creative" width="240" height="193"></a>
+  <div class="head__r">
+    <a class="btn btn--sun head__cta" href="contact.html">相談する</a>
+    <button class="btn head__menu" type="button" aria-expanded="false" aria-controls="site-menu">メニュー</button>
   </div>
-  <p class="pricing-taxnote">表示価格はすべて税抜です。別途消費税を申し受けます。</p>
-</section>
-
-
-<!-- ============ 01 映像制作 ============ -->
-<section id="svc-film" class="svc-band">
-  <span class="deco-word" aria-hidden="true" style="top:16px;right:-14px">PRICE</span>
-  <p class="svc-band-num reveal">Service 01</p>
-  <h2 class="svc-band-h reveal">Film</h2>
-  <p class="svc-band-lead reveal">ドローン空撮・サーフィン撮影・映像編集。撮影から納品まで一貫して対応します。静岡県を拠点に活動中。バリ島で4年間培った経験をもとに、最良のタイミングを狙います。<br><br><strong>撮影は写真・動画ともにドローンによる空撮に限ります。</strong>地上からの撮影はお受けしておりません。</p>
-</section>
-
-<section class="section-wrap" style="padding-top:48px;position:relative;overflow:hidden;">
-  <img class="deco-drone" src="images/drone-cutout.png" alt="" aria-hidden="true" style="width:300px;right:-40px;bottom:-30px;transform:rotate(8deg)">
-  <div class="rate-rows reveal">
-
-    <div class="rate-row">
-      <div>
-        <p class="rate-name">Session</p>
-        <p class="rate-desc">撮影した全データをそのままお渡しする、生データ渡しプラン。編集はご自身で行いたい方に。</p>
-        <div class="rate-tags"><span class="rate-tag">撮影80分</span><span class="rate-tag">全データ納品</span><span class="rate-tag">MP4 / RAW</span></div>
-      </div>
-      <div class="rate-right">
-        <p class="rate-price">¥15,000</p>
-        <p class="rate-note">税抜 / ワンセッション</p>
-      </div>
-    </div>
-
-    <div class="rate-row">
-      <div>
-        <p class="rate-name">Session + Edit</p>
-        <p class="rate-desc">カット・BGM・カラー調整まで行い、そのまま公開できるハイライト動画をお渡しします。生データも付属。</p>
-        <div class="rate-tags"><span class="rate-tag">撮影80分</span><span class="rate-tag">簡易編集</span><span class="rate-tag">1〜3分</span></div>
-      </div>
-      <div class="rate-right">
-        <p class="rate-price">¥20,000</p>
-        <p class="rate-note">税抜 / ワンセッション</p>
-      </div>
-    </div>
-
-    <div class="rate-row">
-      <div>
-        <p class="rate-name">不動産 Plan A</p>
-        <p class="rate-desc">物件の写真撮影プラン。外観・周辺環境を空から押さえ、物件情報の掲載に使える写真をお渡しします。</p>
-        <div class="rate-tags"><span class="rate-tag">写真</span><span class="rate-tag">1物件</span></div>
-      </div>
-      <div class="rate-right">
-        <p class="rate-price">¥20,000</p>
-        <p class="rate-note">税抜 / 1物件</p>
-      </div>
-    </div>
-
-    <div class="rate-row">
-      <div>
-        <p class="rate-name">不動産 Plan B</p>
-        <p class="rate-desc">写真に加え、物件周辺の空撮動画（1〜2分）を制作。YouTubeやSNSでの物件PR、内覧動画に活用いただけます。</p>
-        <div class="rate-tags"><span class="rate-tag">写真</span><span class="rate-tag">空撮動画</span><span class="rate-tag">1〜2分</span></div>
-      </div>
-      <div class="rate-right">
-        <p class="rate-price">¥35,000</p>
-        <p class="rate-note">税抜 / 1物件</p>
-      </div>
-    </div>
-
-    <div class="rate-row">
-      <div>
-        <p class="rate-name">不動産 Plan C</p>
-        <p class="rate-desc">フルパッケージ。ホテル・リゾート・商業施設など、規模の大きなプロモーション映像に対応します。</p>
-        <div class="rate-tags"><span class="rate-tag">写真</span><span class="rate-tag">動画</span><span class="rate-tag">編集込み</span><span class="rate-tag">要相談</span></div>
-      </div>
-      <div class="rate-right">
-        <p class="rate-price">¥60,000〜</p>
-        <p class="rate-note">税抜 / 要相談</p>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="note-box reveal">
-    <p class="note-box-title">撮影の範囲と出張費について</p>
-    <p class="note-box-body">静岡県を中心に対応しています。その他の県は出張費用がかかります。</p>
-  </div>
-</section>
-
-<!-- サーフスクール導入への専用導線：個人向け撮影料金とは別の事業者向けページ -->
-<a class="surf-school-link reveal" href="surf-school-drone.html" aria-label="サーフスクール導入の詳細を見る">
-  <div>
-    <p class="surf-school-link-kicker">For Surf School Owners</p>
-    <h2 class="surf-school-link-title">サーフスクール導入はこちら</h2>
-    <p class="surf-school-link-desc">通常レッスンに、ドローン空撮と生徒さん向け思い出動画のオプションを追加する、スクール事業者向けの提携撮影サービスです。</p>
-  </div>
-  <span class="surf-school-link-arrow" aria-hidden="true">→</span>
-</a>
-
-<!-- FLOW -->
-<section id="flow" class="section-wrap">
-  <p class="section-label reveal">Process</p>
-  <h2 class="section-h reveal">依頼の流れ</h2>
-  <div class="flow-list reveal">
-    <div class="flow-step">
-      <div class="flow-step-num">01</div>
-      <div class="flow-step-body">
-        <p class="flow-step-title">お問い合わせ</p>
-        <p class="flow-step-desc">メールまたはお問い合わせフォームからご連絡ください。ご要望とおおよそのご予算をお知らせいただけるとスムーズです。</p>
-      </div>
-    </div>
-    <div class="flow-step">
-      <div class="flow-step-num">02</div>
-      <div class="flow-step-body">
-        <p class="flow-step-title">ヒアリング・お見積もり</p>
-        <p class="flow-step-desc">オンラインで詳細を伺い、内容と金額をご提示します。ここまで費用はかかりません。</p>
-      </div>
-    </div>
-    <div class="flow-step">
-      <div class="flow-step-num">03</div>
-      <div class="flow-step-body">
-        <p class="flow-step-title">制作・撮影</p>
-        <p class="flow-step-desc">スケジュールを調整のうえ着手します。途中経過は随時ご確認いただけます。</p>
-      </div>
-    </div>
-    <div class="flow-step">
-      <div class="flow-step-num">04</div>
-      <div class="flow-step-body">
-        <p class="flow-step-title">納品・お支払い</p>
-        <p class="flow-step-desc">ご確認いただき、修正を反映のうえ納品します。お支払いは、サブスクリプションの開始日から自動引き落としが始まります。</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq" class="section-wrap">
-  <p class="section-label reveal">FAQ</p>
-  <h2 class="section-h reveal">よくある質問</h2>
-  <div class="faq-list reveal">
-    <div class="faq-item">
-      <div class="faq-q"><span class="faq-q-text">見積もりは無料ですか？</span><span class="faq-icon">+</span></div>
-      <div class="faq-a"><p class="faq-a-inner">無料です。ヒアリングからお見積もりのご提示まで費用はかかりません。内容にご納得いただいてから着手します。</p></div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q"><span class="faq-q-text">修正は何回まで対応してもらえますか？</span><span class="faq-icon">+</span></div>
-      <div class="faq-a"><p class="faq-a-inner">2回まで無料で対応します。それ以降、または当初のご要望から大きく変わる場合は別途お見積もりします。</p></div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q"><span class="faq-q-text">遠方でも依頼できますか？</span><span class="faq-icon">+</span></div>
-      <div class="faq-a"><p class="faq-a-inner">静岡県を中心に対応しています。その他の県は出張費用がかかります。</p></div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-q"><span class="faq-q-text">複数のサービスをまとめて頼めますか？</span><span class="faq-icon">+</span></div>
-      <div class="faq-a"><p class="faq-a-inner">可能です。空撮とサーフィン撮影の組み合わせなど、まとめてお見積もりします。</p></div>
-    </div>
-  </div>
-</section>
-
-<!-- CTA -->
-<section id="cta">
-  <h2 class="cta-h reveal">まずは<br><span class="outline">相談から。</span></h2>
-  <a class="cta-btn reveal reveal-d1" href="contact.html">お問い合わせ →</a>
-  <span class="cta-email reveal reveal-d2">contact@tk-creative.org</span>
-</section>
-
-<footer id="tk-footer">
-  <nav class="footer-nav">
-    <a href="preview.html">&larr; トップに戻る</a>
-    <a href="contact.html">お問い合わせ</a>
+</header>
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="メニュー" data-lenis-prevent hidden>
+  <button class="btn menu__close" type="button">閉じる</button>
+  <nav class="menu__in" aria-label="メインメニュー">
+    <ul class="menu__main">
+      <li><a href="preview.html">トップ</a></li>
+      <li><a href="drone-filming.html">空撮・サーフィン撮影</a></li>
+      <li><a href="surf-school-drone.html">サーフスクール</a></li>
+      <li><a href="web-subscription.html">ホームページ制作</a></li>
+      <li><a href="pricing.html" aria-current="page">料金</a></li>
+      <li><a href="blog/">ブログ</a></li>
+      <li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <ul class="menu__sub">
+      <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST・おまかせプラン</a></li>
+      <li><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="mailto:contact@tk-creative.org">contact@tk-creative.org</a></li>
+    </ul>
   </nav>
-  <div class="footer-logo"><img src="tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></div>
-  <p class="footer-copy">&copy; 2026 TK-creative. All rights reserved.</p>
+</div>
+<!-- /parts:nav -->
+<main>
+<section class="ph"><div class="wrap ph__g">
+  <h1 class="echo">料金</h1>
+  <div><h2 style="font:800 1.3rem/1.5 var(--jp)">映像制作</h2><p class="rate__n">¥15,000〜</p><p class="rate__u">税抜 / ワンセッション</p></div>
+</div><svg class="shape" style="left:44%;top:26%;width:clamp(48px,7vw,104px)" viewBox="0 0 100 120" aria-hidden="true"><path d="M58 2L18 64h26L30 118l52-72H54L70 2z" fill="#FF7417" stroke="#000" stroke-width="3" stroke-linejoin="round"/></svg><svg class="shape" style="right:4%;top:17%;width:clamp(64px,9vw,130px)" viewBox="0 0 120 40" aria-hidden="true"><rect x="4" y="6" width="112" height="10" rx="2" fill="#A9B0B5" stroke="#000" stroke-width="2.5" transform="rotate(-8 60 11)"/><rect x="4" y="22" width="112" height="10" rx="2" fill="#FF7417" stroke="#000" stroke-width="2.5" transform="rotate(-8 60 27)"/></svg></section>
+<section class="sec" style="padding-top:0"><div class="wrap">
+  <div class="two" style="margin-bottom:clamp(28px,4vw,56px)"><p>ドローン空撮・サーフィン撮影・映像編集。撮影から納品まで一貫して対応します。静岡県を拠点に活動中。バリ島で4年間培った経験をもとに、最良のタイミングを狙います。</p><div><p><strong>撮影は写真・動画ともにドローンによる空撮に限ります。</strong>地上からの撮影はお受けしておりません。</p><p style="margin-top:12px">表示価格はすべて税抜です。別途消費税を申し受けます。</p></div></div>
+  <ul class="rate">
+<li><div><p class="rate__n">¥15,000</p><p class="rate__u">税抜 / ワンセッション</p></div><div><h3>Session</h3><p>撮影した全データをそのままお渡しする、生データ渡しプラン。編集はご自身で行いたい方に。</p><ul class="spec"><li>撮影80分</li><li>全データ納品</li><li>MP4 / RAW</li></ul></div></li>
+<li><div><p class="rate__n">¥20,000</p><p class="rate__u">税抜 / ワンセッション</p></div><div><h3>Session + Edit</h3><p>カット・BGM・カラー調整まで行い、そのまま公開できるハイライト動画をお渡しします。生データも付属。</p><ul class="spec"><li>撮影80分</li><li>簡易編集</li><li>1〜3分</li></ul></div></li>
+<li><div><p class="rate__n">¥20,000</p><p class="rate__u">税抜 / 1物件</p></div><div><h3>不動産 Plan A</h3><p>物件の写真撮影プラン。外観・周辺環境を空から押さえ、物件情報の掲載に使える写真をお渡しします。</p><ul class="spec"><li>写真</li><li>1物件</li></ul></div></li>
+<li><div><p class="rate__n">¥35,000</p><p class="rate__u">税抜 / 1物件</p></div><div><h3>不動産 Plan B</h3><p>写真に加え、物件周辺の空撮動画（1〜2分）を制作。YouTubeやSNSでの物件PR、内覧動画に活用いただけます。</p><ul class="spec"><li>写真</li><li>空撮動画</li><li>1〜2分</li></ul></div></li>
+<li><div><p class="rate__n">¥60,000〜</p><p class="rate__u">税抜 / 要相談</p></div><div><h3>不動産 Plan C</h3><p>フルパッケージ。ホテル・リゾート・商業施設など、規模の大きなプロモーション映像に対応します。</p><ul class="spec"><li>写真</li><li>動画</li><li>編集込み</li><li>要相談</li></ul></div></li>
+</ul>
+  <div class="box" style="margin-top:40px;max-width:760px"><h3>撮影の範囲と出張費について</h3><p>静岡県を中心に対応しています。その他の県は出張費用がかかります。</p></div>
+</div></section>
+<section class="sec"><div class="wrap">
+  <a class="go" href="surf-school-drone.html"><div><h2>サーフスクール導入はこちら</h2><p>通常レッスンに、ドローン空撮と生徒さん向け思い出動画のオプションを追加する、スクール事業者向けの提携撮影サービスです。</p></div><span class="btn">スクール向けの内容</span></a>
+</div></section>
+<section class="sec" id="flow"><div class="wrap"><h2 class="t2">依頼の流れ</h2><ol class="steps">
+<li><h3>お問い合わせ</h3><p>メールまたはお問い合わせフォームからご連絡ください。ご要望とおおよそのご予算をお知らせいただけるとスムーズです。</p></li>
+<li><h3>ヒアリング・お見積もり</h3><p>オンラインで詳細を伺い、内容と金額をご提示します。ここまで費用はかかりません。</p></li>
+<li><h3>制作・撮影</h3><p>スケジュールを調整のうえ着手します。途中経過は随時ご確認いただけます。</p></li>
+<li><h3>納品・お支払い</h3><p>ご確認いただき、修正を反映のうえ納品します。お支払いは、サブスクリプションの開始日から自動引き落としが始まります。</p></li>
+</ol></div></section>
+<section class="sec" id="faq"><div class="wrap"><h2 class="t2">よくある質問</h2><div class="faq">
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">見積もりは無料ですか？<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">無料です。ヒアリングからお見積もりのご提示まで費用はかかりません。内容にご納得いただいてから着手します。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">修正は何回まで対応してもらえますか？<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">2回まで無料で対応します。それ以降、または当初のご要望から大きく変わる場合は別途お見積もりします。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">遠方でも依頼できますか？<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">静岡県を中心に対応しています。その他の県は出張費用がかかります。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">複数のサービスをまとめて頼めますか？<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">可能です。空撮とサーフィン撮影の組み合わせなど、まとめてお見積もりします。</div></div>
+</div></div></section>
+<section class="end dark" id="cta" data-dark><div class="wrap"><h2>まずは<br>相談から。</h2><div class="row"><a class="btn btn--sun btn--big" href="contact.html">お問い合わせ</a><a class="mail" href="mailto:contact@tk-creative.org">contact@tk-creative.org</a></div></div></section>
+</main>
+<!-- parts:foot -->
+<footer class="foot" id="tk-footer">
+  <nav class="foot__nav" aria-label="フッター"><a href="preview.html">トップ</a><a href="drone-filming.html">撮影</a><a href="web-subscription.html">ホームページ制作</a><a href="pricing.html">料金</a><a href="blog/">ブログ</a><a href="contact.html">お問い合わせ</a><a href="web-terms.html">利用規約</a><a href="tokushoho.html">特定商取引法に基づく表記</a></nav>
+  <p class="foot__sns"><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></p>
+  <p class="foot__copy">&copy; 2026 TK-creative. All rights reserved.</p>
 </footer>
-
-<script>
-(function(){
-  var nav=document.getElementById('tk-nav');
-  window.addEventListener('scroll',function(){nav.classList.toggle('scrolled',window.scrollY>40);},{passive:true});
-})();
-(function(){
-  var els=document.querySelectorAll('.reveal');
-  if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('revealed');});return;}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('revealed');io.unobserve(e.target);}});},{threshold:0.04,rootMargin:'0px 0px -40px 0px'});
-  els.forEach(function(el){io.observe(el);});
-})();
-(function(){ // FAQ 開閉
-  document.querySelectorAll('.faq-item').forEach(function(item){
-    item.querySelector('.faq-q').addEventListener('click',function(){
-      var open=item.classList.toggle('open');
-      var a=item.querySelector('.faq-a');
-      a.style.maxHeight=open?a.scrollHeight+'px':'0px';
-    });
-  });
-})();
-(function(){ // 表示中のセクションに合わせてタブを光らせる
-  var tabs=[].slice.call(document.querySelectorAll('.svc-tab'));
-  var secs=tabs.map(function(t){return document.querySelector(t.getAttribute('href'));});
-  if(!('IntersectionObserver' in window))return;
-  var io=new IntersectionObserver(function(es){
-    es.forEach(function(e){
-      if(!e.isIntersecting)return;
-      var i=secs.indexOf(e.target);
-      if(i<0)return;
-      tabs.forEach(function(t,n){t.classList.toggle('active',n===i);});
-    });
-  },{rootMargin:'-45% 0px -50% 0px'});
-  secs.forEach(function(s){if(s)io.observe(s);});
-})();
-</script>
+<!-- /parts:foot -->
+<script src="js/site.js"></script>
 </body>
 </html>

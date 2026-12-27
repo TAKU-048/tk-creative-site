@@ -10,36 +10,52 @@
 <meta property="og:description" content="お店の名前で検索しても、ホームページやGoogleマップのお店の情報が出てこない。そんなときに、まず確かめたいことと今日からできることを、Googleの公式の情報をもとに順番にまとめました。">
 <meta property="og:url" content="https://tk-creative.org/blog/shop-name-not-found-in-search.html">
 <meta property="og:type" content="article">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/tk-pages.css">
+<link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/blog.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":"お店の名前で検索しても出てこないときに確かめること","description":"お店の名前で検索しても、ホームページやGoogleマップのお店の情報が出てこない。そんなときに、まず確かめたいことと今日からできることを、Googleの公式の情報をもとに順番にまとめました。","datePublished":"2026-12-02","author":{"@type":"Organization","name":"TK-creative."},"publisher":{"@type":"Organization","name":"TK-creative."},"mainEntityOfPage":"https://tk-creative.org/blog/shop-name-not-found-in-search.html"}</script>
 </head>
 <body>
 <!-- このページは tools/blog/build.mjs が content/blog の原稿から作る。直接書き換えない -->
-<nav id="tk-nav">
-  <a class="nav-logo" href="../preview.html" aria-label="TK-creative トップページ"><img src="../tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></a>
-  <button class="svc-menu-btn" type="button" aria-expanded="false" aria-controls="svc-menu"><span class="svc-menu-bars" aria-hidden="true"></span>メニュー</button>
-  <ul class="svc-menu" id="svc-menu">
-    <li><a href="../preview.html">トップ</a></li>
-    <li><a href="../web-subscription.html">ホームページ制作</a></li>
-    <li><a href="../service-ai.html">AI業務効率化</a></li>
-    <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST</a></li>
-    <li><a href="../contact.html?service=web-subscription">お問い合わせ</a></li>
-  </ul>
-  <a class="nav-red" href="../web-subscription.html#free">【無料】構成案を受け取る</a>
-</nav>
+<header class="head" id="tk-nav">
+  <a class="head__logo" href="../preview.html" aria-label="TK-creative トップページ"><img src="../tk-creative-logo-white.png" alt="TK-creative" width="240" height="193"></a>
+  <div class="head__r">
+    <a class="btn btn--sun head__cta" href="../web-subscription.html#free">無料の構成案</a>
+    <button class="btn head__menu" type="button" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+  </div>
+</header>
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="メニュー" data-lenis-prevent hidden>
+  <button class="btn menu__close" type="button">閉じる</button>
+  <nav class="menu__in" aria-label="メインメニュー">
+    <ul class="menu__main">
+      <li><a href="../preview.html">トップ</a></li>
+      <li><a href="../drone-filming.html">空撮・サーフィン撮影</a></li>
+      <li><a href="../surf-school-drone.html">サーフスクール</a></li>
+      <li><a href="../web-subscription.html">ホームページ制作</a></li>
+      <li><a href="../pricing.html">料金</a></li>
+      <li><a href="../blog/" aria-current="page">ブログ</a></li>
+      <li><a href="../contact.html?service=web-subscription">お問い合わせ</a></li>
+    </ul>
+    <ul class="menu__sub">
+      <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST・おまかせプラン</a></li>
+      <li><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="mailto:contact@tk-creative.org">contact@tk-creative.org</a></li>
+    </ul>
+  </nav>
+</div>
 <main>
-<section class="ph">
+<section class="ph ph--m">
   <div class="wrap">
     <p class="crumbs"><a href="./">ブログ</a> ／ ホームページ</p>
     <h1>お店の名前で検索しても出てこないときに確かめること</h1>
-    <p>お店の名前で検索しても、ホームページやGoogleマップのお店の情報が出てこない。そんなときに、まず確かめたいことと今日からできることを、Googleの公式の情報をもとに順番にまとめました。</p>
+    <p class="lead">お店の名前で検索しても、ホームページやGoogleマップのお店の情報が出てこない。そんなときに、まず確かめたいことと今日からできることを、Googleの公式の情報をもとに順番にまとめました。</p>
     <div class="post-meta"><time datetime="2026-12-02">2026年12月2日</time><span>ホームページ</span><span>TK-creative.</span></div>
   </div>
 </section>
-<section class="sec">
+<section class="sec post">
   <div class="wrap">
     <article class="prose">
 <nav class="toc" aria-label="目次"><b>目次</b><ol><li><a href="#s1">検索に出るまでの流れを知っておく</a></li><li><a href="#s2">まず確かめたいこと：Googleに見つけてもらえているか</a></li><li><a href="#s3">名前で探されたときに、お店の情報が出るようにする</a></li><li><a href="#s4">ホームページの側で見直したいこと</a></li><li><a href="#s5">まとめ</a></li></ol></nav>
@@ -87,16 +103,16 @@
     <aside class="post-cta" data-service-cta>
       <h2>ホームページのこと、まとめて任せませんか？</h2>
       <p>TK-creative.の月額ホームページ制作は、初期制作費0円・月額9,600円（税別）。制作から公開後の更新・管理まで、まとめてお任せいただけます。</p>
-      <a class="btn btn-red" href="../web-subscription.html">月額ホームページ制作サービスを見る</a>
+      <a class="btn btn--sun btn--big" href="../web-subscription.html">月額ホームページ制作サービスを見る</a>
     </aside>
   </div>
 </section>
 </main>
-<footer id="tk-footer">
-  <div class="footer-logo"><img src="../tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></div>
-  <nav class="footer-nav"><a href="../preview.html">トップに戻る</a><a href="../web-subscription.html">月額ホームページ制作</a><a href="../blog/">ブログ</a><a href="../contact.html">お問い合わせ</a></nav>
-  <p class="footer-copy">&copy; 2026 TK-creative. All rights reserved.</p>
+<footer class="foot" id="tk-footer">
+  <nav class="foot__nav" aria-label="フッター"><a href="../preview.html">トップ</a><a href="../drone-filming.html">撮影</a><a href="../web-subscription.html">ホームページ制作</a><a href="../pricing.html">料金</a><a href="../blog/">ブログ</a><a href="../contact.html?service=web-subscription">お問い合わせ</a><a href="../web-terms.html">利用規約</a><a href="../tokushoho.html">特定商取引法に基づく表記</a></nav>
+  <p class="foot__sns"><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></p>
+  <p class="foot__copy">&copy; 2026 TK-creative. All rights reserved.</p>
 </footer>
-<script>(function(){var b=document.querySelector('.svc-menu-btn'),m=document.getElementById('svc-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',String(o));m.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
+<script src="../js/site.js"></script>
 </body>
 </html>

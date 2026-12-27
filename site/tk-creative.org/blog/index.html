@@ -10,51 +10,67 @@
 <meta property="og:description" content="小さなお店の経営者向けに、ホームページやGoogleマップ集客の悩みと、その解決のヒントをお届けします。">
 <meta property="og:url" content="https://tk-creative.org/blog/">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../css/tk-pages.css">
+<link rel="preload" href="../fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../fonts/fonts.css">
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="../css/pages.css">
+<link rel="stylesheet" href="../css/blog.css">
 </head>
 <body>
 <!-- このページは tools/blog/build.mjs が content/blog の原稿から作る。直接書き換えない -->
-<nav id="tk-nav">
-  <a class="nav-logo" href="../preview.html" aria-label="TK-creative トップページ"><img src="../tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></a>
-  <button class="svc-menu-btn" type="button" aria-expanded="false" aria-controls="svc-menu"><span class="svc-menu-bars" aria-hidden="true"></span>メニュー</button>
-  <ul class="svc-menu" id="svc-menu">
-    <li><a href="../preview.html">トップ</a></li>
-    <li><a href="../web-subscription.html">ホームページ制作</a></li>
-    <li><a href="../service-ai.html">AI業務効率化</a></li>
-    <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST</a></li>
-    <li><a href="../contact.html?service=web-subscription">お問い合わせ</a></li>
-  </ul>
-  <a class="nav-red" href="../web-subscription.html#free">【無料】構成案を受け取る</a>
-</nav>
+<header class="head" id="tk-nav">
+  <a class="head__logo" href="../preview.html" aria-label="TK-creative トップページ"><img src="../tk-creative-logo-white.png" alt="TK-creative" width="240" height="193"></a>
+  <div class="head__r">
+    <a class="btn btn--sun head__cta" href="../web-subscription.html#free">無料の構成案</a>
+    <button class="btn head__menu" type="button" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+  </div>
+</header>
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="メニュー" data-lenis-prevent hidden>
+  <button class="btn menu__close" type="button">閉じる</button>
+  <nav class="menu__in" aria-label="メインメニュー">
+    <ul class="menu__main">
+      <li><a href="../preview.html">トップ</a></li>
+      <li><a href="../drone-filming.html">空撮・サーフィン撮影</a></li>
+      <li><a href="../surf-school-drone.html">サーフスクール</a></li>
+      <li><a href="../web-subscription.html">ホームページ制作</a></li>
+      <li><a href="../pricing.html">料金</a></li>
+      <li><a href="../blog/" aria-current="page">ブログ</a></li>
+      <li><a href="../contact.html?service=web-subscription">お問い合わせ</a></li>
+    </ul>
+    <ul class="menu__sub">
+      <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST・おまかせプラン</a></li>
+      <li><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="mailto:contact@tk-creative.org">contact@tk-creative.org</a></li>
+    </ul>
+  </nav>
+</div>
 <main>
-<section class="ph">
+<section class="ph ph--m">
   <div class="wrap">
-    <span class="tag">ブログ</span>
-    <h1>小さなお店の、<br><em>ホームページとGoogleマップ集客</em>。</h1>
-    <p>小さなお店の経営者のみなさまに向けて、ホームページやGoogleマップ集客のよくある悩みと、その解決のヒントを毎週お届けします。</p>
+    <h1 class="echo">ブログ</h1>
+    <p class="blog-t">小さなお店の、<br>ホームページとGoogleマップ集客。</p>
+    <p class="lead">小さなお店の経営者のみなさまに向けて、ホームページやGoogleマップ集客のよくある悩みと、その解決のヒントを毎週お届けします。</p>
   </div>
 </section>
-<section class="sec sec-gray">
+<section class="sec posts-sec">
   <div class="wrap">
     <ul class="posts">
-      <li><a href="shop-photos-google-map-website.html"><span class="cat">Googleマップ集客</span><h2>写真で選ばれるお店に：Googleマップとホームページの写真の選び方</h2><p>お客様は、写真を見てお店を選ぶことがあります。Googleマップとホームページに載せる写真について、Googleの公式ヘルプに書かれている種類・枚数・サイズの目安と、今日からできる撮り方・載せ方をまとめました。</p><time datetime="2026-12-23">2026年12月23日</time></a></li>
-      <li><a href="smartphone-friendly-website.html"><span class="cat">ホームページ</span><h2>スマホで見づらいホームページが損をしている理由と、確かめ方</h2><p>お店のホームページは、スマートフォンで見やすくなっていますか。スマホで見づらいと何が困るのか、Googleと総務省の公式の情報をもとに説明し、ご自分のスマホで今日からできる確かめ方をまとめました。</p><time datetime="2026-12-15">2026年12月15日</time></a></li>
-      <li><a href="shop-name-not-found-in-search.html"><span class="cat">ホームページ</span><h2>お店の名前で検索しても出てこないときに確かめること</h2><p>お店の名前で検索しても、ホームページやGoogleマップのお店の情報が出てこない。そんなときに、まず確かめたいことと今日からできることを、Googleの公式の情報をもとに順番にまとめました。</p><time datetime="2026-12-02">2026年12月2日</time></a></li>
-      <li><a href="google-map-business-hours.html"><span class="cat">Googleマップ集客</span><h2>営業時間や臨時休業をGoogleマップに正しく出す方法</h2><p>年末年始や臨時のお休みを、Googleマップに正しく出せていますか。通常の営業時間、祝日や年末年始の「特別営業時間」、長いお休みの「臨時休業」の使い分けと設定の手順を、Googleの公式ヘルプをもとにまとめました。</p><time datetime="2026-11-25">2026年11月25日</time></a></li>
-      <li><a href="google-review-reply-tips.html"><span class="cat">Googleマップ集客</span><h2>Googleマップのクチコミ返信のコツと、悪いクチコミへの向き合い方</h2><p>Googleマップのクチコミに、どう返信すればよいか迷っていませんか。返信の手順、良いクチコミと厳しいクチコミそれぞれの書き方、ルール違反のクチコミを報告する方法を、Googleの公式ヘルプをもとにまとめました。</p><time datetime="2026-11-18">2026年11月18日</time></a></li>
-      <li><a href="google-map-first-steps.html"><span class="cat">Googleマップ集客</span><h2>Googleマップで見つけてもらうために、まずやること</h2><p>「近くのお店」を探すお客様に、お店を見つけてもらうには？Googleマップに出てくる仕組みと、Googleビジネスプロフィールで今日からできる基本の手順を、小さなお店向けにやさしくまとめました。</p><time datetime="2026-11-11">2026年11月11日</time></a></li>
+      <li><a href="shop-photos-google-map-website.html"><time datetime="2026-12-23"><b>12.23</b>2026年</time><div><h2>写真で選ばれるお店に：Googleマップとホームページの写真の選び方</h2><p>お客様は、写真を見てお店を選ぶことがあります。Googleマップとホームページに載せる写真について、Googleの公式ヘルプに書かれている種類・枚数・サイズの目安と、今日からできる撮り方・載せ方をまとめました。</p><span class="cat">Googleマップ集客</span></div></a></li>
+      <li><a href="smartphone-friendly-website.html"><time datetime="2026-12-15"><b>12.15</b>2026年</time><div><h2>スマホで見づらいホームページが損をしている理由と、確かめ方</h2><p>お店のホームページは、スマートフォンで見やすくなっていますか。スマホで見づらいと何が困るのか、Googleと総務省の公式の情報をもとに説明し、ご自分のスマホで今日からできる確かめ方をまとめました。</p><span class="cat">ホームページ</span></div></a></li>
+      <li><a href="shop-name-not-found-in-search.html"><time datetime="2026-12-02"><b>12.2</b>2026年</time><div><h2>お店の名前で検索しても出てこないときに確かめること</h2><p>お店の名前で検索しても、ホームページやGoogleマップのお店の情報が出てこない。そんなときに、まず確かめたいことと今日からできることを、Googleの公式の情報をもとに順番にまとめました。</p><span class="cat">ホームページ</span></div></a></li>
+      <li><a href="google-map-business-hours.html"><time datetime="2026-11-25"><b>11.25</b>2026年</time><div><h2>営業時間や臨時休業をGoogleマップに正しく出す方法</h2><p>年末年始や臨時のお休みを、Googleマップに正しく出せていますか。通常の営業時間、祝日や年末年始の「特別営業時間」、長いお休みの「臨時休業」の使い分けと設定の手順を、Googleの公式ヘルプをもとにまとめました。</p><span class="cat">Googleマップ集客</span></div></a></li>
+      <li><a href="google-review-reply-tips.html"><time datetime="2026-11-18"><b>11.18</b>2026年</time><div><h2>Googleマップのクチコミ返信のコツと、悪いクチコミへの向き合い方</h2><p>Googleマップのクチコミに、どう返信すればよいか迷っていませんか。返信の手順、良いクチコミと厳しいクチコミそれぞれの書き方、ルール違反のクチコミを報告する方法を、Googleの公式ヘルプをもとにまとめました。</p><span class="cat">Googleマップ集客</span></div></a></li>
+      <li><a href="google-map-first-steps.html"><time datetime="2026-11-11"><b>11.11</b>2026年</time><div><h2>Googleマップで見つけてもらうために、まずやること</h2><p>「近くのお店」を探すお客様に、お店を見つけてもらうには？Googleマップに出てくる仕組みと、Googleビジネスプロフィールで今日からできる基本の手順を、小さなお店向けにやさしくまとめました。</p><span class="cat">Googleマップ集客</span></div></a></li>
     </ul>
   </div>
 </section>
 </main>
-<footer id="tk-footer">
-  <div class="footer-logo"><img src="../tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></div>
-  <nav class="footer-nav"><a href="../preview.html">トップに戻る</a><a href="../web-subscription.html">月額ホームページ制作</a><a href="../blog/">ブログ</a><a href="../contact.html">お問い合わせ</a></nav>
-  <p class="footer-copy">&copy; 2026 TK-creative. All rights reserved.</p>
+<footer class="foot" id="tk-footer">
+  <nav class="foot__nav" aria-label="フッター"><a href="../preview.html">トップ</a><a href="../drone-filming.html">撮影</a><a href="../web-subscription.html">ホームページ制作</a><a href="../pricing.html">料金</a><a href="../blog/">ブログ</a><a href="../contact.html?service=web-subscription">お問い合わせ</a><a href="../web-terms.html">利用規約</a><a href="../tokushoho.html">特定商取引法に基づく表記</a></nav>
+  <p class="foot__sns"><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></p>
+  <p class="foot__copy">&copy; 2026 TK-creative. All rights reserved.</p>
 </footer>
-<script>(function(){var b=document.querySelector('.svc-menu-btn'),m=document.getElementById('svc-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',String(o));m.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();</script>
+<script src="../js/site.js"></script>
 </body>
 </html>

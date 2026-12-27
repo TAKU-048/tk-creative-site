@@ -3,139 +3,67 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="月額ホームページ制作のヒアリングシートです。">
-<meta name="robots" content="noindex, nofollow">
 <title>ヒアリングシート（月額ホームページ制作） | TK-creative.</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&amp;display=swap" rel="stylesheet">
-<style>
-/* 2026-10-31 ホームページ制作サービスのページ（web-subscription.html）と同じデザインにそろえる */
-:root{--red:#E3402B;--orange:#F0793A;--grad:linear-gradient(100deg,#E3402B 0%,#F0793A 100%);--maroon:#4A0F12;--black:#141414;--ink:#1E1E1E;--ink-2:#5B5B5B;--gray:#F5F4F2;--line:#E6E3DF}
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth;font-size:16px;overflow-x:clip}
-body{font-family:'Noto Sans JP',"Hiragino Sans","Yu Gothic",system-ui,sans-serif;color:var(--ink);background:var(--gray);line-height:1.85;overflow-x:clip;-webkit-font-smoothing:antialiased;line-break:strict}
-a{color:inherit;text-decoration:none}
-button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
-img{max-width:100%;height:auto;display:block}
-:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
-.wrap{max-width:1120px;margin:0 auto;padding:0 32px}
-@media(max-width:600px){.wrap{padding:0 18px}}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:58px;padding:0 38px;border-radius:999px;font-weight:700;font-size:1rem;white-space:nowrap;transition:filter .2s,transform .2s}
-.btn-primary{background:var(--grad);color:#fff;box-shadow:0 10px 22px -10px rgba(227,64,43,.8)}
-.btn-primary:hover{filter:brightness(1.06);transform:translateY(-1px)}
-.btn-primary:disabled{filter:grayscale(.5);opacity:.6;transform:none;cursor:wait}
-
-/* ヘッダー（ホームページ制作のページと同じメニュー） */
-#tk-nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;gap:12px;padding:12px 28px;background:rgba(255,255,255,.96);box-shadow:0 1px 0 var(--line)}
-.nav-logo{margin-right:auto;display:flex;align-items:center;min-height:44px}
-.nav-logo img{width:80px;filter:brightness(0)}
-.svc-menu{list-style:none;display:flex;align-items:center;gap:2px;margin-right:8px}
-.svc-menu a{display:inline-flex;align-items:center;min-height:44px;padding:0 11px;font-size:.84rem;font-weight:700;color:var(--ink-2);white-space:nowrap;border-radius:8px}
-.svc-menu a:hover{color:var(--ink);background:var(--gray)}
-.svc-menu a[aria-current="page"]{color:var(--red)}
-.svc-menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border-radius:8px;font-size:.84rem;font-weight:700;box-shadow:inset 0 0 0 1px var(--line)}
-.svc-menu-bars,.svc-menu-bars::before,.svc-menu-bars::after{display:block;width:16px;height:2px;background:var(--ink);border-radius:2px;position:relative;transition:transform .2s}
-.svc-menu-bars::before,.svc-menu-bars::after{content:"";position:absolute;left:0}
-.svc-menu-bars::before{top:-5px}.svc-menu-bars::after{top:5px}
-.svc-menu-btn[aria-expanded="true"] .svc-menu-bars{background:transparent}
-.svc-menu-btn[aria-expanded="true"] .svc-menu-bars::before{transform:translateY(5px) rotate(45deg)}
-.svc-menu-btn[aria-expanded="true"] .svc-menu-bars::after{transform:translateY(-5px) rotate(-45deg)}
-@media(max-width:900px){
-  .svc-menu-btn{display:inline-flex}
-  .svc-menu{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;background:#fff;box-shadow:0 12px 24px -12px rgba(0,0,0,.25);padding:8px 16px 16px}
-  .svc-menu.open{display:flex}
-  .svc-menu a{width:100%;min-height:50px;padding:0 8px;font-size:.95rem;border-bottom:1px solid var(--line);border-radius:0}
-  #tk-nav{padding:10px 14px}.nav-logo img{width:66px}
-}
-
-/* ページの見出し：深い赤の帯＋斜めの黒い札 */
-main{padding-top:0}
-.page-head{background:radial-gradient(120% 140% at 50% 0%,#6B161A 0%,var(--maroon) 40%,#170708 100%);color:#fff;padding:150px 0 120px;text-align:center}
-.page-kicker{display:inline-block;background:var(--grad);color:#fff;font-size:.78rem;font-weight:700;padding:5px 16px;border-radius:999px;margin-bottom:22px}
-.page-title{display:inline-block;background:var(--black);color:#fff;font-weight:900;font-style:italic;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.3;padding:8px 26px;transform:skewX(-10deg);box-shadow:0 10px 24px -12px rgba(0,0,0,.6);margin-bottom:26px}
-.page-title span{display:inline-block;transform:skewX(10deg)}
-.page-lead{font-size:.95rem;color:rgba(255,255,255,.85);max-width:38em;margin:0 auto;line-height:2}
-.steps-mini{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:30px;list-style:none;counter-reset:s}
-.steps-mini li{counter-increment:s;padding:5px 14px;border-radius:999px;font-size:.78rem;font-weight:500;color:rgba(255,255,255,.8);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3)}
-.steps-mini li::before{content:counter(s) ". "}
-.steps-mini li[aria-current]{background:#fff;color:var(--red);font-weight:700;box-shadow:none}
-
-/* フォーム：白い紙を帯の上に重ねる */
-.fform{position:relative;max-width:860px;margin:-80px auto 96px;background:#fff;border-radius:18px;box-shadow:0 30px 60px -30px rgba(0,0,0,.4),0 0 0 1px var(--line);padding:16px 48px 48px}
-.fsec{border:0;border-top:1px solid var(--line);padding:40px 0 8px;margin:0}
-.fsec:first-of-type{border-top:0}
-.fsec>legend{float:left;width:100%;padding:0;margin-bottom:10px;font-size:1.3rem;font-weight:900;display:flex;align-items:center;gap:12px}
-.fsec>legend span{flex:none;display:inline-grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--grad);color:#fff;font-size:.9rem;font-weight:900}
-.fsec-note{clear:both;font-size:.86rem;color:var(--ink-2);line-height:1.9;margin-bottom:22px}
-.frow{clear:both;margin-bottom:26px}
-.frow>label,.fq{display:flex;flex-wrap:wrap;align-items:center;gap:10px;font-size:.95rem;font-weight:700;margin-bottom:10px}
-.req,.opt{display:inline-block;padding:0 10px;border-radius:999px;font-size:.7rem;font-weight:700;line-height:1.9}
-.req{background:var(--red);color:#fff}
-.opt{color:var(--ink-2);box-shadow:inset 0 0 0 1px var(--line)}
-.hint{font-size:.8rem;color:var(--ink-2);line-height:1.8;margin-top:8px}
-.fform input[type=text],.fform input[type=email],.fform input[type=tel],.fform input[type=url],.fform textarea,.fform select{width:100%;min-height:52px;padding:12px 16px;border:1.5px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;font-size:16px}
-.fform textarea{min-height:130px;resize:vertical;line-height:1.8}
-.fform input:focus-visible,.fform textarea:focus-visible,.fform select:focus-visible{outline:none;border-color:var(--red);box-shadow:0 0 0 3px rgba(240,121,58,.25)}
-.fform [aria-invalid=true]{border-color:var(--red);background:#FFF5F2}
-.choices{display:flex;flex-wrap:wrap;gap:10px;border:0;padding:0;margin:0}
-.choice{position:relative}
-.choice input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
-.choice span{display:flex;align-items:center;min-height:48px;padding:0 18px;border-radius:999px;font-size:.9rem;font-weight:500;box-shadow:inset 0 0 0 1.5px var(--line);background:#fff;transition:background .15s,box-shadow .15s,color .15s}
-.choice input:checked+span{background:var(--grad);color:#fff;font-weight:700;box-shadow:none}
-.choice input:focus-visible+span{outline:3px solid var(--orange);outline-offset:3px}
-.fsubmit{margin-top:36px;text-align:center}
-.fstatus{margin-top:20px;font-size:.92rem;line-height:1.9}
-.fstatus:not(:empty){padding:16px 18px;border-radius:10px;background:var(--gray)}
-.fstatus.ok{background:#EEF8F2;box-shadow:inset 0 0 0 1.5px #2E8B57}
-.fstatus.err{background:#FFF5F2;box-shadow:inset 0 0 0 1.5px var(--red)}
-.privacy-note{margin-top:24px;font-size:.78rem;color:var(--ink-2);line-height:1.9}
-@media(max-width:700px){.page-head{padding:110px 0 100px}.fform{padding:6px 20px 32px;margin:-70px 0 64px;border-radius:14px}.fsubmit .btn{width:100%}}
-
-#tk-footer{padding:44px 28px 36px;display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px;font-size:.82rem;color:var(--ink-2);background:#fff}
-.footer-logo img{width:74px;filter:brightness(0)}
-.footer-nav{display:flex;flex-wrap:wrap;gap:8px 22px;margin-right:auto}
-.footer-nav a:hover{color:var(--ink)}
-</style>
-
+<link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages.css">
 </head>
 <body>
-<nav id="tk-nav">
-  <a class="nav-logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></a>
-  <button class="svc-menu-btn" type="button" aria-expanded="false" aria-controls="svc-menu"><span class="svc-menu-bars" aria-hidden="true"></span>メニュー</button>
-  <ul class="svc-menu" id="svc-menu">
-    <li><a href="preview.html">トップ</a></li>
-    <li><a href="web-subscription.html" aria-current="page">ホームページ制作</a></li>
-    <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST</a></li>
-    <li><a href="contact.html?service=web-subscription">お問い合わせ</a></li>
-  </ul>
-</nav>
+<!-- parts:nav -->
+<header class="head" id="tk-nav">
+  <a class="head__logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-white.png" alt="TK-creative" width="240" height="193"></a>
+  <div class="head__r">
+    <a class="btn btn--sun head__cta" href="contact.html?service=web-subscription">相談する</a>
+    <button class="btn head__menu" type="button" aria-expanded="false" aria-controls="site-menu">メニュー</button>
+  </div>
+</header>
+<div class="menu" id="site-menu" role="dialog" aria-modal="true" aria-label="メニュー" data-lenis-prevent hidden>
+  <button class="btn menu__close" type="button">閉じる</button>
+  <nav class="menu__in" aria-label="メインメニュー">
+    <ul class="menu__main">
+      <li><a href="preview.html">トップ</a></li>
+      <li><a href="drone-filming.html">空撮・サーフィン撮影</a></li>
+      <li><a href="surf-school-drone.html">サーフスクール</a></li>
+      <li><a href="web-subscription.html">ホームページ制作</a></li>
+      <li><a href="pricing.html">料金</a></li>
+      <li><a href="blog/">ブログ</a></li>
+      <li><a href="contact.html?service=web-subscription">お問い合わせ</a></li>
+    </ul>
+    <ul class="menu__sub">
+      <li><a href="https://oneposts.club" target="_blank" rel="noopener">ONEPOST・おまかせプラン</a></li>
+      <li><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a></li>
+      <li><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></li>
+      <li><a href="mailto:contact@tk-creative.org">contact@tk-creative.org</a></li>
+    </ul>
+  </nav>
+</div>
+<!-- /parts:nav -->
 <main>
-<section class="page-head"><div class="wrap">
-  <p class="page-kicker">月額ホームページ制作</p><br>
-  <h1 class="page-title"><span>ヒアリングシート</span></h1>
-  <p class="page-lead">ホームページの内容とデザインを考えるための質問です。わからないところは空欄や「おまかせ」で構いません。足りない点は、あとからメールでまとめて確認します。<br>目安の所要時間は15〜20分です。</p>
+<section class="ph ph--m"><svg class="shape" style="right:7%;top:15%;width:clamp(44px,6vw,86px)" viewBox="0 0 100 120" aria-hidden="true"><path d="M58 2L18 64h26L30 118l52-72H54L70 2z" fill="#FF7417" stroke="#000" stroke-width="3" stroke-linejoin="round"/></svg><div class="wrap">
+  <h1 class="echo">ヒアリングシート</h1>
+  <p class="lead">ホームページの内容とデザインを考えるための質問です。わからないところは空欄や「おまかせ」で構いません。足りない点は、あとからメールでまとめて確認します。<br>目安の所要時間は15〜20分です。</p>
   <ol class="steps-mini" aria-label="お申し込みまでの流れ"><li>問い合わせ</li><li aria-current="step">ヒアリングシート</li><li>お申し込み</li><li>カード登録</li><li>素材の提出</li><li>制作・確認</li><li>公開</li></ol>
-</div></section><div class="wrap" style="max-width:none;padding:0 18px">
+</div></section><div class="wrap form-wide">
 <form class="fform" action="https://formspree.io/f/mjyvbevl" method="POST" novalidate data-flow-form data-done="ヒアリングシートを受け付けました。内容を確認し、2営業日以内にメールでご連絡します（不足点の確認と、お申し込みのご案内をお送りします）。">
   <input type="hidden" name="_subject" value="【ヒアリングシート】月額ホームページ制作">
   <input type="hidden" name="_language" value="ja">
   <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
-  <fieldset class="fsec"><legend><span>1</span>会社・お店のこと</legend><div class="frow"><label for="f1">会社名・屋号<span class="req">必須</span></label><input id="f1" name="会社名・屋号" type="text" autocomplete="organization" required maxlength="300"></div><div class="frow"><label for="f2">ご担当者のお名前<span class="req">必須</span></label><input id="f2" name="担当者名" type="text" autocomplete="name" required maxlength="300"></div><div class="frow"><label for="f3">メールアドレス<span class="req">必須</span></label><input id="f3" name="email" type="email" autocomplete="email" required maxlength="300" aria-describedby="f3-h"><p class="hint" id="f3-h">お問い合わせのときと同じアドレスをご記入ください。</p></div><div class="frow"><label for="f4">電話番号<span class="opt">任意</span></label><input id="f4" name="電話番号" type="tel" autocomplete="tel" maxlength="300"></div><div class="frow"><label for="f5">業種<span class="req">必須</span></label><input id="f5" name="業種" type="text" autocomplete="off" required maxlength="300" placeholder="例：建設業（外構工事）、デイサービス"></div><div class="frow"><label for="f6">所在地（市区町村まで）<span class="opt">任意</span></label><input id="f6" name="所在地" type="text" autocomplete="off" maxlength="300" aria-describedby="f6-h"><p class="hint" id="f6-h">ホームページに番地まで載せるかどうかは、制作時に確認します。</p></div><div class="frow"><label for="f7">今のホームページのURL<span class="opt">任意</span></label><input id="f7" name="現在のURL" type="url" autocomplete="off" maxlength="300" aria-describedby="f7-h"><p class="hint" id="f7-h">ない場合は空欄で構いません。</p></div></fieldset><fieldset class="fsec"><legend><span>2</span>ホームページの目的</legend><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px" data-required-group><legend class="fq">いちばんの目的<span class="req">必須</span></legend><div class="choices"><label class="choice"><input type="checkbox" name="目的" value="問い合わせ・集客を増やす"><span>問い合わせ・集客を増やす</span></label><label class="choice"><input type="checkbox" name="目的" value="人を採用したい"><span>人を採用したい</span></label><label class="choice"><input type="checkbox" name="目的" value="会社の信頼を伝えたい"><span>会社の信頼を伝えたい</span></label><label class="choice"><input type="checkbox" name="目的" value="お店・サービスの案内"><span>お店・サービスの案内</span></label><label class="choice"><input type="checkbox" name="目的" value="その他"><span>その他</span></label></div><p class="hint" id="f8-h">複数選べます。</p></fieldset><div class="frow"><label for="f9">見てほしい相手<span class="opt">任意</span></label><textarea id="f9" name="見てほしい相手" maxlength="3000" aria-describedby="f9-h"></textarea><p class="hint" id="f9-h">例：新築を考えている30〜40代の家族、地元の高校生と保護者</p></div><div class="frow"><label for="f10">強み・ほかとの違い<span class="opt">任意</span></label><textarea id="f10" name="強み" maxlength="3000" aria-describedby="f10-h"></textarea><p class="hint" id="f10-h">お客様からよく言われること、こだわっていることなど。箇条書きで構いません。</p></div></fieldset><fieldset class="fsec"><legend><span>3</span>載せたい内容</legend><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px"><legend class="fq">作りたいページ<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="checkbox" name="ページ" value="会社・お店の紹介"><span>会社・お店の紹介</span></label><label class="choice"><input type="checkbox" name="ページ" value="サービス・商品"><span>サービス・商品</span></label><label class="choice"><input type="checkbox" name="ページ" value="料金"><span>料金</span></label><label class="choice"><input type="checkbox" name="ページ" value="実績・施工例"><span>実績・施工例</span></label><label class="choice"><input type="checkbox" name="ページ" value="採用"><span>採用</span></label><label class="choice"><input type="checkbox" name="ページ" value="よくある質問"><span>よくある質問</span></label><label class="choice"><input type="checkbox" name="ページ" value="アクセス"><span>アクセス</span></label><label class="choice"><input type="checkbox" name="ページ" value="お問い合わせ"><span>お問い合わせ</span></label><label class="choice"><input type="checkbox" name="ページ" value="おまかせ"><span>おまかせ</span></label></div><p class="hint" id="f11-h">トップページを含めて最大5ページです（プライバシーポリシーは別に作ります）。多い場合はご相談します。</p></fieldset><div class="frow"><label for="f12">必ず載せたいこと<span class="opt">任意</span></label><textarea id="f12" name="必ず載せたいこと" maxlength="3000" aria-describedby="f12-h"></textarea><p class="hint" id="f12-h">営業時間、対応エリア、資格・許可、メニューなど。</p></div></fieldset><fieldset class="fsec"><legend><span>4</span>デザインの希望</legend><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px"><legend class="fq">雰囲気<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="checkbox" name="雰囲気" value="信頼感・誠実"><span>信頼感・誠実</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="温かい・やさしい"><span>温かい・やさしい</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="力強い・元気"><span>力強い・元気</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="高級感・落ち着き"><span>高級感・落ち着き</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="シンプル"><span>シンプル</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="おまかせ"><span>おまかせ</span></label></div></fieldset><div class="frow"><label for="f14">使いたい色・避けたい色<span class="opt">任意</span></label><input id="f14" name="色の希望" type="text" autocomplete="off" maxlength="300" placeholder="例：ロゴの紺色を使いたい／赤は避けたい"></div><div class="frow"><label for="f15">参考にしたいホームページ<span class="opt">任意</span></label><textarea id="f15" name="参考サイト" maxlength="3000" aria-describedby="f15-h"></textarea><p class="hint" id="f15-h">URLと、どこが好きかを書いてください（同業でなくても構いません）。</p></div><div class="frow"><label for="f16">理念・大切にしていること<span class="opt">任意</span></label><textarea id="f16" name="理念" maxlength="3000" aria-describedby="f16-h"></textarea><p class="hint" id="f16-h">デザインや文章の方向を決めるときに参考にします。</p></div><div class="frow"><label for="f17">避けたい表現<span class="opt">任意</span></label><textarea id="f17" name="避けたい表現" maxlength="3000" aria-describedby="f17-h"></textarea><p class="hint" id="f17-h">例：派手すぎる動き、かわいすぎる絵柄</p></div></fieldset><fieldset class="fsec"><legend><span>5</span>素材について</legend><p class="fsec-note">素材は、お申し込みのあとにGoogleドライブの共有フォルダへ入れていただきます。この時点で送る必要はありません。ロゴ制作・撮影は別料金です。</p><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px"><legend class="fq">ロゴ<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="ロゴ" value="データがある"><span>データがある</span></label><label class="choice"><input type="radio" name="ロゴ" value="画像だけある"><span>画像だけある</span></label><label class="choice"><input type="radio" name="ロゴ" value="ない"><span>ない</span></label></div></fieldset><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px"><legend class="fq">写真<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="写真" value="たくさんある"><span>たくさんある</span></label><label class="choice"><input type="radio" name="写真" value="少しある"><span>少しある</span></label><label class="choice"><input type="radio" name="写真" value="ない"><span>ない</span></label></div></fieldset><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px"><legend class="fq">会社案内・チラシなどの資料<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="資料" value="ある"><span>ある</span></label><label class="choice"><input type="radio" name="資料" value="ない"><span>ない</span></label></div></fieldset></fieldset><fieldset class="fsec"><legend><span>6</span>公開に向けて</legend><div class="frow"><label for="f21">問い合わせの通知を受け取るメールアドレス<span class="opt">任意</span></label><input id="f21" name="通知先メール" type="email" autocomplete="off" maxlength="300" aria-describedby="f21-h"><p class="hint" id="f21-h">ホームページのお問い合わせフォームから届くお知らせの宛先です。</p></div><fieldset class="frow choices-wrap" style="border:0;padding:0;margin:0 0 28px"><legend class="fq">ドメイン（〇〇.com など）<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="ドメイン" value="持っている"><span>持っている</span></label><label class="choice"><input type="radio" name="ドメイン" value="新しく取りたい"><span>新しく取りたい</span></label><label class="choice"><input type="radio" name="ドメイン" value="わからない"><span>わからない</span></label></div></fieldset><div class="frow"><label for="f23">使いたいドメイン名・今のドメイン<span class="opt">任意</span></label><input id="f23" name="ドメイン名" type="text" autocomplete="off" maxlength="300" placeholder="例：example.com"></div><div class="frow"><label for="f24">公開の希望時期<span class="opt">任意</span></label><input id="f24" name="公開希望時期" type="text" autocomplete="off" maxlength="300" placeholder="例：12月中、特になし"></div><div class="frow"><label for="f25">そのほかのご要望・ご質問<span class="opt">任意</span></label><textarea id="f25" name="その他" maxlength="3000"></textarea></div></fieldset>
-  <div class="fsubmit"><button class="btn btn-primary" type="submit">ヒアリングシートを送信する</button></div>
+  <fieldset class="fsec"><legend><span>1</span>会社・お店のこと</legend><div class="frow"><label for="f1">会社名・屋号<span class="req">必須</span></label><input id="f1" name="会社名・屋号" type="text" autocomplete="organization" required maxlength="300"></div><div class="frow"><label for="f2">ご担当者のお名前<span class="req">必須</span></label><input id="f2" name="担当者名" type="text" autocomplete="name" required maxlength="300"></div><div class="frow"><label for="f3">メールアドレス<span class="req">必須</span></label><input id="f3" name="email" type="email" autocomplete="email" required maxlength="300" aria-describedby="f3-h"><p class="hint" id="f3-h">お問い合わせのときと同じアドレスをご記入ください。</p></div><div class="frow"><label for="f4">電話番号<span class="opt">任意</span></label><input id="f4" name="電話番号" type="tel" autocomplete="tel" maxlength="300"></div><div class="frow"><label for="f5">業種<span class="req">必須</span></label><input id="f5" name="業種" type="text" autocomplete="off" required maxlength="300" placeholder="例：建設業（外構工事）、デイサービス"></div><div class="frow"><label for="f6">所在地（市区町村まで）<span class="opt">任意</span></label><input id="f6" name="所在地" type="text" autocomplete="off" maxlength="300" aria-describedby="f6-h"><p class="hint" id="f6-h">ホームページに番地まで載せるかどうかは、制作時に確認します。</p></div><div class="frow"><label for="f7">今のホームページのURL<span class="opt">任意</span></label><input id="f7" name="現在のURL" type="url" autocomplete="off" maxlength="300" aria-describedby="f7-h"><p class="hint" id="f7-h">ない場合は空欄で構いません。</p></div></fieldset><fieldset class="fsec"><legend><span>2</span>ホームページの目的</legend><fieldset class="frow choices-wrap" data-required-group><legend class="fq">いちばんの目的<span class="req">必須</span></legend><div class="choices"><label class="choice"><input type="checkbox" name="目的" value="問い合わせ・集客を増やす"><span>問い合わせ・集客を増やす</span></label><label class="choice"><input type="checkbox" name="目的" value="人を採用したい"><span>人を採用したい</span></label><label class="choice"><input type="checkbox" name="目的" value="会社の信頼を伝えたい"><span>会社の信頼を伝えたい</span></label><label class="choice"><input type="checkbox" name="目的" value="お店・サービスの案内"><span>お店・サービスの案内</span></label><label class="choice"><input type="checkbox" name="目的" value="その他"><span>その他</span></label></div><p class="hint" id="f8-h">複数選べます。</p></fieldset><div class="frow"><label for="f9">見てほしい相手<span class="opt">任意</span></label><textarea id="f9" name="見てほしい相手" maxlength="3000" aria-describedby="f9-h"></textarea><p class="hint" id="f9-h">例：新築を考えている30〜40代の家族、地元の高校生と保護者</p></div><div class="frow"><label for="f10">強み・ほかとの違い<span class="opt">任意</span></label><textarea id="f10" name="強み" maxlength="3000" aria-describedby="f10-h"></textarea><p class="hint" id="f10-h">お客様からよく言われること、こだわっていることなど。箇条書きで構いません。</p></div></fieldset><fieldset class="fsec"><legend><span>3</span>載せたい内容</legend><fieldset class="frow choices-wrap"><legend class="fq">作りたいページ<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="checkbox" name="ページ" value="会社・お店の紹介"><span>会社・お店の紹介</span></label><label class="choice"><input type="checkbox" name="ページ" value="サービス・商品"><span>サービス・商品</span></label><label class="choice"><input type="checkbox" name="ページ" value="料金"><span>料金</span></label><label class="choice"><input type="checkbox" name="ページ" value="実績・施工例"><span>実績・施工例</span></label><label class="choice"><input type="checkbox" name="ページ" value="採用"><span>採用</span></label><label class="choice"><input type="checkbox" name="ページ" value="よくある質問"><span>よくある質問</span></label><label class="choice"><input type="checkbox" name="ページ" value="アクセス"><span>アクセス</span></label><label class="choice"><input type="checkbox" name="ページ" value="お問い合わせ"><span>お問い合わせ</span></label><label class="choice"><input type="checkbox" name="ページ" value="おまかせ"><span>おまかせ</span></label></div><p class="hint" id="f11-h">トップページを含めて最大5ページです（プライバシーポリシーは別に作ります）。多い場合はご相談します。</p></fieldset><div class="frow"><label for="f12">必ず載せたいこと<span class="opt">任意</span></label><textarea id="f12" name="必ず載せたいこと" maxlength="3000" aria-describedby="f12-h"></textarea><p class="hint" id="f12-h">営業時間、対応エリア、資格・許可、メニューなど。</p></div></fieldset><fieldset class="fsec"><legend><span>4</span>デザインの希望</legend><fieldset class="frow choices-wrap"><legend class="fq">雰囲気<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="checkbox" name="雰囲気" value="信頼感・誠実"><span>信頼感・誠実</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="温かい・やさしい"><span>温かい・やさしい</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="力強い・元気"><span>力強い・元気</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="高級感・落ち着き"><span>高級感・落ち着き</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="シンプル"><span>シンプル</span></label><label class="choice"><input type="checkbox" name="雰囲気" value="おまかせ"><span>おまかせ</span></label></div></fieldset><div class="frow"><label for="f14">使いたい色・避けたい色<span class="opt">任意</span></label><input id="f14" name="色の希望" type="text" autocomplete="off" maxlength="300" placeholder="例：ロゴの紺色を使いたい／赤は避けたい"></div><div class="frow"><label for="f15">参考にしたいホームページ<span class="opt">任意</span></label><textarea id="f15" name="参考サイト" maxlength="3000" aria-describedby="f15-h"></textarea><p class="hint" id="f15-h">URLと、どこが好きかを書いてください（同業でなくても構いません）。</p></div><div class="frow"><label for="f16">理念・大切にしていること<span class="opt">任意</span></label><textarea id="f16" name="理念" maxlength="3000" aria-describedby="f16-h"></textarea><p class="hint" id="f16-h">デザインや文章の方向を決めるときに参考にします。</p></div><div class="frow"><label for="f17">避けたい表現<span class="opt">任意</span></label><textarea id="f17" name="避けたい表現" maxlength="3000" aria-describedby="f17-h"></textarea><p class="hint" id="f17-h">例：派手すぎる動き、かわいすぎる絵柄</p></div></fieldset><fieldset class="fsec"><legend><span>5</span>素材について</legend><p class="fsec-note">素材は、お申し込みのあとにGoogleドライブの共有フォルダへ入れていただきます。この時点で送る必要はありません。ロゴ制作・撮影は別料金です。</p><fieldset class="frow choices-wrap"><legend class="fq">ロゴ<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="ロゴ" value="データがある"><span>データがある</span></label><label class="choice"><input type="radio" name="ロゴ" value="画像だけある"><span>画像だけある</span></label><label class="choice"><input type="radio" name="ロゴ" value="ない"><span>ない</span></label></div></fieldset><fieldset class="frow choices-wrap"><legend class="fq">写真<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="写真" value="たくさんある"><span>たくさんある</span></label><label class="choice"><input type="radio" name="写真" value="少しある"><span>少しある</span></label><label class="choice"><input type="radio" name="写真" value="ない"><span>ない</span></label></div></fieldset><fieldset class="frow choices-wrap"><legend class="fq">会社案内・チラシなどの資料<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="資料" value="ある"><span>ある</span></label><label class="choice"><input type="radio" name="資料" value="ない"><span>ない</span></label></div></fieldset></fieldset><fieldset class="fsec"><legend><span>6</span>公開に向けて</legend><div class="frow"><label for="f21">問い合わせの通知を受け取るメールアドレス<span class="opt">任意</span></label><input id="f21" name="通知先メール" type="email" autocomplete="off" maxlength="300" aria-describedby="f21-h"><p class="hint" id="f21-h">ホームページのお問い合わせフォームから届くお知らせの宛先です。</p></div><fieldset class="frow choices-wrap"><legend class="fq">ドメイン（〇〇.com など）<span class="opt">任意</span></legend><div class="choices"><label class="choice"><input type="radio" name="ドメイン" value="持っている"><span>持っている</span></label><label class="choice"><input type="radio" name="ドメイン" value="新しく取りたい"><span>新しく取りたい</span></label><label class="choice"><input type="radio" name="ドメイン" value="わからない"><span>わからない</span></label></div></fieldset><div class="frow"><label for="f23">使いたいドメイン名・今のドメイン<span class="opt">任意</span></label><input id="f23" name="ドメイン名" type="text" autocomplete="off" maxlength="300" placeholder="例：example.com"></div><div class="frow"><label for="f24">公開の希望時期<span class="opt">任意</span></label><input id="f24" name="公開希望時期" type="text" autocomplete="off" maxlength="300" placeholder="例：12月中、特になし"></div><div class="frow"><label for="f25">そのほかのご要望・ご質問<span class="opt">任意</span></label><textarea id="f25" name="その他" maxlength="3000"></textarea></div></fieldset>
+  <div class="fsubmit"><button class="btn btn--sun btn--big" type="submit">ヒアリングシートを送信する</button></div>
   <p class="fstatus" role="status" aria-live="polite" tabindex="-1" data-status></p>
   <p class="privacy-note">送信内容はフォーム送信サービス（Formspree）を経由してTK-creative.に届きます。いただいた情報は、ホームページ制作のご案内・制作・契約のご連絡のためだけに使用します。</p>
 </form></div>
 </main>
-<footer id="tk-footer">
-  <div class="footer-logo"><img src="tk-creative-logo-v2.png" alt="TK-creative" width="240" height="193"></div>
-  <nav class="footer-nav"><a href="web-subscription.html">月額ホームページ制作</a><a href="web-terms.html">利用規約</a><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="contact.html">お問い合わせ</a></nav>
-  <p class="footer-copy">&copy; 2026 TK-creative. All rights reserved.</p>
+<!-- parts:foot -->
+<footer class="foot" id="tk-footer">
+  <nav class="foot__nav" aria-label="フッター"><a href="preview.html">トップ</a><a href="drone-filming.html">撮影</a><a href="web-subscription.html">ホームページ制作</a><a href="pricing.html">料金</a><a href="blog/">ブログ</a><a href="contact.html?service=web-subscription">お問い合わせ</a><a href="web-terms.html">利用規約</a><a href="tokushoho.html">特定商取引法に基づく表記</a></nav>
+  <p class="foot__sns"><a href="https://www.instagram.com/tk_creative_5572/" target="_blank" rel="noopener">Instagram</a><a href="https://www.youtube.com/@Bali_no_sora" target="_blank" rel="noopener">YouTube</a></p>
+  <p class="foot__copy">&copy; 2026 TK-creative. All rights reserved.</p>
 </footer>
+<!-- /parts:foot -->
+<script src="js/site.js"></script>
 <script>
-(function(){var b=document.querySelector('.svc-menu-btn'),m=document.getElementById('svc-menu');if(!b||!m)return;function set(o){b.setAttribute('aria-expanded',String(o));m.classList.toggle('open',o)}b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true')});m.addEventListener('click',function(e){if(e.target.closest('a'))set(false)});document.addEventListener('keydown',function(e){if(e.key==='Escape')set(false)})})();
-
 (function(){
   var form=document.querySelector('form[data-flow-form]');if(!form)return;
   var btn=form.querySelector('[type=submit]'),st=form.querySelector('[data-status]'),label=btn.textContent;
@@ -160,7 +88,6 @@ main{padding-top:0}
     });
   });
 })();
-
 </script>
 </body>
 </html>

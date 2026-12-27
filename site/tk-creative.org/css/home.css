@@ -1,0 +1,146 @@
+/* トップページだけの見た目（共通は site.css） */
+/* ヒーロー（動画の表示は今のまま） */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;background:#06131f;color:#fff}
+.hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero__shade{position:absolute;inset:auto 0 0;height:40%;background:linear-gradient(180deg,rgba(0,0,0,0),rgba(0,0,0,.55))}
+.hero__line{position:absolute;left:var(--pad);bottom:clamp(26px,6vh,56px)}
+.hero__line h1{font:800 clamp(1.4rem,2.6vw,2.3rem)/1.4 var(--jp)}
+.hero__line p{font:800 14px var(--jp);margin-top:6px;opacity:.92}
+
+/* 名前を割って額縁の映像を挟む（Daddy Yankee） */
+.home .frame{flex:0 0 auto}
+.name{position:relative;padding:clamp(110px,14vw,190px) 0 clamp(70px,9vw,120px);overflow:hidden}
+.name__row{display:flex;align-items:center;justify-content:center;gap:clamp(14px,2vw,32px)}
+.name__w{font:400 clamp(4.5rem,13.4vw,13.5rem)/.9 var(--en);color:var(--ink);letter-spacing:.005em;white-space:nowrap}
+.name .frame{width:clamp(150px,19vw,300px);aspect-ratio:3/4}
+.name__list{margin-top:clamp(26px,3vw,40px);display:grid;justify-content:center;gap:2px;text-align:left}
+.name__list li{list-style:none;display:flex;align-items:baseline;gap:12px;font:800 clamp(1.6rem,3.2vw,2.8rem)/1.15 var(--jp)}
+.name__list li span{font:400 clamp(16px,1.5vw,22px) var(--en);letter-spacing:.06em;color:var(--ink)}
+
+/* 残像のある文字（Decathlon） */
+.echo{--e:0;text-shadow:0 calc(.05em + var(--e)*.4em) 0 var(--stripe),0 calc(.1em + var(--e)*.8em) 0 var(--ghost)}
+
+/* 80年代の夕日と縞の海 */
+.sunset{position:relative;height:220svh}
+.sunset__pin{position:sticky;top:0;height:100svh;overflow:hidden}
+.sunset__sky{position:absolute;inset:0 0 38% 0}
+.sun{position:absolute;left:62%;bottom:38%;width:min(40vw,520px);aspect-ratio:2/1;border-radius:999px 999px 0 0;background:var(--sun);translate:-50% 0;transform-origin:50% 100%}
+.sea{position:absolute;left:0;right:0;bottom:0;height:38%;background:var(--paper);overflow:hidden}
+.sea i{position:absolute;left:0;right:0;background:var(--stripe)}
+.sunset__t,.sunset__p{z-index:4}
+.sunset__t{position:absolute;left:var(--pad);top:clamp(90px,15vh,150px);font:800 clamp(2.4rem,6.4vw,6.4rem)/1.12 var(--jp);max-width:12em}
+.sunset__p{position:absolute;left:var(--pad);top:calc(clamp(90px,15vh,150px) + clamp(7rem,15vw,15rem));max-width:28em;font-size:16px;line-height:1.9;background:var(--paper);padding:10px 14px;border:2px solid #000;box-shadow:4px 4px 0 #000;border-radius:12px}
+.sunset__drone{position:absolute;z-index:3;width:min(22vw,300px);left:0;top:22%;filter:drop-shadow(8px 10px 0 rgba(0,0,0,.85))}
+
+/* 料金の年表（Daddy Yankee の年号の切り替わり） */
+.price{position:relative;height:480svh}
+.price__pin{position:sticky;top:0;height:100svh;display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(20px,3vw,48px);align-items:center;padding:clamp(80px,10vh,110px) var(--pad) 40px;overflow:hidden}
+.price__h{position:absolute;left:50%;top:clamp(80px,11vh,110px);translate:-50% 0;font:800 clamp(1.2rem,1.8vw,1.6rem) var(--jp)}
+.odo{position:relative;font:400 clamp(6rem,17vw,17rem)/1 var(--en);color:var(--ink);white-space:nowrap;letter-spacing:-.01em}
+.odo .yen{font-size:.5em;vertical-align:.62em;margin-right:.06em}
+.odo .d{display:inline-block;height:1em;overflow:hidden;vertical-align:top;transition:width .7s cubic-bezier(.7,0,.2,1)}
+.odo .d span{text-align:center}
+.odo .d span{display:block;transition:transform .7s cubic-bezier(.7,0,.2,1)}
+.odo__u{display:block;font:800 clamp(1rem,1.6vw,1.4rem) var(--jp);color:var(--ink);margin-top:8px}
+.price__step{font:400 15px var(--en);letter-spacing:.08em;color:var(--ink);margin-bottom:6px}
+.price__r h3{font:800 clamp(1.5rem,2.4vw,2.2rem)/1.35 var(--jp);margin-bottom:10px}
+.price__r p{font-size:15px;line-height:1.85;max-width:30em}
+.price__r .more{margin-top:8px;font-size:14px;color:var(--sub)}
+.price__r .frame{width:min(100%,420px);aspect-ratio:16/10;margin-top:22px}
+.price__r .btn{margin-top:22px}
+.price__r{position:relative;padding-left:clamp(20px,2.4vw,34px)}
+.price__line{position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--ink);transform-origin:top}
+
+/* Instagram：黒い面に白の特大文字 */
+.insta{background:var(--panel);color:var(--white);padding:clamp(90px,11vw,160px) var(--pad);overflow:hidden}
+.insta__big{font:400 clamp(4rem,15vw,15rem)/.92 var(--en);white-space:nowrap}
+.insta__wrap{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(20px,4vw,60px);align-items:center;margin-top:clamp(30px,4vw,60px)}
+.insta__wrap h2{font:800 clamp(1.8rem,3.4vw,3.2rem)/1.3 var(--jp)}
+.insta__wrap p{margin:14px 0 24px;max-width:24em}
+.ig__frame{background:#fff;border:2px solid #000;box-shadow:8px 8px 0 #000;border-radius:14px;overflow:hidden;max-width:560px;justify-self:end;width:100%}
+.ig__frame img,.ig__frame iframe{display:block;width:100%;border:0}
+
+/* 映像 */
+.reel{padding:clamp(90px,11vw,160px) var(--pad)}
+.reel__h{font:800 clamp(2rem,4.6vw,4.4rem)/1.2 var(--jp);margin-bottom:clamp(24px,3vw,44px)}
+.reel__g{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:clamp(14px,2vw,28px);align-items:start}
+.reel figure{position:relative}
+.reel figure .frame{aspect-ratio:16/10}
+.reel figcaption{margin-top:10px;font:800 15px var(--jp)}
+.reel figcaption span{font:400 13px var(--en);letter-spacing:.08em;color:var(--ink);margin-right:10px}
+.r1{grid-column:1/8}.r2{grid-column:8/13;margin-top:clamp(40px,8vw,120px)}.r2 .frame{aspect-ratio:4/5}.r3{grid-column:3/10}
+
+/* 自己紹介（写真は小さく） */
+.me{padding:0 var(--pad) clamp(90px,11vw,150px);display:flex;gap:clamp(20px,3vw,40px);align-items:center;flex-wrap:wrap}
+.me .frame{width:150px;aspect-ratio:4/5}
+.me__t{flex:1 1 420px;max-width:40em}
+.me__t h2{font:400 clamp(2.4rem,5vw,4.6rem)/1 var(--en);margin-bottom:10px}
+.me__t p{font-size:15px}
+
+/* 相談 */
+.ask{position:relative;padding:clamp(100px,12vw,170px) var(--pad) clamp(40px,5vw,60px);overflow:hidden}
+.ask__t{font:800 clamp(3.2rem,12vw,11rem)/1.1 var(--jp)}
+.ask__p{margin-top:16px;max-width:30em}
+.ask__row{display:flex;flex-wrap:wrap;gap:16px 22px;align-items:center;margin-top:30px}
+.ask__mail{font-weight:800;border-bottom:2px solid currentColor}
+
+@media (max-width:860px){
+  .name__row{flex-direction:column;gap:6px}
+  .name__w{font-size:24vw}
+  .name .frame{width:46vw;order:0}
+  .sunset{height:200svh}
+  .sun{left:68%;width:62vw}
+  .sunset__t{font-size:clamp(2rem,9.6vw,3rem);top:90px}
+  .sunset__p{top:calc(98px + clamp(2rem,9.6vw,3rem)*2.4);right:var(--pad);font-size:14px}
+  .sunset__drone{width:38vw;top:66%;z-index:1}
+  .sunset__t,.sunset__p{z-index:4}
+  .price{height:440svh}
+  .price__pin{grid-template-columns:minmax(0,1fr);align-content:start;padding-top:120px;gap:8px}
+  .price__h{top:78px}
+  .price__line{display:none}
+  .odo{font-size:26vw}
+  .price__r .frame{width:100%;margin-top:14px}
+  .price__r p{font-size:14px}
+  .price__r{padding-left:0}
+  .insta__wrap{grid-template-columns:minmax(0,1fr)}
+  .name .shape[data-float="-1"],.price .shape{display:none}
+  .name .shape[data-float="1"]{left:4%!important;top:110px!important;width:64px!important}
+  .sunset .shape:nth-of-type(2){right:7%!important;top:41%!important;bottom:auto!important;width:84px!important}
+  .sunset .shape:nth-of-type(3){left:9%!important;top:46%!important;width:50px!important}
+  .ig__frame{justify-self:start}
+  .reel__g{grid-template-columns:minmax(0,1fr)}
+  .r1,.r2,.r3{grid-column:auto;margin-top:0}
+}
+@media (prefers-reduced-motion:reduce){
+  .sunset,.price{height:auto}.sunset__pin,.price__pin{position:relative}
+  .sunset__pin{height:100svh}
+}
+
+/* ほかに頼めること */
+.more-s{padding:clamp(70px,8vw,120px) var(--pad) 0}
+.more-s h2{font:800 clamp(1.5rem,2.6vw,2.4rem)/1.35 var(--jp);margin-bottom:22px}
+.more-s li a{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr) 11.5em;gap:6px 28px;align-items:baseline;padding:20px 0;border-top:2px solid var(--ink);transition:background .2s,padding .2s}
+.more-s li:last-child a{border-bottom:2px solid var(--ink)}
+.more-s li a:hover{background:var(--sun);padding-left:16px;padding-right:16px}
+.more-s b{font:800 clamp(1.1rem,1.7vw,1.5rem)/1.5 var(--jp)}
+.more-s span{font-size:15px}
+.more-s em{text-align:right;font:400 clamp(1.4rem,2.2vw,2rem)/1.2 var(--en);white-space:nowrap}
+.more-s em small{font:800 13px var(--jp);margin-left:4px}
+
+/* 料金の一覧：動きを減らす設定・スクリプトなしのときに出す */
+.price-list{display:none}
+.no-motion .price{display:none}
+.no-motion .price-list{display:block;padding:clamp(80px,9vw,130px) var(--pad) 0}
+.price-list h2{font:800 clamp(1.6rem,2.8vw,2.6rem)/1.3 var(--jp);margin-bottom:24px}
+.price-list li{border-top:2px solid var(--ink);padding:22px 0;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:8px 32px}
+.price-list strong{font:400 clamp(2.6rem,5vw,4.6rem)/1 var(--en)}
+.price-list small{display:block;font:800 14px var(--jp)}
+.price-list h3{font:800 1.3rem/1.5 var(--jp)}
+.price-list .btn{margin-top:14px}
+.no-motion .sunset{height:auto}.no-motion .sunset__drone{left:auto;right:6%;top:50%}
+@media (max-width:860px){
+  .more-s li a{grid-template-columns:minmax(0,1fr)}.more-s em{text-align:left}
+  .price-list li{grid-template-columns:minmax(0,1fr)}
+}
+.insta__wrap .ig__frame iframe{height:600px}
+@media (max-width:480px){.insta__wrap .ig__frame iframe{height:440px}}

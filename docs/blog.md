@@ -41,7 +41,7 @@ category: Googleマップ集客 または ホームページ または お店の
 3. 直したら 1. をもう一度実行する。
 
 ## 4. ページを作って公開する
-1. `node tools/blog/build.mjs`（blog/ の記事ページと一覧を作り直す）
+1. `node tools/blog/build.mjs`（blog/ の記事ページと一覧を作り直す。見た目は css/blog.css、ヘッダーとフッターは tools/site/parts.mjs）
 2. `node tools/blog/check.mjs`（全記事。0件であること）
 3. `git add content/blog site/tk-creative.org/blog && git commit` → `git push origin main`
 4. Workers Builds の結果が成功になることを確かめる（`gh api repos/TAKU-048/tk-creative-site/commits/<sha>/check-runs`）。
