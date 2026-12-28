@@ -15,7 +15,7 @@
     el.classList.add('phrased');
   }
   window.tkPhrase=function(el){el.classList.remove('phrased');phrase(el);};
-  document.querySelectorAll('h1,h2,h3,p,li,dt,dd,legend,label,summary,button,th,td,figcaption,.faq-a,.go strong,.go span,.demo-point,.demo-name').forEach(phrase);
+  document.querySelectorAll('h1,h2,h3,p,li,dt,dd,legend,label,summary,button,th,td,figcaption,.faq-a,.go strong,.go span,.demo-point,.demo-name,.sec-stat span').forEach(phrase);
 })();
 (function(){
   var btn=document.querySelector('.head__menu'),menu=document.getElementById('site-menu');

@@ -8,10 +8,9 @@
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/pages.css">
 <link rel="stylesheet" href="css/web.css">
 </head>
-<body>
+<body class="web">
 <!-- parts:nav -->
 <header class="head" id="tk-nav">
   <a class="head__logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-white.png" alt="TK-creative" width="240" height="193"></a>
@@ -42,11 +41,26 @@
 </div>
 <!-- /parts:nav -->
 <main>
-<section class="ph wsh" id="hero"><div class="wrap ph__g">
-<div><h1><span class="s1">“つくって終わりにしない”</span><span>初期制作費0円で叶う</span><span>ホームページ制作＆月額管理</span></h1>
-<ul class="nums"><li><small>初期制作費</small><b>0<i>円</i></b></li><li><small>月額（税別）</small><b>9,600<i>円</i></b></li><li><small>最低利用期間</small><b>12<i>か月</i></b></li></ul>
-<p class="hero-note">税込 10,560円／最大5ページ／オンラインで完結</p></div>
-<div class="quiz-box" id="free">
+<section id="hero">
+  <div class="hero-photo"><img src="images/scene/meeting.webp" alt="" width="1500" height="1000"></div>
+  <div class="hero-band" data-dark><svg class="shape" style="left:9%;top:34%;width:clamp(40px,6vw,92px);rotate:-8deg" viewBox="0 0 100 120" aria-hidden="true"><path d="M58 2L18 64h26L30 118l52-72H54L70 2z" fill="#FF7417" stroke="#000" stroke-width="3" stroke-linejoin="round"/></svg><svg class="shape" style="right:7%;top:30%;width:clamp(58px,9vw,130px)" viewBox="0 0 120 40" aria-hidden="true"><rect x="4" y="6" width="112" height="10" rx="2" fill="#A9B0B5" stroke="#000" stroke-width="2.5" transform="rotate(-8 60 11)"/><rect x="4" y="22" width="112" height="10" rx="2" fill="#FF7417" stroke="#000" stroke-width="2.5" transform="rotate(-8 60 27)"/></svg>
+    <div class="wrap">
+      <h1 class="slabs">
+        <span class="slab sm"><span>“つくって終わりにしない”</span></span>
+        <span class="slab"><span>初期制作費0円で叶う</span></span>
+        <span class="slab"><span>ホームページ制作＆月額管理</span></span>
+      </h1>
+      <div class="badges" role="list">
+        <div class="badge" role="listitem"><small>初期制作費</small><b>0<i>円</i></b></div>
+        <div class="badge" role="listitem"><small>月額（税別）</small><b>9,600<i>円</i></b></div>
+        <div class="badge" role="listitem"><small>最低利用期間</small><b>12<i>か月</i></b></div>
+      </div>
+      <p class="hero-note">税込 10,560円／最大5ページ／オンラインで完結</p>
+    </div>
+  </div>
+
+  <div class="quiz-area"><div class="wrap">
+    <div class="quiz-box" id="free">
       <div class="quiz-top">
         <span class="pill">4つの質問に答えるだけ</span>
         <h2>ホームページの構成案を<br>無料でお送りします</h2>
@@ -101,7 +115,7 @@
 
         <div class="q-nav">
           <button type="button" class="q-back" hidden>もどる</button>
-          <button type="button" class="btn btn--sun btn--big q-next" disabled>次へ</button>
+          <button type="button" class="btn btn--sun q-next" disabled>次へ</button>
         </div>
         <p class="q-msg" role="status" aria-live="polite"></p>
       </form>
@@ -110,10 +124,14 @@
         <p>内容を確認し、2営業日以内にメールでご連絡します。</p>
       </div>
     </div>
-</div><svg class="shape" style="left:49%;top:15%;width:clamp(44px,5vw,74px)" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#FF7417" stroke="#000" stroke-width="2.5"/></svg></section>
-<section class="sec" id="worries">
-  <div class="wrap">
-    <h2 class="t2">ホームページのことで、<br><em>こんなお悩み</em>はありませんか？</h2>
+  </div>
+</div>
+</section>
+
+<section class="sec sec-gray" id="worries">
+  <div class="wrap center">
+    <span class="tag">こんなお悩み、ありませんか？</span>
+    <h2 class="h2">ホームページのことで、<br><em>こんなお悩み</em>はありませんか？</h2>
     <ul class="worry">
       <li>ホームページを作ったが、何年も更新せずに放置している</li>
       <li>更新したいが、そこまで手が回らない</li>
@@ -121,40 +139,41 @@
       <li>作った人と連絡が取れないなどの理由で、そのままになっている</li>
       <li>ドメインの取得やサーバーの契約が面倒</li>
     </ul>
-    
+    <div class="worry-arrow" aria-hidden="true"></div>
     <p class="worry-ans">そのお悩み、<br><em>月額ホームページにお任せください。</em></p>
   </div>
 </section>
 
 <section class="sec">
   <div class="wrap intro">
-    <span class="frame"><img src="images/scene/desk-website.webp" alt="" width="1500" height="1000" loading="lazy"></span>
+    <img src="images/scene/desk-website.webp" alt="" width="1500" height="1000" loading="lazy">
     <div class="intro-t">
       <p>ホームページは、公開した日から古くなっていきます。</p>
       <p>営業時間が変わった。写真を入れ替えたい。<br>そのたびに業者を探す必要はありません。</p>
       <p class="red">制作から、公開後の更新・管理まで。<br>月額のなかで、まとめて引き受けます。</p>
-      <p class="soft">初期制作費は0円。会社やお店の情報・素材をもとにオリジナルのホームページを制作し、サーバー・ドメイン・更新対応・保守までお任せいただけます。お打ち合わせはオンラインで完結します。</p>
     </div>
   </div>
 </section>
 
-<section class="sec" id="reasons">
-  <div class="wrap">
-    <h2 class="t2">ひな形を使わず、<br><em>一社ずつ</em>つくる。</h2>
+<section class="sec sec-gray" id="reasons">
+  <div class="wrap center">
+    <span class="tag">TK-creative. が選ばれる理由</span>
+    <h2 class="h2">ひな形を使わず、<br><em>一社ずつ</em>つくる。</h2>
   </div>
   <div class="wrap">
     <div class="reasons">
-      <article class="rcard"><span class="frame"><img src="images/scene/top-business.webp" alt="" width="1500" height="1002" loading="lazy"></span><div class="rcard-b"><h3>会社ごとに、目的から設計する</h3><p>採用、集客、信頼づくりなど、そのホームページで何を伝えたいかを先に整理し、構成・文章・デザインを決めます。</p></div></article>
-      <article class="rcard"><span class="frame"><img src="images/scene/wood-desk.webp" alt="" width="1500" height="1000" loading="lazy"></span><div class="rcard-b"><h3>ご提供いただいた情報で組み立てる</h3><p>会社情報・サービス内容・実績などの事実はお客様から受領し、事実確認をお願いします。写真はお客様の素材を優先し、不足分は商用利用できる素材から選びます。</p></div></article>
-      <article class="rcard"><span class="frame"><img src="images/scene/website-laptop.webp" alt="" width="1500" height="1000" loading="lazy"></span><div class="rcard-b"><h3>デザインの希望も伺う</h3><p>色・フォント・雰囲気・理念・こだわりを伺います。具体的な指定が難しい場合は「おまかせ」でも構いません。参考サイトや好きな表現から提案します。</p></div></article>
-      <article class="rcard"><span class="frame"><img src="images/scene/aerial.webp" alt="" width="1200" height="900" loading="lazy"></span><div class="rcard-b"><h3>空撮の映像も入れられる</h3><p>ホームページのための撮影は行っていません。別途ドローン空撮をご依頼いただいた場合は、その空撮映像をホームページに入れることも可能です（空撮は別料金）。</p></div></article>
+      <article class="rcard"><img src="images/scene/top-business.webp" alt="" width="1500" height="1002" loading="lazy"><div class="rcard-b"><h3>会社ごとに、目的から設計する</h3><p>採用、集客、信頼づくり。何を伝えたいかを先に整理します。</p></div></article>
+      <article class="rcard"><img src="images/scene/wood-desk.webp" alt="" width="1500" height="1000" loading="lazy"><div class="rcard-b"><h3>ご提供いただいた情報で組み立てる</h3><p>写真はお客様の素材を優先し、足りない分は商用利用できる素材から選びます。</p></div></article>
+      <article class="rcard"><img src="images/scene/website-laptop.webp" alt="" width="1500" height="1000" loading="lazy"><div class="rcard-b"><h3>デザインの希望も伺う</h3><p>色や雰囲気のこだわりを伺います。「おまかせ」でも構いません。</p></div></article>
+      <article class="rcard"><img src="images/scene/aerial.webp" alt="" width="1200" height="900" loading="lazy"><div class="rcard-b"><h3>空撮の映像も入れられる</h3><p>ドローン空撮を別にご依頼いただくと、その映像を入れられます（空撮は別料金。ホームページのための撮影は行っていません）。</p></div></article>
     </div>
   </div>
 </section>
 
 <section class="sec dark" id="samples" data-dark>
-  <div class="wrap">
-    <h2 class="t2">業種ごとに作った、<br>実際に動くサイト。</h2>
+  <div class="wrap center">
+    <span class="tag">制作例</span>
+    <h2 class="h2">業種ごとに作った、<br>実際に動くサイト。</h2>
     <p class="lead">スマートフォンでも、そのままご覧いただけます。</p>
     <div class="demo-filters" role="group" aria-label="業種で絞り込む" data-demo-filters hidden>
       <button type="button" aria-pressed="true" data-filter="all">すべて</button>
@@ -168,41 +187,45 @@
   </div>
   <div class="wrap">
     <ul class="demo-grid">
-        <li data-industry="construction"><a class="demo-card" href="https://demo-build-recruit.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-build-recruit-480.webp" srcset="images/demos/demo-build-recruit-480.webp 480w, images/demos/demo-build-recruit.webp 960w" sizes="(max-width:860px) 90vw, 560px" alt="株式会社ミナモト建設（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">建設</span><span class="demo-name">株式会社ミナモト建設<small>（架空）</small></span><span class="demo-point">採用向け。画面いっぱいの現場写真に社名を重ねた入口と、流れる募集の帯。</span></a></li>
-        <li data-industry="construction"><a class="demo-card" href="https://demo-build-works.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-build-works-480.webp" srcset="images/demos/demo-build-works-480.webp 480w, images/demos/demo-build-works.webp 960w" sizes="(max-width:860px) 90vw, 560px" alt="杣建築工房（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">建設</span><span class="demo-name">杣建築工房<small>（架空）</small></span><span class="demo-point">施工例向け。焼杉・石・鉄・木の素材ごとにたどる施工例。</span></a></li>
-        <li data-industry="logistics"><a class="demo-card" href="https://demo-logistics.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-logistics-480.webp" srcset="images/demos/demo-logistics-480.webp 480w, images/demos/demo-logistics.webp 960w" sizes="(max-width:860px) 90vw, 560px" alt="株式会社朝凪運輸（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">運送・物流</span><span class="demo-name">株式会社朝凪運輸<small>（架空）</small></span><span class="demo-point">見積もり・採用向け。夜の道路の光、荷物の量から選ぶ車の大きさ。</span></a></li>
-        <li data-industry="care"><a class="demo-card" href="https://demo-care-day.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-care-day-480.webp" srcset="images/demos/demo-care-day-480.webp 480w, images/demos/demo-care-day.webp 960w" sizes="(max-width:860px) 90vw, 560px" alt="デイサービス こもれび舎（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">介護・福祉</span><span class="demo-name">デイサービス こもれび舎<small>（架空）</small></span><span class="demo-point">ご家族向け。草花の縁取り、通う前の心配ごとへの答え、文字を大きくするボタン。</span></a></li>
-        <li data-industry="food"><a class="demo-card" href="https://demo-food-ramen.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-food-ramen-480.webp" srcset="images/demos/demo-food-ramen-480.webp 480w, images/demos/demo-food-ramen.webp 960w" sizes="(max-width:860px) 90vw, 560px" alt="中華そば 灯（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">飲食</span><span class="demo-name">中華そば 灯<small>（架空）</small></span><span class="demo-point">一杯の写真に立つ湯気、お品書き、営業中かどうかの自動表示。</span></a></li>
-        <li data-industry="beauty"><a class="demo-card" href="https://demo-beauty-salon.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-beauty-salon-480.webp" srcset="images/demos/demo-beauty-salon-480.webp 480w, images/demos/demo-beauty-salon.webp 960w" sizes="(max-width:860px) 90vw, 560px" alt="hair studio Lune（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">美容</span><span class="demo-name">hair studio Lune<small>（架空）</small></span><span class="demo-point">アーチ型の鏡の写真枠、スタイルの横スクロールと絞り込み、点線の料金表。</span></a></li>
+        <li data-industry="construction"><a class="demo-card" href="https://demo-build-recruit.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-build-recruit-480.webp" srcset="images/demos/demo-build-recruit-480.webp 480w, images/demos/demo-build-recruit.webp 960w" sizes="(max-width:600px) 90vw, (max-width:900px) 45vw, 360px" alt="株式会社ミナモト建設（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">建設</span><span class="demo-name">株式会社ミナモト建設<small>（架空）</small></span><span class="demo-point">採用向け。現場写真いっぱいの入口</span></a></li>
+        <li data-industry="construction"><a class="demo-card" href="https://demo-build-works.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-build-works-480.webp" srcset="images/demos/demo-build-works-480.webp 480w, images/demos/demo-build-works.webp 960w" sizes="(max-width:600px) 90vw, (max-width:900px) 45vw, 360px" alt="杣建築工房（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">建設</span><span class="demo-name">杣建築工房<small>（架空）</small></span><span class="demo-point">施工例向け。素材ごとにたどる施工例</span></a></li>
+        <li data-industry="logistics"><a class="demo-card" href="https://demo-logistics.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-logistics-480.webp" srcset="images/demos/demo-logistics-480.webp 480w, images/demos/demo-logistics.webp 960w" sizes="(max-width:600px) 90vw, (max-width:900px) 45vw, 360px" alt="株式会社朝凪運輸（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">運送・物流</span><span class="demo-name">株式会社朝凪運輸<small>（架空）</small></span><span class="demo-point">見積もり・採用向け。夜の道路の光</span></a></li>
+        <li data-industry="care"><a class="demo-card" href="https://demo-care-day.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-care-day-480.webp" srcset="images/demos/demo-care-day-480.webp 480w, images/demos/demo-care-day.webp 960w" sizes="(max-width:600px) 90vw, (max-width:900px) 45vw, 360px" alt="デイサービス こもれび舎（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">介護・福祉</span><span class="demo-name">デイサービス こもれび舎<small>（架空）</small></span><span class="demo-point">ご家族向け。草花の縁取り</span></a></li>
+        <li data-industry="food"><a class="demo-card" href="https://demo-food-ramen.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-food-ramen-480.webp" srcset="images/demos/demo-food-ramen-480.webp 480w, images/demos/demo-food-ramen.webp 960w" sizes="(max-width:600px) 90vw, (max-width:900px) 45vw, 360px" alt="中華そば 灯（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">飲食</span><span class="demo-name">中華そば 灯<small>（架空）</small></span><span class="demo-point">湯気の立つ一杯と、営業中の自動表示</span></a></li>
+        <li data-industry="beauty"><a class="demo-card" href="https://demo-beauty-salon.tk-sites.workers.dev/" target="_blank" rel="noopener"><span class="demo-shot"><img src="images/demos/demo-beauty-salon-480.webp" srcset="images/demos/demo-beauty-salon-480.webp 480w, images/demos/demo-beauty-salon.webp 960w" sizes="(max-width:600px) 90vw, (max-width:900px) 45vw, 360px" alt="hair studio Lune（デモ）のトップページ" width="960" height="600" loading="lazy"><span class="demo-open">サイトを見る<span aria-hidden="true">↗</span><span class="sr-only">（新しいタブで開きます）</span></span></span><span class="demo-tag">美容</span><span class="demo-name">hair studio Lune<small>（架空）</small></span><span class="demo-point">鏡の写真枠と、スタイルの絞り込み</span></a></li>
       </ul>
     <p class="demo-note">掲載しているのは、制作の見本として作った架空の会社・お店のサイトです。写真は商用利用できる素材サイト（Unsplash）のもので、実在の会社・お店・実績とは関係ありません。実際の制作では、お客様の情報と写真で一からつくります。</p>
   </div>
 </section>
 
-<section class="sec dark" id="security" data-dark>
-  <div class="wrap">
-    <h2 class="t2">乗っ取り・改ざんに<br><em>狙われにくいつくり</em>で守ります。</h2>
-    <p class="lead">WordPressでは毎年たくさんの弱点が見つかっていて、その多くはプラグイン（追加機能）から生まれています。更新が少し遅れるだけで、狙われる危険があります。</p>
+<section class="sec sec-gray" id="security">
+  <div class="wrap center">
+    <span class="tag">セキュリティ</span>
+    <h2 class="h2">乗っ取り・改ざんに<br><em>狙われにくいつくり</em>で守ります。</h2>
+    <p class="lead">WordPressは、更新が少し遅れるだけで狙われる危険があります。</p>
   </div>
   <div class="wrap">
     <div class="sec-stat">
-      <div><b>11,334<small>件</small></b><span>2025年に新しく見つかった、WordPress関連の脆弱性（セキュリティの弱点）の数</span></div>
-      <div><b>91<small>%</small></b><span>そのうち、プラグイン（追加機能）の弱点の割合</span></div>
-      <div><b>5<small>時間</small></b><span>弱点が公開されてから、大規模な悪用が始まるまでの時間（中央値）</span></div>
+      <div><b>11,334<small>件</small></b><span>2025年に見つかったWordPress関連の弱点</span></div>
+      <div><b>91<small>%</small></b><span>そのうちプラグイン（追加機能）の弱点</span></div>
+      <div><b>5<small>時間</small></b><span>公開から大規模な悪用が始まるまで（中央値）</span></div>
     </div>
     <p class="sec-src">出典：<a href="https://www.patchstack.com/whitepaper/state-of-wordpress-security-in-2026/" target="_blank" rel="noopener">Patchstack「State of WordPress Security in 2026」</a></p>
     <p class="sec-ans">だからTK-creative.は、<em>狙われやすい仕組みを最初から使いません。</em></p>
-    <div class="inc"><div class="inc-c"><h3>WordPress・PHPを使わない</h3><p>弱点が多く見つかっているWordPressと、そのもとになっているPHPを、一切使いません。乗っ取りの入り口になりやすいログイン画面（/wp-login.php など）が、そもそもありません。公開前に、PHPの痕跡が残っていないかを毎回確認します。</p></div><div class="inc-c"><h3>完成したページだけを配信</h3><p>ページは事前に組み立てた完成品だけを配信します。公開しているサーバーにデータベースや管理画面を置かないので、攻撃される入り口がほとんどありません。</p></div><div class="inc-c"><h3>Cloudflareの防御で配信</h3><p>世界中で使われているCloudflareの仕組みで配信します。通信の暗号化（https）は常に有効、大量アクセスによる攻撃（DDoS）も自動で防ぎます。</p></div><div class="inc-c"><h3>ブラウザ向けの安全設定</h3><p>暗号化した通信を強制する設定や、ほかのサイトに勝手に埋め込まれるのを防ぐ設定など、ブラウザ向けの安全設定を全ページに付けます。</p></div><div class="inc-c"><h3>問い合わせフォームの不正対策</h3><p>ロボットによる送信を見分ける仕組み（Cloudflare Turnstile）をサーバー側で確かめ、短い時間の大量送信は受け付けません。入力内容もサーバー側で確認します。</p></div><div class="inc-c"><h3>公開後も見守る</h3><p>稼働の監視、更新前のバックアップを月額に含みます。お客様のパスワードをお聞きすることはありません。</p></div></div>
-    <p class="sec-note">どんな仕組みでも「絶対に安全」とは言い切れません。だからこそ、狙われやすい仕組みを避け、守りを重ねたうえで、公開後も見守り続けます。<br>DDoS攻撃の自動防御について：<a href="https://developers.cloudflare.com/ddos-protection/" target="_blank" rel="noopener">Cloudflare DDoS Protection（公式）</a></p>
+    <div class="inc"><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 9l6 6M15 9l-6 6"/></svg></div><h3>WordPress・PHPを使わない</h3><p>狙われやすい仕組みを使いません</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M8 9h8M8 13h8M8 17h5"/></svg></div><h3>完成したページだけを配信</h3><p>公開サーバーに管理画面を置きません</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><path d="M4 15a4 4 0 0 1 1-7.9A6 6 0 0 1 16.6 8 4.5 4.5 0 0 1 18 17H7"/><path d="M12 12v6M9 15l3 3 3-3"/></svg></div><h3>Cloudflareの防御で配信</h3><p>暗号化と自動防御つき</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M7 10l3 3-3 3M13 16h4"/></svg></div><h3>ブラウザ向けの安全設定</h3><p>全ページに付けます</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/><path d="M16 17l2 2 3-4"/></svg></div><h3><span class="nb">問い合わせ</span>フォームの不正対策</h3><p>ロボットの送信を見分けます</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><h3>公開後も見守る</h3><p>稼働の監視とバックアップ</p></div></div>
+<details class="fold"><summary><span>守り方をくわしく見る</span></summary><div class="fold-b"><dl><div><dt>WordPress・PHPを使わない</dt><dd>弱点が多く見つかっているWordPressと、そのもとになっているPHPを、一切使いません。乗っ取りの入り口になりやすいログイン画面（/wp-login.php など）が、そもそもありません。公開前に、PHPの痕跡が残っていないかを毎回確認します。</dd></div><div><dt>完成したページだけを配信</dt><dd>ページは事前に組み立てた完成品だけを配信します。公開しているサーバーにデータベースや管理画面を置かないので、攻撃される入り口がほとんどありません。</dd></div><div><dt>Cloudflareの防御で配信</dt><dd>世界中で使われているCloudflareの仕組みで配信します。通信の暗号化（https）は常に有効、大量アクセスによる攻撃（DDoS）も自動で防ぎます。</dd></div><div><dt>ブラウザ向けの安全設定</dt><dd>暗号化した通信を強制する設定や、ほかのサイトに勝手に埋め込まれるのを防ぐ設定など、ブラウザ向けの安全設定を全ページに付けます。</dd></div><div><dt>問い合わせフォームの不正対策</dt><dd>ロボットによる送信を見分ける仕組み（Cloudflare Turnstile）をサーバー側で確かめ、短い時間の大量送信は受け付けません。入力内容もサーバー側で確認します。</dd></div><div><dt>公開後も見守る</dt><dd>稼働の監視、更新前のバックアップを月額に含みます。お客様のパスワードをお聞きすることはありません。</dd></div></dl></div></details>
+<p class="sec-note">どんな仕組みでも「絶対に安全」とは言い切れません。だからこそ、狙われやすい仕組みを避け、守りを重ねたうえで、公開後も見守り続けます。<br>DDoS攻撃の自動防御について：<a href="https://developers.cloudflare.com/ddos-protection/" target="_blank" rel="noopener">Cloudflare DDoS Protection（公式）</a></p>
   </div>
 </section>
 
 <section class="sec" id="included">
-  <div class="wrap price-hero">
-    <span class="frame"><img src="images/scene/laptop-shop.webp" alt="" width="1500" height="905" loading="lazy"></span>
+  <div class="wrap price-hero"><svg class="shape" style="left:-1%;top:-34px;width:clamp(44px,5.4vw,80px)" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="44" fill="#FF7417" stroke="#000" stroke-width="2.5"/></svg>
+    <img src="images/scene/laptop-shop.webp" alt="" width="1500" height="905" loading="lazy">
     <div>
-      <p class="ph-l">初期制作費0円。<br>必要なのは<em>月々9,600円</em>。</p>
-      <p class="ph-p">ホームページの制作と、公開後の更新・管理を、月額の定額でまとめてお引き受けします。</p>
+      <span class="tag">月額ホームページ制作</span>
+      <p class="ph-l">初期制作費0円。<br>必要なのは月々</p>
+<p class="roll"><span class="sr-only">9,600円（税別）</span><span aria-hidden="true"><i class="d" style="--n:9"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="c">,</i><i class="d" style="--n:6"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="d" style="--n:0"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="d" style="--n:0"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><small>円<br>税別</small></span></p>
+      
       <ul class="ph-notes">
         <li>表示価格は税別です（税込10,560円）。</li>
         <li>最低利用期間は公開日から12か月です。以降は1か月ごとの自動更新です。</li>
@@ -210,96 +233,101 @@
       </ul>
     </div>
   </div>
-  <div class="wrap" style="margin-top:clamp(56px,7vw,100px)">
-    <h2 class="t2">ホームページの制作も、<br>公開後の管理も、<em>まるごと</em>。</h2>
+  <div class="wrap center" style="margin-top:96px">
+    <span class="tag">月額に含まれるもの</span>
+    <h2 class="h2">ホームページの制作も、<br>公開後の管理も、<em>まるごと</em>。</h2>
   </div>
   <div class="wrap">
-    <div class="inc">
-      <div class="inc-c"><h3>最大5ページの制作</h3><p>トップページを含む最大5ページと、プライバシーポリシー1ページを制作します。スマートフォン表示にも対応します。</p></div>
-      <div class="inc-c"><h3>月2回までの更新</h3><p>文章・写真・営業時間・連絡先などの変更を、月2回まで対応します。翌月への繰り越しはありません。</p></div>
-      <div class="inc-c"><h3>独自ドメイン（.com）</h3><p>通常価格の.comドメイン1件の取得代行・取得費・更新費を含みます。名義はお客様が基本です。既存のドメインも利用できます。</p></div>
-      <div class="inc-c"><h3>サーバー・SSL</h3><p>ホスティングとSSL（https）の管理を行います。</p></div>
-      <div class="inc-c"><h3>問い合わせフォーム</h3><p>フォーム1つ（入力項目10項目まで）を設置し、お客様の既存メールアドレス宛てに通知します。月1回の動作確認を行います。</p></div>
-      <div class="inc-c"><h3>保守・バックアップ</h3><p>稼働監視、更新前のバックアップ、基本的なアクセス解析の設置を含みます。制作側の不具合は更新の回数に含めずに修正します。</p></div>
-    </div>
-  </div>
+    <div class="inc"><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18M8 21h8"/></svg></div><h3>最大5ページの制作</h3><p>スマートフォンにも対応</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><path d="M4 20l4-1 11-11-3-3L5 16z"/><path d="M14 6l3 3"/></svg></div><h3>月2回までの更新</h3><p>文章・写真・営業時間など</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>独自ドメイン（.com）</h3><p>取得も更新費も込み</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg></div><h3>サーバー・SSL</h3><p>管理までお任せ</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></div><h3>問い合わせフォーム</h3><p>既存のメールに届きます</p></div><div class="inc-c"><div class="inc-ic"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div><h3>保守・バックアップ</h3><p>不具合の修正も込み</p></div></div>
+<details class="fold"><summary><span>それぞれの内容をくわしく見る</span></summary><div class="fold-b"><dl><div><dt>最大5ページの制作</dt><dd>トップページを含む最大5ページと、プライバシーポリシー1ページを制作します。スマートフォン表示にも対応します。</dd></div><div><dt>月2回までの更新</dt><dd>文章・写真・営業時間・連絡先などの変更を、月2回まで対応します。翌月への繰り越しはありません。</dd></div><div><dt>独自ドメイン（.com）</dt><dd>通常価格の.comドメイン1件の取得代行・取得費・更新費を含みます。名義はお客様が基本です。既存のドメインも利用できます。</dd></div><div><dt>サーバー・SSL</dt><dd>ホスティングとSSL（https）の管理を行います。</dd></div><div><dt>問い合わせフォーム</dt><dd>フォーム1つ（入力項目10項目まで）を設置し、お客様の既存メールアドレス宛てに通知します。月1回の動作確認を行います。</dd></div><div><dt>保守・バックアップ</dt><dd>稼働監視、更新前のバックアップ、基本的なアクセス解析の設置を含みます。制作側の不具合は更新の回数に含めずに修正します。</dd></div></dl></div></details>
+</div>
 </section>
 
-<section class="sec" id="price">
-  <div class="wrap">
-    <h2 class="t2">料金と、ご契約の条件。</h2>
+<section class="sec sec-gray" id="price">
+  <div class="wrap center">
+    <span class="tag">料金と条件</span>
+    <h2 class="h2">料金と、ご契約の条件。</h2>
     <p class="lead">表示価格は税別です。（ ）内は税込です。</p>
   </div>
   <div class="wrap">
     <div class="ptable-box"><table class="ptable">
-        <tbody>
-          <tr><th scope="row">初期制作費</th><td><span class="num">0円</span></td></tr>
-          <tr><th scope="row">月額料金</th><td><span class="num">9,600円</span>（10,560円）<br>クレジットカードによる毎月の自動決済です。初月は公開日から月末までの日割り、翌月以降は毎月月初に当月分をお支払いいただきます。</td></tr>
-          <tr><th scope="row">記事編集オプション</th><td>月額 <span class="num">800円</span>（880円）を追加。初期費用は0円です。お知らせ・ブログなどの記事を、お客様ご自身で書いて公開できる編集画面をお渡しします。最低利用期間・解約の条件はホームページ制作プランと同じです。</td></tr>
-          <tr><th scope="row">ページの追加</th><td>通常ページ1ページにつき <span class="num">20,000円</span>（22,000円）の一回払い。月額は変わりません。</td></tr>
-          <tr><th scope="row">掲載量の目安</th><td>トップページは最大8セクション、その他のページは1ページ最大5セクションです。商品や実績を多数掲載する場合は、件数を着手前にご相談します。</td></tr>
-          <tr><th scope="row">別途お見積もり</th><td>新しい原稿の作成、構成の変更、機能・ページの追加、長いLP・特殊な機能、ファイル添付・決済機能、ロゴ制作、本格的な画像加工、取材を伴う原稿作成。着手前にお見積もりします。</td></tr>
-          <tr><th scope="row">ドメイン</th><td>通常価格の.com 1件の取得・更新は月額に含みます。.jp・.co.jp は月額 <span class="num">500円</span>（550円）を追加。その他のドメインは費用を確認のうえ追加料金をご案内します。今お使いのドメインは、今の契約先のまま引き継げます（更新費はお客様から今の契約先へお支払いください）。</td></tr>
-          <tr><th scope="row">有料素材</th><td>事前にご承認いただいたうえで、実費をご請求します。</td></tr>
-          <tr><th scope="row">最低利用期間</th><td>公開日から12か月。以降は1か月ごとの自動更新です。解約は希望月の前月末までにお申し出ください。</td></tr>
-          <tr><th scope="row">12か月未満の解約</th><td>お客様のご都合による場合は、残りの期間の基本料金を一括でご精算いただきます。</td></tr>
-          <tr><th scope="row">サイトのお引き渡し</th><td>12か月分のお支払いが完了していれば、追加の買い取り料金なしで、サイトのソース・画像・公開手順をお渡しします。ドメインの移管にも対応します。移転先への設置・フォームの再設定は別途お見積もりです。記事編集オプションをご利用のサイトは、記事・画像のデータとドメインの移管をお渡しします（デザイン・プログラムはお渡ししません）。</td></tr>
-        </tbody>
-      </table></div>
-    <p class="pnote">軽微な更新の通常対応は平日です。24時間の有人対応は含みません。集客や採用などの成果を保証するサービスではありません。</p>
+<tbody>
+<tr><th scope="row">初期制作費</th><td><span class="num">0<small>円</small></span></td></tr>
+<tr><th scope="row">月額料金</th><td><span class="num">9,600<small>円</small></span>（10,560円）<br>クレジットカードによる毎月の自動決済です。初月は公開日から月末までの日割り、翌月以降は毎月月初に当月分をお支払いいただきます。</td></tr>
+<tr><th scope="row">最低利用期間</th><td>公開日から12か月。以降は1か月ごとの自動更新です。解約は希望月の前月末までにお申し出ください。</td></tr>
+<tr><th scope="row">12か月未満の解約</th><td>お客様のご都合による場合は、残りの期間の基本料金を一括でご精算いただきます。</td></tr>
+<tr><th scope="row">ページの追加</th><td>通常ページ1ページにつき <span class="num">20,000<small>円</small></span>（22,000円）の一回払い。月額は変わりません。</td></tr>
+</tbody>
+</table></div>
+    <details class="fold"><summary><span>そのほかの条件を見る（6件）</span></summary><div class="fold-b"><div class="ptable-box"><table class="ptable">
+<tbody>
+<tr><th scope="row">記事編集オプション</th><td>月額 <span class="num">800<small>円</small></span>（880円）を追加。初期費用は0円です。お知らせ・ブログなどの記事を、お客様ご自身で書いて公開できる編集画面をお渡しします。最低利用期間・解約の条件はホームページ制作プランと同じです。</td></tr>
+<tr><th scope="row">掲載量の目安</th><td>トップページは最大8セクション、その他のページは1ページ最大5セクションです。商品や実績を多数掲載する場合は、件数を着手前にご相談します。</td></tr>
+<tr><th scope="row">別途お見積もり</th><td>新しい原稿の作成、構成の変更、機能・ページの追加、長いLP・特殊な機能、ファイル添付・決済機能、ロゴ制作、本格的な画像加工、取材を伴う原稿作成。着手前にお見積もりします。</td></tr>
+<tr><th scope="row">ドメイン</th><td>通常価格の.com 1件の取得・更新は月額に含みます。.jp・.co.jp は月額 <span class="num">500<small>円</small></span>（550円）を追加。その他のドメインは費用を確認のうえ追加料金をご案内します。今お使いのドメインは、今の契約先のまま引き継げます（更新費はお客様から今の契約先へお支払いください）。</td></tr>
+<tr><th scope="row">有料素材</th><td>事前にご承認いただいたうえで、実費をご請求します。</td></tr>
+<tr><th scope="row">サイトのお引き渡し</th><td>12か月分のお支払いが完了していれば、追加の買い取り料金なしで、サイトのソース・画像・公開手順をお渡しします。ドメインの移管にも対応します。移転先への設置・フォームの再設定は別途お見積もりです。記事編集オプションをご利用のサイトは、記事・画像のデータとドメインの移管をお渡しします（デザイン・プログラムはお渡ししません）。</td></tr>
+</tbody>
+</table></div></div></details>
+<p class="pnote">軽微な更新の通常対応は平日です。24時間の有人対応は含みません。集客や採用などの成果を保証するサービスではありません。</p>
   </div>
 </section>
 
 <section class="sec" id="flow">
-  <div class="wrap">
-    <h2 class="t2">ご相談から公開まで、<br>オンラインで進めます。</h2>
+  <div class="wrap center">
+    <span class="tag">公開までの流れ</span>
+    <h2 class="h2">ご相談から公開まで、<br>オンラインで進めます。</h2>
   </div>
   <div class="wrap">
-    <ol class="steps steps--v">
-      <li><h3>ご相談・ヒアリング</h3><p>会社情報・素材・デザインの希望・理念などをまとめて伺い、不足点もまとめて確認します。</p></li>
-      <li><h3>ご契約・素材のご提出</h3><p>ご契約、お支払い方法のご登録、必要な素材の受領後に制作を始めます。</p></li>
-      <li><h3>構成のご確認</h3><p>ページ構成と各ページの内容をご確認いただきます。</p></li>
-      <li><h3>トップページのデザイン</h3><p>デザインは1案をご提案します。修正は2回まで無料です。</p></li>
-      <li><h3>全ページのご確認</h3><p>全ページを仕上げてご確認いただきます。修正は2回まで無料です。</p></li>
-      <li><h3>公開・月額開始</h3><p>最終のご承認後に公開します。月額は公開日から開始し、初月は日割りです。</p></li>
+    <ol class="flow">
+      <li><p class="fl-h">ご相談・ヒアリング</p><p class="fl-p">会社情報や希望をまとめて伺います。</p></li>
+      <li><p class="fl-h">ご契約・素材のご提出</p><p class="fl-p">素材がそろったら制作を始めます。</p></li>
+      <li><p class="fl-h">構成のご確認</p><p class="fl-p">ページの並びと内容を見ていただきます。</p></li>
+      <li><p class="fl-h">トップページのデザイン</p><p class="fl-p">1案をご提案。修正は2回まで無料です。</p></li>
+      <li><p class="fl-h">全ページのご確認</p><p class="fl-p">仕上げてお見せします。修正は2回まで無料です。</p></li>
+      <li><p class="fl-h">公開・月額開始</p><p class="fl-p">月額は公開日から。初月は日割りです。</p></li>
     </ol>
     <p class="flow-free">ご相談の前に、まずは無料の構成案をご覧いただくこともできます。<a href="#free">4つの質問に答えて受け取る</a></p>
-    <p class="flow-note">修正は各回まとめてご依頼ください。当方の誤記や実装の不備は修正回数に含めません。ご確認・素材のご提出をお待ちしている間は、制作日程を停止します。</p>
+    <details class="fold"><summary><span>進め方の決まりを見る</span></summary><div class="fold-b"><p>修正は各回まとめてご依頼ください。当方の誤記や実装の不備は修正回数に含めません。ご確認・素材のご提出をお待ちしている間は、制作日程を停止します。</p><p>ご契約、お支払い方法のご登録、必要な素材の受領後に制作を始めます。最終のご承認後に公開します。</p></div></details>
   </div>
 </section>
 
-<section class="sec" id="faq">
-  <div class="wrap">
-    <h2 class="t2">ご相談の前に、<br>気になること。</h2>
+<section class="sec sec-gray" id="faq">
+  <div class="wrap center">
+    <span class="tag">よくある質問</span>
+    <h2 class="h2">ご相談の前に、<br>気になること。</h2>
   </div>
   <div class="wrap">
     <div class="faq">
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>契約する前に、構成案だけもらうことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい。このページの4つの質問に答えていただくと、ホームページの構成案（ページの構成と、各ページに載せる内容の案）を無料でメールでお送りします。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>本当に初期費用はかかりませんか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">基本の制作（最大5ページ＋プライバシーポリシー）に初期制作費はかかりません。ページの追加など、基本の範囲を超える内容は別料金です。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>打ち合わせは対面ですか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご相談からご確認まで、すべてオンラインで進めます。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>写真や文章がそろっていなくても相談できますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご相談いただけます。掲載する文章は、ヒアリングとご提供資料をもとに作成し、内容の事実確認をお願いします。写真が足りない場合は、商用利用できる素材から選びます。会社やスタッフ、実績を示す写真は実物をご用意ください。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>セキュリティは大丈夫ですか？乗っ取りや改ざんが心配です。</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">弱点が多く見つかっているWordPressやPHPを使わず、完成したページだけを配信するつくりにしています。公開しているサーバーにデータベースやログイン画面を置かないので、攻撃の入り口がほとんどありません。配信はCloudflareの仕組みで行い、通信の暗号化（https）と、大量アクセスによる攻撃（DDoS）の自動防御が常に働きます。ブラウザ向けの安全設定も全ページに付けます。問い合わせフォームは、ロボットによる送信の判定と送信回数の制限をサーバー側で行います。公開後も稼働の監視と更新前のバックアップを続けます。どんな仕組みでも絶対に安全とは言い切れませんが、狙われやすい仕組みを避けて、守りを重ねています。詳しくは<a href="#security">セキュリティ</a>をご覧ください。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>WordPressのホームページより安全なのですか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">2025年に見つかったWordPress関連の脆弱性は11,334件で、そのうち91%がプラグイン（追加機能）の弱点でした（Patchstack調べ）。弱点が公開されてから大規模な悪用が始まるまでは、中央値で5時間です。TK-creative.のホームページはWordPressもプラグインも使わないので、こうした弱点の影響を受けません。WordPressのように、本体やプラグインの更新に追われることもありません。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>パスワードやログイン情報を預ける必要はありますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ありません。ドメインの切り替えやWordPressからの乗り換えでお客様の操作が必要な場合も、オンラインで画面を共有しながらご案内するので、パスワードをお聞きすることはありません。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今まで使っていたドメインはそのまま引き継ぐことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、引き継げます。今お使いのドメインのまま、新しいホームページを公開できます。ドメインの名義もお客様のままです。ドメインの契約は今の契約先（ドメインの会社）のままで、移管の手続きはありません。更新費はこれまでどおり、お客様から今の契約先へお支払いください。切り替えは次の順に進めます。①今の契約先と、ドメインの名義を確認します。②メールの設定など、今のドメインの設定をこちらで新しい管理先に写します。③お客様に、今の契約先の管理画面で「ネームサーバー」を、こちらがお伝えする2つに書き換えていただきます（オンラインで画面を共有しながらご案内します。パスワードはお聞きしません）。④新しいホームページが表示されることを確認します。メールの設定は写してから切り替えるので、今のメールは止まりません。なお、ドメインの名義が前の制作会社などになっている場合は、先に名義をお客様に移していただく必要があります。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>新しくドメインを取る場合は、どのように決めますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご希望のドメイン名（例：お店の名前.com）をお聞きし、空いているかをこちらで調べて、お客様の名義で取得します。通常価格の.comドメイン1件は、取得の手続き・取得費・毎年の更新費を月額に含みます。取得は、ご契約後、公開までの間に行います。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>希望のドメインが取れなかった場合はどうなりますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご希望の名前をもとに、空いている候補を3つお送りしますので、その中から1つお選びください。候補は、地名や業種を足す（例：お店の名前-shizuoka.com）、ハイフンを入れる、短くするなどの形でお作りします。どれも合わない場合は、ご希望を聞き直して、もう一度候補をお送りします。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>.jp や .co.jp のドメインも使えますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、使えます。.jp・.co.jp で新しく取得する場合は、月額に500円（税別）／550円（税込）を加えた料金になります（取得費・更新費を含みます）。.co.jp は、日本で登記している会社が1社につき1つだけ取れるドメインです。今お使いの .jp・.co.jp を引き継ぐ場合は、今の契約先のままお使いいただけます。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今のホームページはWordPressで作っています。乗り換えられますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、乗り換えられます。今のホームページの文章や写真をもとに、新しいホームページを作り直します（新しいホームページにはWordPressを使いません）。ドメインはそのまま引き継げます。今のサーバーで会社のメールもお使いの場合は、メールが止まらないよう、乗り換えの前にご相談します。ブログ記事などがたくさんある場合は、移す件数を着手前にご相談します。乗り換えが終わったら、古いWordPressの公開を止めていただくようご案内します。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>WordPressのデータの書き出し（エクスポート）のやり方がわかりません。</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご心配いりません。ほとんどの場合、公開中のページから文章・写真・ブログ記事をこちらで集められるので、お客様の操作は必要ありません。下書きなど公開していない内容も移したい場合は、オンラインで画面を共有しながら操作をご案内します。お客様のパスワードをお聞きすることはありません。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今使っているドメインやメールはそのまま使えますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">既存のドメインもご利用いただけます。今お使いのメールは、設定を変えずに引き継ぐので、そのまま使えます（ただし、今のサーバーでメールをお使いの場合、そのサーバーを解約するとメールも止まります。解約の前にご相談ください）。新しく独自ドメインのメールボックスを使う場合はオプションで、お客様がメールサービスと直接ご契約いただく形です。希望される場合の初期設定代行は基本の制作に含みます。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>自分でホームページを編集できますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">基本のプランには、お客様用の編集画面はありません。変更したい内容をご連絡いただければ、月2回までこちらで反映します。お知らせ・ブログなどの記事をご自身で書きたい場合は、記事編集オプション（月額800円（税別）・初期費用0円）で、記事を書いて公開できる編集画面をお渡しします。</div></div>
-        <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>解約したらホームページはどうなりますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">契約終了で当方での公開・保守・フォームの運用を終了します。移転の日程は事前に調整します。12か月分のお支払いが完了していれば、サイトのソース・画像・公開手順をお渡しし、ドメインの移管にも対応します。記事編集オプションをご利用の場合にお渡しするのは、記事・画像のデータとドメインの移管です。</div></div>
-      </div>
-  </div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>本当に初期費用はかかりませんか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">基本の制作（最大5ページ＋プライバシーポリシー）に初期制作費はかかりません。ページの追加など、基本の範囲を超える内容は別料金です。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>写真や文章がそろっていなくても相談できますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご相談いただけます。掲載する文章は、ヒアリングとご提供資料をもとに作成し、内容の事実確認をお願いします。写真が足りない場合は、商用利用できる素材から選びます。会社やスタッフ、実績を示す写真は実物をご用意ください。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>セキュリティは大丈夫ですか？乗っ取りや改ざんが心配です。</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">弱点が多く見つかっているWordPressやPHPを使わず、完成したページだけを配信するつくりにしています。公開しているサーバーにデータベースやログイン画面を置かないので、攻撃の入り口がほとんどありません。配信はCloudflareの仕組みで行い、通信の暗号化（https）と、大量アクセスによる攻撃（DDoS）の自動防御が常に働きます。ブラウザ向けの安全設定も全ページに付けます。問い合わせフォームは、ロボットによる送信の判定と送信回数の制限をサーバー側で行います。公開後も稼働の監視と更新前のバックアップを続けます。どんな仕組みでも絶対に安全とは言い切れませんが、狙われやすい仕組みを避けて、守りを重ねています。詳しくは<a href="#security">セキュリティ</a>をご覧ください。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今まで使っていたドメインはそのまま引き継ぐことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、引き継げます。今お使いのドメインのまま、新しいホームページを公開できます。ドメインの名義もお客様のままです。ドメインの契約は今の契約先（ドメインの会社）のままで、移管の手続きはありません。更新費はこれまでどおり、お客様から今の契約先へお支払いください。切り替えは次の順に進めます。①今の契約先と、ドメインの名義を確認します。②メールの設定など、今のドメインの設定をこちらで新しい管理先に写します。③お客様に、今の契約先の管理画面で「ネームサーバー」を、こちらがお伝えする2つに書き換えていただきます（オンラインで画面を共有しながらご案内します。パスワードはお聞きしません）。④新しいホームページが表示されることを確認します。メールの設定は写してから切り替えるので、今のメールは止まりません。なお、ドメインの名義が前の制作会社などになっている場合は、先に名義をお客様に移していただく必要があります。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>解約したらホームページはどうなりますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">契約終了で当方での公開・保守・フォームの運用を終了します。移転の日程は事前に調整します。12か月分のお支払いが完了していれば、サイトのソース・画像・公開手順をお渡しし、ドメインの移管にも対応します。記事編集オプションをご利用の場合にお渡しするのは、記事・画像のデータとドメインの移管です。</div></div>
+<details class="fold fold-faq"><summary><span>ほかの質問も見る（11件）</span></summary><div class="fold-b"><div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>契約する前に、構成案だけもらうことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい。このページの4つの質問に答えていただくと、ホームページの構成案（ページの構成と、各ページに載せる内容の案）を無料でメールでお送りします。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>打ち合わせは対面ですか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご相談からご確認まで、すべてオンラインで進めます。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>WordPressのホームページより安全なのですか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">2025年に見つかったWordPress関連の脆弱性は11,334件で、そのうち91%がプラグイン（追加機能）の弱点でした（Patchstack調べ）。弱点が公開されてから大規模な悪用が始まるまでは、中央値で5時間です。TK-creative.のホームページはWordPressもプラグインも使わないので、こうした弱点の影響を受けません。WordPressのように、本体やプラグインの更新に追われることもありません。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>パスワードやログイン情報を預ける必要はありますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ありません。ドメインの切り替えやWordPressからの乗り換えでお客様の操作が必要な場合も、オンラインで画面を共有しながらご案内するので、パスワードをお聞きすることはありません。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>新しくドメインを取る場合は、どのように決めますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご希望のドメイン名（例：お店の名前.com）をお聞きし、空いているかをこちらで調べて、お客様の名義で取得します。通常価格の.comドメイン1件は、取得の手続き・取得費・毎年の更新費を月額に含みます。取得は、ご契約後、公開までの間に行います。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>希望のドメインが取れなかった場合はどうなりますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご希望の名前をもとに、空いている候補を3つお送りしますので、その中から1つお選びください。候補は、地名や業種を足す（例：お店の名前-shizuoka.com）、ハイフンを入れる、短くするなどの形でお作りします。どれも合わない場合は、ご希望を聞き直して、もう一度候補をお送りします。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>.jp や .co.jp のドメインも使えますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、使えます。.jp・.co.jp で新しく取得する場合は、月額に500円（税別）／550円（税込）を加えた料金になります（取得費・更新費を含みます）。.co.jp は、日本で登記している会社が1社につき1つだけ取れるドメインです。今お使いの .jp・.co.jp を引き継ぐ場合は、今の契約先のままお使いいただけます。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今のホームページはWordPressで作っています。乗り換えられますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、乗り換えられます。今のホームページの文章や写真をもとに、新しいホームページを作り直します（新しいホームページにはWordPressを使いません）。ドメインはそのまま引き継げます。今のサーバーで会社のメールもお使いの場合は、メールが止まらないよう、乗り換えの前にご相談します。ブログ記事などがたくさんある場合は、移す件数を着手前にご相談します。乗り換えが終わったら、古いWordPressの公開を止めていただくようご案内します。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>WordPressのデータの書き出し（エクスポート）のやり方がわかりません。</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご心配いりません。ほとんどの場合、公開中のページから文章・写真・ブログ記事をこちらで集められるので、お客様の操作は必要ありません。下書きなど公開していない内容も移したい場合は、オンラインで画面を共有しながら操作をご案内します。お客様のパスワードをお聞きすることはありません。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今使っているドメインやメールはそのまま使えますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">既存のドメインもご利用いただけます。今お使いのメールは、設定を変えずに引き継ぐので、そのまま使えます（ただし、今のサーバーでメールをお使いの場合、そのサーバーを解約するとメールも止まります。解約の前にご相談ください）。新しく独自ドメインのメールボックスを使う場合はオプションで、お客様がメールサービスと直接ご契約いただく形です。希望される場合の初期設定代行は基本の制作に含みます。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>自分でホームページを編集できますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">基本のプランには、お客様用の編集画面はありません。変更したい内容をご連絡いただければ、月2回までこちらで反映します。お知らせ・ブログなどの記事をご自身で書きたい場合は、記事編集オプション（月額800円（税別）・初期費用0円）で、記事を書いて公開できる編集画面をお渡しします。</div></div></div></details>
+</div>
+</div>
 </section>
 
-<section class="end dark" data-dark><div class="wrap">
-    <h2>まずは、いまの<br>ホームページの悩みから。</h2>
+<section class="final" data-dark>
+  <div class="wrap"><svg class="shape" style="left:10%;top:-20px;width:clamp(56px,8vw,120px)" viewBox="0 0 120 60" aria-hidden="true"><path d="M4 40l16-24 16 24 16-24 16 24 16-24 16 24 16-24" fill="none" stroke="#FF7417" stroke-width="9"/></svg>
+    <h2 class="h2">まずは、いまの<br>ホームページの悩みから。</h2>
     <p>新しく作りたい方も、今のサイトを作り直したい方も、まずはお気軽にご相談ください。</p>
-    <div class="row"><a class="btn btn--sun btn--big" href="#free">【無料】構成案を受け取る</a><a class="btn btn--big" href="contact.html?service=web-subscription">お問い合わせフォームから相談する</a></div>
-    <p><a class="mail" href="mailto:contact@tk-creative.org">contact@tk-creative.org</a></p>
-</div></section>
+    <a class="btn btn--sun btn--big" href="#free">【無料】構成案を受け取る</a>
+    <br><a class="btn-sub" href="contact.html?service=web-subscription" style="color:#fff">お問い合わせフォームから相談する</a>
+    <br><a class="final-mail" href="mailto:contact@tk-creative.org">contact@tk-creative.org</a>
+  </div>
+</section>
 </main>
 <!-- parts:foot -->
 <footer class="foot" id="tk-footer">
@@ -346,6 +374,9 @@
   });
   show();
 })();
+/* 月額の数字：見えたら1回だけ回る */
+(function(){var r=document.querySelector('.roll');if(!r)return;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+r.classList.add('wait');new IntersectionObserver(function(e,o){if(e[0].isIntersecting){r.classList.remove('wait');o.disconnect();}},{threshold:.6}).observe(r);})();
 </script>
 </body>
 </html>
