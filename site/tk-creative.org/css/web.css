@@ -218,11 +218,7 @@ legend{padding:0}
 .demo-filters button{min-height:44px}
 .demo-filters button[aria-pressed="true"]{background:var(--sun);color:#000}
 .price-hero .shape{z-index:3}
-.roll{margin-top:6px;font:400 clamp(5rem,11vw,9.4rem)/1 var(--en);color:var(--red)}
-.roll>span[aria-hidden]{display:flex;align-items:flex-end}
-.roll i{font-style:normal;display:block}.roll .d{height:1em;overflow:hidden}.roll .d b{display:block;font-weight:400;transform:translateY(calc(var(--n)*-1em));transition:transform 1.4s cubic-bezier(.2,.75,.15,1)}
-.roll .d:nth-child(3) b{transition-delay:.12s}.roll .d:nth-child(4) b{transition-delay:.22s}.roll .d:nth-child(5) b{transition-delay:.32s}
-.roll s{display:block;height:1em;text-decoration:none}.roll.wait .d b{transform:none;transition:none}
+.roll{margin-top:6px;color:var(--red)}
 .roll small{font:800 clamp(1rem,1.6vw,1.4rem)/1.4 var(--jp);color:var(--ink);margin:0 0 .5em 12px}
 
 .q-back[hidden]{display:block!important}
@@ -266,4 +262,4 @@ legend{padding:0}
   .badges{gap:10px}.badge{width:29vw}.roll{font-size:25vw}.hero-band .shape,.final .shape{display:none}
   .worry{gap:10px}.worry li{padding:14px 16px;font-size:.95rem}
 }
-@media(prefers-reduced-motion:reduce){.roll .d b{transition:none}}
+@media (max-width:345px){.inc,.flow{grid-template-columns:minmax(0,1fr)}} /* 小さなスマホで右端が切れるため1列 */

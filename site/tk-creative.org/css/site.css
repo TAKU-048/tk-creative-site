@@ -62,6 +62,14 @@ body.menu-open{overflow:hidden}
 .foot a{display:inline-flex;align-items:center;min-height:32px}
 .foot a:hover{text-decoration:underline;text-underline-offset:4px}
 
+/* 回る数字：見えたら1回だけ回る（js/site.js） */
+.roll{font:400 clamp(5rem,11vw,9.4rem)/1 var(--en)}
+.roll>span[aria-hidden]{display:flex;align-items:flex-end}
+.roll i{font-style:normal;display:block}.roll .d{height:1em;overflow:hidden}
+.roll .d b{display:block;font-weight:400;transform:translateY(calc(var(--n)*-1em));transition:transform 1.4s cubic-bezier(.2,.75,.15,1)}
+.roll .d:nth-child(3) b{transition-delay:.12s}.roll .d:nth-child(4) b{transition-delay:.22s}.roll .d:nth-child(5) b{transition-delay:.32s}.roll .d:nth-child(6) b{transition-delay:.42s}
+.roll s{display:block;height:1em;text-decoration:none}.roll.wait .d b{transform:none;transition:none}
+
 /* 影を引きずる文字・額縁・図形 */
 .echo{text-shadow:0 .05em 0 var(--stripe),0 .1em 0 var(--ghost)}
 .echo .ln{display:block;white-space:nowrap}

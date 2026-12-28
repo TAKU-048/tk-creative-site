@@ -6,23 +6,22 @@
 <title>サーフスクール導入 | TK-creative.</title>
 <meta name="description" content="サーフレッスンに「ドローン空撮＋生徒さん専用の思い出動画」のオプションを。撮影・編集はTK-creative.が対応します。1回20,000円〜。静岡県内のサーフショップ限定・撮影は土日のみ。">
 <!--
-  写真・動画の入れ方（2026-10-24、2026-12-27 の作り直しで枠を整理）
-  下の名前でファイルを images/surf/ フォルダに置くだけで、自動で表示されます。HTMLを直す必要はありません。
-  動画は .mp4、写真は .jpg を使えます（同じ名前で両方ある場合は動画が優先）。
-    hero-left … 最初の画面（置くまでは空撮の映像を表示）
+  写真・動画の入れ方（2026-10-24、2026-12-28 に元のデザインへ戻して作り直し）
+  下の名前でファイルを images/surf/ フォルダに置くだけで、自動で差し替わります。HTMLを直す必要はありません。
+  動画は .mp4、写真は .jpg を使えます（同じ名前で両方ある場合は動画が優先）。置くまでは、これまでの空撮の映像が出ます。
+    hero-left / hero-right … 最初の画面の左と右
     before    … レッスン前（集合・準備）
-    flight    … レッスン中の空撮（置くまでは空撮の映像を表示）
+    flight    … レッスン中の空撮
     edit      … 映像の選定・編集
     delivery  … 生徒さんに届ける思い出動画のサンプル
-    closing   … 最後の相談の背景（置くまでは空撮の映像を表示）
-  before・edit・delivery は、ファイルを置くまで枠ごと出ません。
+  枠の名前を画面に出して確かめるとき：アドレスの最後に ?slots=1 を付ける
 -->
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
 <link rel="stylesheet" href="css/site.css">
-<link rel="stylesheet" href="css/pages.css">
+<link rel="stylesheet" href="css/surf.css">
 </head>
-<body>
+<body class="surfp">
 <!-- parts:nav -->
 <header class="head" id="tk-nav">
   <a class="head__logo" href="preview.html" aria-label="TK-creative トップページ"><img src="tk-creative-logo-white.png" alt="TK-creative" width="240" height="193"></a>
@@ -53,49 +52,58 @@
 </div>
 <!-- /parts:nav -->
 <main>
-<section class="surf"><div class="surf__sun" aria-hidden="true"></div><div class="surf__sea" aria-hidden="true"><i style="top:0%;height:3%"></i><i style="top:9%;height:4%"></i><i style="top:19%;height:6%"></i><i style="top:32%;height:9%"></i><i style="top:49%;height:14%"></i><i style="top:73%;height:27%"></i></div>
-<div class="wrap"><h1 class="echo">サーフレッスンを<br>一生残る<br>体験に！</h1><p class="surf__s">ドローン空撮＠静岡</p></div>
-<figure class="frame slot has-media" data-slot="hero-left"><video data-src="hero-bg/hero1.mp4" poster="images/poster/hero1.webp" muted loop playsinline preload="none"></video></figure></section>
-<section class="end dark" data-dark style="padding-bottom:clamp(64px,8vw,110px)"><div class="wrap"><p class="surf__q">いつものサーフレッスンに<br>ドローン空撮と思い出動画を<br>プラスしませんか♪</p><p>撮影・編集はこちらで対応するため、いつものスクールに新しい付加価値を追加できます。</p><div class="row"><a class="btn btn--sun btn--big" href="contact.html?service=surf-school-drone">テスト導入について相談する</a><a class="btn btn--big" href="#day">1日の流れを見る</a></div></div></section>
-<section class="sec"><div class="wrap"><h2 class="t2">こんなスクールに、新しい選択肢を。</h2><ul class="says">
-<li>レッスン内容だけでは、他店との違いを伝えにくい。</li>
-<li>料金を上げるのではなく、選べる体験を増やしたい。</li>
-<li>生徒さんが友達に見せたくなるサービスをつくりたい。</li>
-<li>SNS用の素材まで、自分たちで撮影するのは難しい。</li>
-</ul><p class="says__a">そこで、いつものサーフレッスンにドローン空撮を追加します！</p></div></section>
-<section class="sec" id="day"><div class="wrap"><h2 class="t2">撮影オプションのある、レッスンの1日</h2><p class="lead">普段のスクール運営を大きく変える必要はありません。</p><ol class="day">
-<li><div><p class="when">レッスン前</p><h3>通常どおりスクールを開催し、撮影する生徒さんを確認</h3><p>スクールの進行は、普段の運営をベースにします。当日の撮影対象や状況を事前に確認します。</p></div><figure class="frame slot" data-slot="before"></figure></li>
-<li><div><p class="when">レッスン中</p><h3>ライディングを上空から空撮</h3><p>撮影時間の目安は約90分です。海況・飛行条件により対応内容は調整します。インストラクターは通常どおりレッスンに集中できます。</p></div><figure class="frame slot has-media" data-slot="flight"><video data-src="hero-bg/hero3.mp4" poster="images/poster/hero3.webp" muted loop playsinline preload="none"></video></figure></li>
-<li><div><p class="when">レッスン後</p><h3>納品する映像を選び、編集</h3><p>撮影後に、その人だけの瞬間を選んで編集します。</p></div><figure class="frame slot" data-slot="edit"></figure></li>
-<li><div><p class="when">後日</p><h3>生徒さん向けの思い出動画を納品</h3><ul><li>ドローン空撮映像</li><li>生徒さんのライディング映像</li><li>30〜60秒程度の思い出動画</li><li>SNS向け縦型動画への対応</li><li>必要に応じたショップロゴ表示</li></ul></div><figure class="frame slot" data-slot="delivery"></figure></li>
-</ol></div></section>
-<section class="sec"><div class="wrap"><h2 class="t2">生徒さんにも、スクールにも。</h2><div class="two duo">
-        <div>
+<section class="hero2" aria-label="サーフスクール向けドローン撮影">
+<figure class="slot has-media" data-slot="hero-left"><video data-src="hero-bg/hero1.mp4" poster="images/poster/hero1.webp" muted loop playsinline preload="none"></video></figure>
+<figure class="slot has-media" data-slot="hero-right"><video data-src="hero-bg/hero3.mp4" poster="images/poster/hero3.webp" muted loop playsinline preload="none"></video></figure>
+<div class="badge"><h1>サーフレッスンを<br>一生残る<br>体験に！</h1><p>ドローン空撮＠静岡</p></div>
+<img class="drone" src="images/drone-cutout.png" alt="" width="999" height="906">
+</section>
+<svg class="wave-sep" viewBox="0 0 1200 28" preserveAspectRatio="none" aria-hidden="true"><path d="M0 14 Q 30 0 60 14 T 120 14 T 180 14 T 240 14 T 300 14 T 360 14 T 420 14 T 480 14 T 540 14 T 600 14 T 660 14 T 720 14 T 780 14 T 840 14 T 900 14 T 960 14 T 1020 14 T 1080 14 T 1140 14 T 1200 14 T 1260 14 T 1320 14" fill="none" stroke="currentColor" stroke-width="5"/></svg>
+<div class="wrap"><div class="banner">
+<p class="pop">いつもの<b>サーフレッスン</b>に<br><b>ドローン空撮</b>と<b>思い出動画</b>を<br>プラスしませんか♪</p>
+<p class="sub">撮影・編集はこちらで対応するため、いつものスクールに新しい付加価値を追加できます。</p>
+<div class="row"><a class="btn btn--sun btn--big" href="contact.html?service=surf-school-drone">テスト導入について相談する</a><a class="btn btn--big" href="#day">1日の流れを見る</a></div>
+<svg class="shape" style="right:5%;top:-34px;width:clamp(44px,6.4vw,92px);rotate:10deg" viewBox="0 0 100 120" aria-hidden="true"><path d="M58 2L18 64h26L30 118l52-72H54L70 2z" fill="#FF7417" stroke="#000" stroke-width="3" stroke-linejoin="round"/></svg>
+</div></div>
+<section class="sec"><div class="wrap"><div class="sec-h"><h2>こんなスクールに、新しい選択肢を。</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div>
+<div class="bubbles">
+<p class="bubble">レッスン内容だけでは、他店との違いを伝えにくい。</p>
+<p class="bubble">料金を上げるのではなく、選べる体験を増やしたい。</p>
+<p class="bubble">生徒さんが友達に見せたくなるサービスをつくりたい。</p>
+<p class="bubble">SNS用の素材まで、自分たちで撮影するのは難しい。</p>
+</div>
+<div class="answer"><p>そこで、いつものサーフレッスンにドローン空撮を追加します！</p></div></div></section>
+<section class="sec white" id="day"><div class="wrap"><div class="sec-h"><h2>撮影オプションのある、レッスンの1日</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><p>普段のスクール運営を大きく変える必要はありません。</p></div>
+<div class="flow">
+<article class="flow-item"><figure class="slot has-media" data-slot="before"><video data-src="hero-bg/hero4.mp4" poster="images/poster/hero4.webp" muted loop playsinline preload="none"></video></figure><div class="flow-text"><span class="when">レッスン前</span><h3>通常どおりスクールを開催し、撮影する生徒さんを確認</h3><p>スクールの進行は、普段の運営をベースにします。当日の撮影対象や状況を事前に確認します。</p></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="flight"><video data-src="works/work2.mp4" poster="images/poster/work2.webp" muted loop playsinline preload="none"></video></figure><div class="flow-text"><span class="when">レッスン中</span><h3>ライディングを上空から空撮</h3><p>撮影時間の目安は約90分です。海況・飛行条件により対応内容は調整します。インストラクターは通常どおりレッスンに集中できます。</p></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="edit"><div class="cuts base"><img src="images/poster/hero1.webp" alt="" loading="lazy"><img src="images/poster/work2.webp" alt="" loading="lazy"><img src="images/poster/hero2.webp" alt="" loading="lazy"><img src="images/poster/hero5.webp" alt="" loading="lazy"><img src="images/poster/hero3.webp" alt="" loading="lazy" class=on><img src="images/poster/work3.webp" alt="" loading="lazy"></div></figure><div class="flow-text"><span class="when">レッスン後</span><h3>納品する映像を選び、編集</h3><p>撮影後に、その人だけの瞬間を選んで編集します。</p></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="delivery"><div class="phone base"><div><video data-src="hero-bg/hero3.mp4" poster="images/poster/hero3.webp" muted loop playsinline preload="none"></video></div></div></figure><div class="flow-text"><span class="when">後日</span><h3>生徒さん向けの思い出動画を納品</h3><ul><li>ドローン空撮映像</li><li>生徒さんのライディング映像</li><li>30〜60秒程度の思い出動画</li><li>SNS向け縦型動画への対応</li><li>必要に応じたショップロゴ表示</li></ul></div></article>
+</div></div></section>
+<section class="sec"><div class="wrap"><div class="sec-h"><h2>生徒さんにも、スクールにも。</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div><div class="duo"><div class="col"><div class="card">
           <h3>生徒さんに残るもの</h3>
           <ul>
-            <li>自分がサーフィンしている姿を、普段は見られない上空から見られる。</li>
+            <li>自分がサーフィンしている姿を、普段は見られない<span class="nb">上空</span>から見られる。</li>
             <li>初めての波乗りや旅行の一日を、映像として持ち帰れる。</li>
             <li>家族や友達に見せたり、自分のSNSでシェアしたりできる。</li>
             <li>「習った」で終わらない、自分だけのレッスン記録になる。</li>
-          </ul>
-        </div>
-        <div>
+          </ul></div><figure class="slot duo-v"><video data-src="hero-bg/hero5.mp4" poster="images/poster/hero5.webp" muted loop playsinline preload="none"></video></figure></div><div class="card">
           <h3>スクールに増えるもの</h3>
           <ul>
-            <li><b>新しい有料オプション</b><br>通常レッスンとは別に、撮影と動画という付加価値商品を用意できます。</li>
-            <li><b>レッスンの魅力</b><br>料金だけで比較されにくい、そのスクールならではの体験をつくれます。</li>
-            <li><b>分かりやすい差別化</b><br>「ドローン撮影付きレッスン」という、説明しやすい特徴を加えられます。</li>
-            <li><b>SNSとの相性</b><br>許可を得た映像は、生徒さんの共有やスクールの発信にも活用できます。</li>
-            <li><b>現場の作業を増やしにくい</b><br>撮影から編集まで対応。インストラクターは通常どおりレッスンに集中できます。</li>
-          </ul>
-        </div>
-      </div></div></section>
-<section class="sec" id="price"><div class="wrap"><h2 class="t2">まずは、1回から。</h2><div class="rate"><div class="rate1"><div><h3>サーフスクール提携撮影</h3><p class="rate__n">¥20,000〜</p><p class="rate__u">／1回（税抜）</p></div><div class="stack">
+            <li><b>新しい有料オプション</b>通常レッスンとは別に、撮影と動画という付加価値商品を用意できます。</li>
+            <li><b>レッスンの魅力</b>料金だけで比較されにくい、そのスクールならではの体験をつくれます。</li>
+            <li><b>分かりやすい差別化</b>「ドローン撮影付きレッスン」という、説明しやすい特徴を加えられます。</li>
+            <li><b>SNSとの相性</b>許可を得た映像は、生徒さんの共有やスクールの発信にも活用できます。</li>
+            <li><b>現場の作業を増やしにくい</b>撮影から編集まで対応。インストラクターは通常どおりレッスンに集中できます。</li>
+          </ul></div></div></div></section>
+<section class="sec white" id="price"><div class="wrap"><div class="sec-h"><h2>まずは、1回から。</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div>
+<div class="price"><div class="ptag"><small>サーフスクール提携撮影</small><p class="roll"><span class="sr-only">20,000円〜／1回（税抜）</span><span aria-hidden="true"><i class="d" style="--n:2"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="d" style="--n:0"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="c">,</i><i class="d" style="--n:0"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="d" style="--n:0"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i><i class="d" style="--n:0"><b><s>0</s><s>1</s><s>2</s><s>3</s><s>4</s><s>5</s><s>6</s><s>7</s><s>8</s><s>9</s></b></i></span></p><em aria-hidden="true">円〜／1回（税抜）</em></div>
+<div class="ptext">
           <p>撮影時間の目安は約90分。参加人数、撮影内容、納品本数などに応じて内容を調整します。ショップ側で、生徒さん向けの撮影オプション料金を設定いただけます。</p>
           <p><strong>撮影は土日限定、静岡県内のサーフショップに限ります。</strong></p>
           <p>まずは土日のスクール開催日に。生徒さんの反応や当日の流れを見ながら、継続についてご検討いただけます。</p>
-          <div class="row"><a class="btn btn--sun btn--big" href="contact.html?service=surf-school-drone">テスト導入を相談する</a></div></div></div></div></div></section>
-<section class="sec" id="faq"><div class="wrap"><h2 class="t2">よくあるご質問</h2><div class="faq">
+          <div class="row"><a class="btn btn--sun btn--big" href="contact.html?service=surf-school-drone">テスト導入を相談する</a></div></div></div></div></section>
+<section class="sec" id="faq"><div class="wrap"><div class="sec-h"><h2>よくあるご質問</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div><div class="qa">
         <details><summary>何人くらいのスクールから対応できますか？</summary><p>参加人数やレッスン内容を確認のうえ、対応方法をご案内します。まずは開催規模をお知らせください。</p></details>
         <details><summary>撮影時間はどのくらいですか？</summary><p>目安は約90分です。当日のレッスン内容、海況、飛行条件により調整します。</p></details>
         <details><summary>動画はどのように納品されますか？</summary><p>納品方法や内容は、撮影の目的・本数に合わせてご案内します。ご希望の使い方を事前にご相談ください。</p></details>
@@ -106,8 +114,9 @@
         <details><summary>単発での依頼はできますか？</summary><p>まずは1回の撮影からご相談いただけます。開催日・場所・内容をお知らせください。</p></details>
         <details><summary>継続してお願いすることはできますか？</summary><p>継続した撮影についてもご相談いただけます。スクールの開催頻度や目的に合わせて内容を確認します。</p></details>
       </div></div></section>
-<section class="fly" data-dark><figure class="slot has-media" data-slot="closing"><video data-src="hero-bg/hero4.mp4" poster="images/poster/hero4.webp" muted loop playsinline preload="none"></video></figure>
-<div class="wrap"><h2 class="t2" style="margin:0">いつものサーフスクールに、<br>新しい体験をひとつ♪</h2><p>まずは1回のテスト導入から。撮影場所やスクールの進行に合わせて、対応内容をご相談ください。</p><div class="row"><a class="btn btn--sun btn--big" href="contact.html?service=surf-school-drone">テスト導入について相談する</a><a class="btn btn--big" href="drone-filming.html">撮影サービスを見る</a></div><p class="note">撮影は土日限定、静岡県内のサーフショップに限ります。</p></div></section>
+<section class="closing"><div class="wrap"><h2>いつものサーフスクールに、<br>新しい体験をひとつ♪</h2><p>まずは1回のテスト導入から。撮影場所やスクールの進行に合わせて、対応内容をご相談ください。</p>
+<div class="row"><a class="btn btn--sun btn--big" href="contact.html?service=surf-school-drone">テスト導入について相談する</a><a class="btn btn--big" href="drone-filming.html">撮影サービスを見る</a></div><p class="area">撮影は土日限定、静岡県内のサーフショップに限ります。</p></div>
+<div class="view" aria-hidden="true"><div class="sun"></div><img class="drone" src="images/drone-cutout.png" alt="" width="999" height="906"><div class="sea"><i style="top:0%;height:4%"></i><i style="top:11%;height:5%"></i><i style="top:23%;height:8%"></i><i style="top:39%;height:11%"></i><i style="top:58%;height:16%"></i><i style="top:82%;height:18%"></i></div></div></section>
 </main>
 <!-- parts:foot -->
 <footer class="foot" id="tk-footer">
@@ -122,7 +131,8 @@
   if(/[?&]slots\b/.test(location.search))document.documentElement.classList.add('show-slots');
   /* 写真・動画の枠：images/surf/<名前>.mp4 → .jpg の順に探し、あれば表示する */
   document.querySelectorAll('.slot[data-slot]').forEach(function(slot){
-    var base=slot.querySelector('video'); /* はじめから入っている映像。差し替えが見つかったら外す */
+    var base=slot.querySelector('video,.base'); /* はじめから入っている映像。差し替えが見つかったら外す */
+    if(slot.querySelector('.base'))base=slot.querySelector('.base');
     function found(){if(base)base.remove();slot.classList.add('has-media');}
     var name=slot.getAttribute('data-slot');
     var v=document.createElement('video');

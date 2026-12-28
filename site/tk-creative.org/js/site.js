@@ -48,6 +48,10 @@
   document.querySelectorAll('.faq-q').forEach(function(q){
     q.addEventListener('click',function(){q.setAttribute('aria-expanded',String(q.getAttribute('aria-expanded')!=='true'));});
   });
+  /* 回る数字（.roll）：見えたら1回だけ回る */
+  if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.roll').forEach(function(r){
+    r.classList.add('wait');new IntersectionObserver(function(e,o){if(e[0].isIntersecting){r.classList.remove('wait');o.disconnect();}},{threshold:.6}).observe(r);
+  });
   /* 動画は近づいてから読み込み、見えている間だけ再生する */
   var vids=document.querySelectorAll('video[data-src]');
   function play(v){var p=v.play();if(p&&p.catch)p.catch(function(){});}

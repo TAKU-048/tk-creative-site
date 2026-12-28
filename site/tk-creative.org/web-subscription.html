@@ -374,9 +374,6 @@
   });
   show();
 })();
-/* 月額の数字：見えたら1回だけ回る */
-(function(){var r=document.querySelector('.roll');if(!r)return;if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-r.classList.add('wait');new IntersectionObserver(function(e,o){if(e[0].isIntersecting){r.classList.remove('wait');o.disconnect();}},{threshold:.6}).observe(r);})();
 </script>
 </body>
 </html>
