@@ -1,6 +1,6 @@
 /* サーフスクールのページ（2026-12-28）
    元のデザイン（2026-10-24：水色・2枚の映像と丸い見出し・波線・吹き出し・交互の写真・丸い値札）を土台に、
-   トップページの要素（黒い枠と固い影・橙・図形・飛ぶドローン・夕日と縞の海・回る数字）を組み込んだもの。
+   トップページの要素（黒い枠と固い影・橙・図形・飛ぶドローン・回る数字）を組み込んだもの。
    元の黄色は使わず、橙にする。 */
 .surfp{--sky:#E3F3FC;--blue:#1E88D6;--blue-d:#0F5EA8;--navy:#0B3A66;background:var(--sky);color:#16324C}
 .surfp::before{display:none}
@@ -101,17 +101,12 @@ html:has(.surfp){background:#E3F3FC}
 .qa p{display:flex;gap:14px;padding:0 18px 20px}
 .qa p::before{content:"A";background:var(--sun);color:#000}
 
-/* 最後：トップと同じ、夕日と縞の海 */
-.closing{position:relative;padding:clamp(80px,9vw,130px) 0 0;text-align:center;overflow:hidden;background:#fff}
+/* 最後 */
+.closing{position:relative;padding:clamp(80px,9vw,130px) 0;text-align:center;overflow:hidden;background:#fff}
 .closing h2{font:800 clamp(1.7rem,5vw,4rem)/1.4 var(--jp);color:var(--navy)}
 .closing p{margin:16px auto 0;max-width:34em}
 .closing .row{justify-content:center}
 .closing .area{font-size:14px;font-weight:800}
-.view{position:relative;height:clamp(300px,34vw,480px);margin-top:20px}
-.view .sun{position:absolute;left:50%;bottom:38%;width:clamp(260px,34vw,500px);aspect-ratio:2/1;translate:-50% 0;border-radius:999px 999px 0 0;background:var(--sun)}
-.view .sea{position:absolute;inset:62% 0 0;background:#fff}
-.view .sea i{position:absolute;left:0;right:0;background:var(--blue)}
-.view .drone{left:16%;top:18%;width:clamp(110px,14vw,200px)}
 .surfp .foot{margin-top:26px}
 
 @media (max-width:1000px){.hero2 .drone{left:calc(50% - 60px);top:3%;width:120px}}
@@ -125,5 +120,4 @@ html:has(.surfp){background:#E3F3FC}
   .price{justify-items:center}.ptag{width:min(82vw,340px)}.ptag .roll{font-size:min(23vw,6rem)}
   .flow-item{grid-template-columns:minmax(0,1fr)}.flow-item:nth-child(even) .slot{order:0}.flow-item .slot{min-height:240px}.flow-item .slot[data-slot=delivery]{min-height:330px}
   .banner .btn,.closing .btn,.ptext .btn{width:100%;padding:0 12px}
-  .view .drone{left:5%;top:6%}
-}
+  }
