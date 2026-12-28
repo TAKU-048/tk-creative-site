@@ -6,15 +6,11 @@
 <title>サーフスクール導入 | TK-creative.</title>
 <meta name="description" content="サーフレッスンに「ドローン空撮＋生徒さん専用の思い出動画」のオプションを。撮影・編集はTK-creative.が対応します。1回20,000円〜。静岡県内のサーフショップ限定・撮影は土日のみ。">
 <!--
-  写真・動画の入れ方（2026-10-24、2026-12-28 に元のデザインへ戻して作り直し）
-  下の名前でファイルを images/surf/ フォルダに置くだけで、自動で差し替わります。HTMLを直す必要はありません。
-  動画は .mp4、写真は .jpg を使えます（同じ名前で両方ある場合は動画が優先）。置くまでは、これまでの空撮の映像が出ます。
-    hero-left / hero-right … 最初の画面の左と右
-    before    … レッスン前（集合・準備）
-    flight    … レッスン中の空撮
-    edit      … 映像の選定・編集
-    delivery  … 生徒さんに届ける思い出動画のサンプル
-  枠の名前を画面に出して確かめるとき：アドレスの最後に ?slots=1 を付ける
+  写真・動画の入れ方（2026-12-28 山浦さん撮影のスクールの映像を当てはめた）
+  差し替えるときは images/surf/ の同じ名前のファイルに上書きする。.mp4 には、読み込み中に出る同じ名前の .webp も用意する。
+    hero-left / hero-right（動画・正方形）… 最初の画面の左と右
+    before … レッスン前　flight … レッスン中の空撮　delivery … 思い出動画（縦）　memory … 生徒さんに残るもの
+    cut1〜cut6（写真）… 「レッスン後」に並ぶ6コマ。cut5 が選ばれた1コマ
 -->
 <link rel="preload" href="fonts/anton-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="fonts/fonts.css">
@@ -53,8 +49,8 @@
 <!-- /parts:nav -->
 <main>
 <section class="hero2" aria-label="サーフスクール向けドローン撮影">
-<figure class="slot has-media" data-slot="hero-left"><video data-src="hero-bg/hero1.mp4" poster="images/poster/hero1.webp" muted loop playsinline preload="none"></video></figure>
-<figure class="slot has-media" data-slot="hero-right"><video data-src="hero-bg/hero3.mp4" poster="images/poster/hero3.webp" muted loop playsinline preload="none"></video></figure>
+<figure class="slot has-media" data-slot="hero-left"><video data-src="images/surf/hero-left.mp4" poster="images/surf/hero-left.webp" muted loop playsinline preload="none"></video></figure>
+<figure class="slot has-media" data-slot="hero-right"><video data-src="images/surf/hero-right.mp4" poster="images/surf/hero-right.webp" muted loop playsinline preload="none"></video></figure>
 <div class="badge"><h1>サーフレッスンを<br>一生残る<br>体験に！</h1><p>ドローン空撮＠静岡</p></div>
 <img class="drone" src="images/drone-cutout.png" alt="" width="999" height="906">
 </section>
@@ -75,10 +71,10 @@
 <div class="answer"><p>そこで、いつものサーフレッスンにドローン空撮を追加します！</p></div></div></section>
 <section class="sec white" id="day"><div class="wrap"><div class="sec-h"><h2>撮影オプションのある、レッスンの1日</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg><p>普段のスクール運営を大きく変える必要はありません。</p></div>
 <div class="flow">
-<article class="flow-item"><figure class="slot has-media" data-slot="before"><video data-src="hero-bg/hero4.mp4" poster="images/poster/hero4.webp" muted loop playsinline preload="none"></video></figure><div class="flow-text"><span class="when">レッスン前</span><h3>通常どおりスクールを開催し、撮影する生徒さんを確認</h3><p>スクールの進行は、普段の運営をベースにします。当日の撮影対象や状況を事前に確認します。</p></div></article>
-<article class="flow-item"><figure class="slot has-media" data-slot="flight"><video data-src="works/work2.mp4" poster="images/poster/work2.webp" muted loop playsinline preload="none"></video></figure><div class="flow-text"><span class="when">レッスン中</span><h3>ライディングを上空から空撮</h3><p>撮影時間の目安は約90分です。海況・飛行条件により対応内容は調整します。インストラクターは通常どおりレッスンに集中できます。</p></div></article>
-<article class="flow-item"><figure class="slot has-media" data-slot="edit"><div class="cuts base"><img src="images/poster/hero1.webp" alt="" loading="lazy"><img src="images/poster/work2.webp" alt="" loading="lazy"><img src="images/poster/hero2.webp" alt="" loading="lazy"><img src="images/poster/hero5.webp" alt="" loading="lazy"><img src="images/poster/hero3.webp" alt="" loading="lazy" class=on><img src="images/poster/work3.webp" alt="" loading="lazy"></div></figure><div class="flow-text"><span class="when">レッスン後</span><h3>納品する映像を選び、編集</h3><p>撮影後に、その人だけの瞬間を選んで編集します。</p></div></article>
-<article class="flow-item"><figure class="slot has-media" data-slot="delivery"><div class="phone base"><div><video data-src="hero-bg/hero3.mp4" poster="images/poster/hero3.webp" muted loop playsinline preload="none"></video></div></div></figure><div class="flow-text"><span class="when">後日</span><h3>生徒さん向けの思い出動画を納品</h3><ul><li>ドローン空撮映像</li><li>生徒さんのライディング映像</li><li>30〜60秒程度の思い出動画</li><li>SNS向け縦型動画への対応</li><li>必要に応じたショップロゴ表示</li></ul></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="before"><video data-src="images/surf/before.mp4" poster="images/surf/before.webp" muted loop playsinline preload="none"></video></figure><div class="flow-text"><span class="when">レッスン前</span><h3>通常どおりスクールを開催し、撮影する生徒さんを確認</h3><p>スクールの進行は、普段の運営をベースにします。当日の撮影対象や状況を事前に確認します。</p></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="flight"><video data-src="images/surf/flight.mp4" poster="images/surf/flight.webp" muted loop playsinline preload="none"></video></figure><div class="flow-text"><span class="when">レッスン中</span><h3>ライディングを上空から空撮</h3><p>撮影時間の目安は約90分です。海況・飛行条件により対応内容は調整します。インストラクターは通常どおりレッスンに集中できます。</p></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="edit"><div class="cuts"><img src="images/surf/cut1.webp" alt="" width="480" height="317" loading="lazy"><img src="images/surf/cut2.webp" alt="" width="480" height="317" loading="lazy"><img src="images/surf/cut3.webp" alt="" width="480" height="317" loading="lazy"><img src="images/surf/cut4.webp" alt="" width="480" height="317" loading="lazy"><img src="images/surf/cut5.webp" alt="" width="480" height="317" loading="lazy" class=on><img src="images/surf/cut6.webp" alt="" width="480" height="317" loading="lazy"></div></figure><div class="flow-text"><span class="when">レッスン後</span><h3>納品する映像を選び、編集</h3><p>撮影後に、その人だけの瞬間を選んで編集します。</p></div></article>
+<article class="flow-item"><figure class="slot has-media" data-slot="delivery"><div class="phone"><div><video data-src="images/surf/delivery.mp4" poster="images/surf/delivery.webp" muted loop playsinline preload="none"></video></div></div></figure><div class="flow-text"><span class="when">後日</span><h3>生徒さん向けの思い出動画を納品</h3><ul><li>ドローン空撮映像</li><li>生徒さんのライディング映像</li><li>30〜60秒程度の思い出動画</li><li>SNS向け縦型動画への対応</li><li>必要に応じたショップロゴ表示</li></ul></div></article>
 </div></div></section>
 <section class="sec"><div class="wrap"><div class="sec-h"><h2>生徒さんにも、スクールにも。</h2><svg class="wl" viewBox="0 0 220 14" aria-hidden="true"><path d="M2 7 Q 13 0 24 7 T 46 7 T 68 7 T 90 7 T 112 7 T 134 7 T 156 7 T 178 7 T 200 7 T 218 7" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></div><div class="duo"><div class="col"><div class="card">
           <h3>生徒さんに残るもの</h3>
@@ -87,7 +83,7 @@
             <li>初めての波乗りや旅行の一日を、映像として持ち帰れる。</li>
             <li>家族や友達に見せたり、自分のSNSでシェアしたりできる。</li>
             <li>「習った」で終わらない、自分だけのレッスン記録になる。</li>
-          </ul></div><figure class="slot duo-v"><video data-src="hero-bg/hero5.mp4" poster="images/poster/hero5.webp" muted loop playsinline preload="none"></video></figure></div><div class="card">
+          </ul></div><figure class="slot duo-v"><video data-src="images/surf/memory.mp4" poster="images/surf/memory.webp" muted loop playsinline preload="none"></video></figure></div><div class="card">
           <h3>スクールに増えるもの</h3>
           <ul>
             <li><b>新しい有料オプション</b>通常レッスンとは別に、撮影と動画という付加価値商品を用意できます。</li>
@@ -126,29 +122,5 @@
 </footer>
 <!-- /parts:foot -->
 <script src="js/site.js"></script>
-<script>
-(function(){
-  if(/[?&]slots\b/.test(location.search))document.documentElement.classList.add('show-slots');
-  /* 写真・動画の枠：images/surf/<名前>.mp4 → .jpg の順に探し、あれば表示する */
-  document.querySelectorAll('.slot[data-slot]').forEach(function(slot){
-    var base=slot.querySelector('video,.base'); /* はじめから入っている映像。差し替えが見つかったら外す */
-    if(slot.querySelector('.base'))base=slot.querySelector('.base');
-    function found(){if(base)base.remove();slot.classList.add('has-media');}
-    var name=slot.getAttribute('data-slot');
-    var v=document.createElement('video');
-    v.hidden=true;v.muted=true;v.loop=true;v.autoplay=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='metadata';
-    v.addEventListener('loadeddata',function(){found();v.hidden=false;v.play().catch(function(){});});
-    v.addEventListener('pause',function(){setTimeout(function(){if(slot.classList.contains('has-media')&&v.paused)v.play().catch(function(){});},300);});
-    v.addEventListener('error',function(){
-      v.remove();
-      var img=new Image();img.alt='';img.hidden=true;img.decoding='async';
-      img.onload=function(){found();img.hidden=false;};
-      img.onerror=function(){img.remove();};
-      img.src='images/surf/'+name+'.jpg';slot.insertBefore(img,slot.firstChild);
-    });
-    v.src='images/surf/'+name+'.mp4';slot.insertBefore(v,slot.firstChild);
-  });
-})();
-</script>
 </body>
 </html>
