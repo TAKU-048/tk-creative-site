@@ -279,14 +279,27 @@
     <h2 class="h2">ご相談から公開まで、<br>オンラインで進めます。</h2>
   </div>
   <div class="wrap">
-    <ol class="flow">
-      <li><p class="fl-h">ご相談・ヒアリング</p><p class="fl-p">会社情報や希望をまとめて伺います。</p></li>
+    <div class="grow" id="grow" data-s="0">
+      <div class="grow__v" aria-hidden="true"><div class="pc">
+        <div class="pc__bar"><i></i><i></i><i></i><span><b>お店のホームページ</b></span></div>
+        <div class="pc__in">
+          <div class="g g-ask"><p>どんなお店ですか？</p><p>ラーメン店です。新しいお客さんを増やしたいです。</p><p>写真はありますか？</p></div>
+          <div class="g g-mat"><img src="images/scene/top-business.webp" alt="" loading="lazy"><img src="images/scene/desk-website.webp" alt="" loading="lazy"><div class="g-doc"><b>お店の紹介</b><u></u><u></u><u></u></div><div class="g-logo">LOGO</div></div>
+          <div class="g g-wire"><span>大きな写真とひとこと</span><span>メニュー</span><span>お店のこと</span><span>アクセス</span><span>ご予約・お問い合わせ</span></div>
+          <div class="g g-top"><img src="images/demos/demo-food-ramen.webp" alt="" loading="lazy"></div>
+          <div class="g g-all"><img src="images/demos/demo-logistics-480.webp" alt="" loading="lazy"><img src="images/demos/demo-care-day-480.webp" alt="" loading="lazy"><img src="images/demos/demo-food-ramen-480.webp" alt="" loading="lazy"></div>
+          <div class="g g-live"><p>公開しました</p></div>
+        </div>
+      </div></div>
+      <ol class="grow__l">
+      <li class="on"><p class="fl-h">ご相談・ヒアリング</p><p class="fl-p">会社情報や希望をまとめて伺います。</p></li>
       <li><p class="fl-h">ご契約・素材のご提出</p><p class="fl-p">素材がそろったら制作を始めます。</p></li>
       <li><p class="fl-h">構成のご確認</p><p class="fl-p">ページの並びと内容を見ていただきます。</p></li>
       <li><p class="fl-h">トップページのデザイン</p><p class="fl-p">1案をご提案。修正は2回まで無料です。</p></li>
       <li><p class="fl-h">全ページのご確認</p><p class="fl-p">仕上げてお見せします。修正は2回まで無料です。</p></li>
       <li><p class="fl-h">公開・月額開始</p><p class="fl-p">月額は公開日から。初月は日割りです。</p></li>
-    </ol>
+      </ol>
+    </div>
     <p class="flow-free">ご相談の前に、まずは無料の構成案をご覧いただくこともできます。<a href="#free">4つの質問に答えて受け取る</a></p>
     <details class="fold"><summary><span>進め方の決まりを見る</span></summary><div class="fold-b"><p>修正は各回まとめてご依頼ください。当方の誤記や実装の不備は修正回数に含めません。ご確認・素材のご提出をお待ちしている間は、制作日程を停止します。</p><p>ご契約、お支払い方法のご登録、必要な素材の受領後に制作を始めます。最終のご承認後に公開します。</p></div></details>
   </div>
@@ -302,7 +315,7 @@
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>本当に初期費用はかかりませんか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">基本の制作（最大5ページ＋プライバシーポリシー）に初期制作費はかかりません。ページの追加など、基本の範囲を超える内容は別料金です。</div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>写真や文章がそろっていなくても相談できますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご相談いただけます。掲載する文章は、ヒアリングとご提供資料をもとに作成し、内容の事実確認をお願いします。写真が足りない場合は、商用利用できる素材から選びます。会社やスタッフ、実績を示す写真は実物をご用意ください。</div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>セキュリティは大丈夫ですか？乗っ取りや改ざんが心配です。</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">弱点が多く見つかっているWordPressやPHPを使わず、完成したページだけを配信するつくりにしています。公開しているサーバーにデータベースやログイン画面を置かないので、攻撃の入り口がほとんどありません。配信はCloudflareの仕組みで行い、通信の暗号化（https）と、大量アクセスによる攻撃（DDoS）の自動防御が常に働きます。ブラウザ向けの安全設定も全ページに付けます。問い合わせフォームは、ロボットによる送信の判定と送信回数の制限をサーバー側で行います。公開後も稼働の監視と更新前のバックアップを続けます。どんな仕組みでも絶対に安全とは言い切れませんが、狙われやすい仕組みを避けて、守りを重ねています。詳しくは<a href="#security">セキュリティ</a>をご覧ください。</div></div>
-<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今まで使っていたドメインはそのまま引き継ぐことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、引き継げます。今お使いのドメインのまま、新しいホームページを公開できます。ドメインの名義もお客様のままです。ドメインの契約は今の契約先（ドメインの会社）のままで、移管の手続きはありません。更新費はこれまでどおり、お客様から今の契約先へお支払いください。切り替えは次の順に進めます。①今の契約先と、ドメインの名義を確認します。②メールの設定など、今のドメインの設定をこちらで新しい管理先に写します。③お客様に、今の契約先の管理画面で「ネームサーバー」を、こちらがお伝えする2つに書き換えていただきます（オンラインで画面を共有しながらご案内します。パスワードはお聞きしません）。④新しいホームページが表示されることを確認します。メールの設定は写してから切り替えるので、今のメールは止まりません。なお、ドメインの名義が前の制作会社などになっている場合は、先に名義をお客様に移していただく必要があります。</div></div>
+<div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>今まで使っていたドメインはそのまま引き継ぐことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい、引き継げます。今お使いのドメインのまま、新しいホームページを公開できます。ドメインの名義もお客様のままです。ドメインの契約は今の契約先（ドメインの会社）のままで、移管の手続きはありません。更新費はこれまでどおり、お客様から今の契約先へお支払いください。まず、今の契約先と、ドメインの名義を確認します。次に、メールの設定など、今のドメインの設定をこちらで新しい管理先に写します。そのあと、お客様に今の契約先の管理画面で「ネームサーバー」を、こちらがお伝えする2つに書き換えていただきます（オンラインで画面を共有しながらご案内します。パスワードはお聞きしません）。最後に、新しいホームページが表示されることを確認します。メールの設定は写してから切り替えるので、今のメールは止まりません。なお、ドメインの名義が前の制作会社などになっている場合は、先に名義をお客様に移していただく必要があります。</div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>解約したらホームページはどうなりますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">契約終了で当方での公開・保守・フォームの運用を終了します。移転の日程は事前に調整します。12か月分のお支払いが完了していれば、サイトのソース・画像・公開手順をお渡しし、ドメインの移管にも対応します。記事編集オプションをご利用の場合にお渡しするのは、記事・画像のデータとドメインの移管です。</div></div>
 <details class="fold fold-faq"><summary><span>ほかの質問も見る（11件）</span></summary><div class="fold-b"><div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>契約する前に、構成案だけもらうことはできますか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">はい。このページの4つの質問に答えていただくと、ホームページの構成案（ページの構成と、各ページに載せる内容の案）を無料でメールでお送りします。</div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false"><span>打ち合わせは対面ですか？</span><span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">ご相談からご確認まで、すべてオンラインで進めます。</div></div>
@@ -374,6 +387,13 @@
   });
   show();
 })();
+</script>
+<script>
+/* 公開までの流れ：読んでいる項目に合わせて、画面の中のホームページが出来上がっていく */
+(function(){var g=document.getElementById('grow');if(!g)return;var li=[].slice.call(g.querySelectorAll('.grow__l>li')),v=g.querySelector('.grow__v'),t=false;
+function pick(){t=false;var phone=innerWidth<=860,y=phone?v.getBoundingClientRect().bottom+70:innerHeight*.5,n=0;li.forEach(function(x,i){if(x.getBoundingClientRect().top<=y)n=i;});
+  if(g.dataset.s!==String(n)){g.dataset.s=n;li.forEach(function(x,i){x.classList.toggle('on',i===n);});}}
+pick();['scroll','resize'].forEach(function(e){addEventListener(e,function(){if(!t){t=true;requestAnimationFrame(pick);}},{passive:true});});})();
 </script>
 </body>
 </html>

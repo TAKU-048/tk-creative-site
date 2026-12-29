@@ -19,7 +19,10 @@
 .prose h2{font:800 clamp(1.35rem,2.3vw,1.95rem)/1.5 var(--jp);margin-top:2.2em;padding-top:.8em;border-top:2px solid var(--ink)}
 .prose h3{font:800 1.18rem/1.6 var(--jp);margin-top:1.9em}
 .prose h3+*,.prose h2+*{margin-top:.8em}
-.prose ul{list-style:square;padding-left:1.4em}.prose ol{list-style:decimal;padding-left:1.7em}
+.prose ul{list-style:square;padding-left:1.4em}.prose ol{list-style:none;padding-left:0}
+/* 手順は番号を付けず、線でつなぐ（2026-12-29） */
+.prose>ol>li{position:relative;padding:0 0 14px 30px}.prose>ol>li::before{content:"";position:absolute;left:3px;top:.55em;width:13px;height:13px;border:3px solid var(--ink);border-radius:50%;background:var(--sun)}
+.prose>ol>li:not(:last-child)::after{content:"";position:absolute;left:8px;top:calc(.55em + 15px);bottom:calc(-.55em + 2px);width:3px;background:var(--ink)}
 .prose li+li{margin-top:.5em}
 .prose a{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px;overflow-wrap:anywhere}
 .prose a:hover{background:var(--sun)}

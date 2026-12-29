@@ -23,28 +23,27 @@
   layout(reduce?.5:0);
   if(reduce)return;
 
-  /* 料金の年表：数字が一桁ずつ回って切り替わる */
-  /* 中身は HTML の .price-list を読む（文や金額はそこだけ直す） */
-  var P=[].map.call(document.querySelectorAll('.price-list li'),function(li){
-    var q=function(s){return li.querySelector(s).textContent;},p=li.querySelectorAll('div>p'),a=li.querySelector('a');
-    return {n:+q('strong').replace(/[^0-9]/g,''),u:q('small'),t:q('h3'),d:p[0].textContent,m:p[1].textContent,v:li.dataset.src,po:li.dataset.poster,a:a.getAttribute('href'),al:a.textContent};
+  /* 料金の扉：進むと1枚ずつ開く。中身は HTML の .price-list を読む（文や金額はそこだけ直す） */
+  var box=document.getElementById('doors'),cur=-1;
+  function digits(s){return s.split('').map(function(c){if(c===',')return '<i class="c">,</i>';var t='';for(var k=0;k<10;k++)t+='<s>'+k+'</s>';return '<i class="d" style="--n:'+c+'"><b>'+t+'</b></i>';}).join('');}
+  var doors=[].map.call(document.querySelectorAll('.price-list li'),function(li,i){
+    var q=function(s){return li.querySelector(s);},yen=q('strong').textContent,p=li.querySelectorAll('div>p'),a=q('a'),src=li.dataset.src,d=document.createElement('article');
+    d.className='door';
+    d.innerHTML=(/\.webp$/.test(src)?'<img class="door__m" src="'+src+'" alt="">':'<video class="door__m" data-src="'+src+'" poster="'+li.dataset.poster+'" muted loop playsinline preload="none"></video>')+
+      '<button class="door__t" type="button"><b></b><i></i></button><div class="door__c"><div class="door__n"><p class="roll wait"><span class="sr"></span><span aria-hidden="true"><i class="yen">¥</i>'+digits(yen.slice(1))+'</span></p><small></small></div><div class="door__b"><h3></h3><p></p><p></p><a class="btn"></a></div></div>';
+    d.querySelector('.door__t b').textContent=q('h3').textContent;d.querySelector('.door__t i').textContent=yen;d.querySelector('.sr').textContent=yen.slice(1)+'円';
+    d.querySelector('small').textContent=q('small').textContent;d.querySelector('h3').textContent=q('h3').textContent;
+    var dp=d.querySelectorAll('.door__b p');dp[0].textContent=p[0].textContent;dp[1].textContent=p[1].textContent;
+    var l=d.querySelector('a');l.href=a.getAttribute('href');l.textContent=a.textContent;
+    d.querySelector('.door__t').addEventListener('click',function(){var y=tr.start+(tr.end-tr.start)*(i+.5)/doors.length;if(window.tkLenis)window.tkLenis.scrollTo(y);else scrollTo({top:y,behavior:'smooth'});});
+    box.appendChild(d);if(window.tkPhrase)d.querySelectorAll('.door__b h3,.door__b p').forEach(tkPhrase);
+    return d;
   });
-  var digits=document.querySelector('.odo .digits'),cols=[];
-  function fmt(n){return n.toLocaleString('ja-JP');}
-  function buildCols(str){digits.innerHTML='';cols=[];str.split('').forEach(function(c){var d=document.createElement('span');d.className='d';
-      if(/\d/.test(c)){var inner=document.createElement('span');inner.innerHTML='0<br>1<br>2<br>3<br>4<br>5<br>6<br>7<br>8<br>9';d.appendChild(inner);cols.push(inner);}
-      else{d.textContent=c;cols.push(null);}digits.appendChild(d);});}
-  var DW={};function measure(){var t=document.createElement('span');t.style.cssText='position:absolute;visibility:hidden;white-space:nowrap';digits.parentNode.appendChild(t);'0123456789'.split('').forEach(function(c){t.textContent=c;DW[c]=t.getBoundingClientRect().width/parseFloat(getComputedStyle(t).fontSize);});t.remove();}
-  measure();document.fonts.load('400 100px Anton','0123456789').then(function(){measure();setNum(P[Math.max(cur,0)].n);});
-  function setNum(n){var s=fmt(n);if(digits.children.length!==s.length)buildCols(s);
-    s.split('').forEach(function(c,i){if(cols[i]){cols[i].style.transform='translateY(-'+(+c)+'em)';cols[i].parentNode.style.width=DW[c]+'em';}});}
-  buildCols(fmt(P[0].n));requestAnimationFrame(function(){setNum(P[0].n);});
-  var cur=0,$=function(id){return document.getElementById(id);};
-  function show(i){if(i===cur)return;cur=i;var p=P[i];setNum(p.n);$('pr-n').textContent=fmt(p.n)+'円';$('pr-u').textContent=p.u;$('pr-s').textContent=(i+1)+' / '+P.length;$('pr-t').textContent=p.t;$('pr-d').textContent=p.d;$('pr-m').textContent=p.m;$('pr-a').textContent=p.al;$('pr-a').href=p.a;if(window.tkPhrase)['pr-t','pr-d','pr-m'].forEach(function(k){tkPhrase($(k));});
-    var box=$('pr-v').parentNode,isImg=/\.webp$/.test(p.v);
-    box.innerHTML=isImg?'<img id="pr-v" src="'+p.v+'" alt="ホームページを表示したノートパソコン">':'<video id="pr-v" src="'+p.v+'" poster="'+p.po+'" autoplay muted loop playsinline></video>';
-    gsap.fromTo('.price__r h3,.price__r p,.price__r .frame',{y:16,opacity:0},{y:0,opacity:1,duration:.45,stagger:.05,ease:'power2.out'});}
-  ScrollTrigger.create({trigger:'.price',start:'top top',end:'bottom bottom',onUpdate:function(s){show(Math.min(P.length-1,Math.floor(s.progress*P.length*0.999)));}});
+  function open(i){if(i===cur)return;cur=i;doors.forEach(function(d,k){var on=k===i,v=d.querySelector('video');d.classList.toggle('on',on);d.querySelector('.door__t').tabIndex=on?-1:0;d.querySelector('.roll').classList.toggle('wait',!on);
+      if(v){if(on&&near){if(!v.getAttribute('src'))v.src=v.dataset.src;var r=v.play();if(r)r.catch(function(){});}else v.pause();}});}
+  var near=false,tr=ScrollTrigger.create({trigger:'.price',start:'top top',end:'bottom bottom',onUpdate:function(s){open(Math.min(doors.length-1,Math.floor(s.progress*doors.length*0.999)));}});
+  open(0);
+  new IntersectionObserver(function(e){near=e[0].isIntersecting;var k=cur;cur=-1;open(k);},{rootMargin:'200px 0px'}).observe(document.querySelector('.price'));
 
   /* 残像のある文字：一文字ずつ、ピンクと灰色の影を引きずって降りてくる */
   document.querySelectorAll('[data-echo]').forEach(function(el){
@@ -64,8 +63,6 @@
     .fromTo('.sunset__drone',{x:'-30vw',y:innerWidth<=860?'10vh':'58vh',rotate:-18},{x:'105vw',y:innerWidth<=860?'-14vh':'-8vh',rotate:12,ease:'none'},0);
   document.querySelectorAll('.sunset .shape').forEach(function(s,i){tl.fromTo(s,{rotate:0,y:0},{rotate:+s.dataset.spin,y:s.closest('.sunset')?(i%2?-1:1)*(innerWidth<=860?14:40):0,ease:'none'},0);});
   document.querySelectorAll('[data-float]').forEach(function(s){gsap.fromTo(s,{y:80*s.dataset.float,rotate:-20*s.dataset.float},{y:-80*s.dataset.float,rotate:25*s.dataset.float,ease:'none',scrollTrigger:{trigger:s.parentNode,start:'top bottom',end:'bottom top',scrub:.6}});});
-  /* 年表の縦線が伸びる */
-  gsap.fromTo('.price__line',{scaleY:0},{scaleY:1,ease:'none',scrollTrigger:{trigger:'.price',start:'top top',end:'bottom bottom',scrub:.5}});
   /* 青い面の特大文字が横に流れる */
   gsap.fromTo('.insta__big',{xPercent:10},{xPercent:-30,ease:'none',scrollTrigger:{trigger:'.insta',start:'top bottom',end:'bottom top',scrub:.5}});
   addEventListener('load',function(){ScrollTrigger.refresh();});

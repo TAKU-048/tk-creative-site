@@ -59,12 +59,14 @@
 <section class="sec"><div class="wrap">
   <a class="go" href="surf-school-drone.html"><div><h2>サーフスクール導入はこちら</h2><p>通常レッスンに、ドローン空撮と生徒さん向け思い出動画のオプションを追加する、スクール事業者向けの提携撮影サービスです。</p></div><span class="btn">スクール向けの内容</span></a>
 </div></section>
-<section class="sec" id="flow"><div class="wrap"><h2 class="t2">依頼の流れ</h2><ol class="steps">
-<li><h3>お問い合わせ</h3><p>メールまたはお問い合わせフォームからご連絡ください。ご要望とおおよそのご予算をお知らせいただけるとスムーズです。</p></li>
-<li><h3>ヒアリング・お見積もり</h3><p>オンラインで詳細を伺い、内容と金額をご提示します。ここまで費用はかかりません。</p></li>
-<li><h3>制作・撮影</h3><p>スケジュールを調整のうえ着手します。途中経過は随時ご確認いただけます。</p></li>
-<li><h3>納品・お支払い</h3><p>ご確認いただき、修正を反映のうえ納品します。お支払いは、サブスクリプションの開始日から自動引き落としが始まります。</p></li>
-</ol></div></section>
+<section class="sec" id="flow"><div class="wrap"><h2 class="t2">依頼の流れ</h2>
+<div class="chat"><div class="chat__h"><img src="tk-creative-logo-white.png" alt="" width="240" height="193"><p><b>TK-creative</b><span>やりとりの例</span></p></div>
+<ol class="chat__l">
+<li><h3>お問い合わせ</h3><p class="you">お店を空から撮ってほしいです。予算は2万円くらいです。</p><p class="tk">メールまたはお問い合わせフォームからご連絡ください。ご要望とおおよそのご予算をお知らせいただけるとスムーズです。</p></li>
+<li><h3>ヒアリング・お見積もり</h3><p class="tk">オンラインで詳細を伺い、内容と金額をご提示します。</p><p class="tk big">ここまで費用はかかりません。</p><p class="you">この内容でお願いします。</p></li>
+<li><h3>制作・撮影</h3><p class="tk">スケジュールを調整のうえ着手します。途中経過は随時ご確認いただけます。</p><div class="tk pic"><video data-src="hero-bg/hero4.mp4" poster="images/poster/hero4.webp" muted loop playsinline preload="none"></video></div><p class="you">始まりを、もう少しゆっくりにできますか？</p></li>
+<li><h3>納品・お支払い</h3><p class="tk">ご確認いただき、修正を反映のうえ納品します。お支払いは、サブスクリプションの開始日から自動引き落としが始まります。</p></li>
+</ol></div></div></section>
 <section class="sec" id="faq"><div class="wrap"><h2 class="t2">よくある質問</h2><div class="faq">
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">見積もりは無料ですか？<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">無料です。ヒアリングからお見積もりのご提示まで費用はかかりません。内容にご納得いただいてから着手します。</div></div>
 <div class="faq-item"><button class="faq-q" type="button" aria-expanded="false">修正は何回まで対応してもらえますか？<span class="faq-icon" aria-hidden="true">+</span></button><div class="faq-a">2回まで無料で対応します。それ以降、または当初のご要望から大きく変わる場合は別途お見積もりします。</div></div>
@@ -81,5 +83,11 @@
 </footer>
 <!-- /parts:foot -->
 <script src="js/site.js"></script>
+<script>
+/* やりとりは、見えたものから順に出る */
+(function(){var chat=document.querySelector('.chat');if(!chat||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+chat.classList.add('chat--on');var o=new IntersectionObserver(function(es){es.filter(function(e){return e.isIntersecting;}).forEach(function(e,i){e.target.style.transitionDelay=i*.16+'s';e.target.classList.add('in');o.unobserve(e.target);});},{rootMargin:'0px 0px -12% 0px'});
+chat.querySelectorAll('li>*').forEach(function(x){o.observe(x);});})();
+</script>
 </body>
 </html>
